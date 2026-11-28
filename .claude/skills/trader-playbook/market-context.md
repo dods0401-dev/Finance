@@ -1,6 +1,6 @@
 # Market context
 
-**Updated:** 2026-11-28 08:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-11-28 16:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours
@@ -13,7 +13,9 @@ company IR before trading.
 - Wed 2 Dec: Salesforce, Canadian banks.
 - Thu 3 Dec: ISM services; RBC, TD.
 - **Fri 4 Dec: November jobs report** (Barclays sees ~+100K; hourly pay +0.3% m/m, 3.0% y/y).
-- **Nvidia hearings** flagged during the week (details to confirm).
+- **Nvidia hearings**: Axios (17 Nov) says Jensen Huang and general counsel Tim Teter will testify before Congress in
+  early December on a possible national-security breach (Megaspeed / China ties). Exact date and format (public vs
+  closed-door) not confirmed → headline risk for NVDA and chips; Commerce Secretary Lutnick reportedly also to testify.
 Then the **Fed decision on 9 Dec** (traders heavily favour a rate increase, per CME FedWatch).
 
 ## What happened Friday 27 Nov (half day)
@@ -37,8 +39,8 @@ Then the **Fed decision on 9 Dec** (traders heavily favour a rate increase, per 
    https://www.tradingview.com/news/seekingalpha:4316117dc094b:0-s-p-500-posts-weekly-gains-as-wall-street-rebounds-from-steep-losses/
 4. Week in focus Nov 30th–Dec 4th 2026: US NFP, ISM PMIs, NVDA hearings — Newsquawk, Nov 2026,
    https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election
-5. Dow gains nearly 600 points in half-day session; Anthropic jumps nearly 11% — TradingKey, 27 Nov 2026,
-   https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey
+5. Jensen Huang agrees to face Congress over Nvidia scandal — Axios, 17 Nov 2026,
+   https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates
 
 ## Practical notes (from existing rules, no change)
 - After a +5.6% week built on thin volume, Monday gaps can reverse: wait for the opening range, keep the stop.
