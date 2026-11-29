@@ -1,6 +1,6 @@
 # Market context
 
-**Updated:** 2026-11-29 08:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-11-29 16:06 UTC (8-hour refresh; no further news since 08:06 UTC). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours
