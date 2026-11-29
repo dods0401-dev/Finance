@@ -1,12 +1,13 @@
 # Market context
 
-**Updated:** 2026-11-29 00:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-11-29 08:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours
 **Sun 29 Nov** — US markets closed (futures reopen Sunday evening ET).
-- Black Friday 2026 sales: no official figures yet. Adobe's September forecast: Black Friday online $12.9B (+9.2%),
-  Cyber Week $47.5B (+7.4%), Cyber Monday (30 Nov) $15.1B (+6.2%). Actual numbers vs these targets will move retailers.
+- **Black Friday 2026 online sales: $13.1B, +11.1% a year (Adobe via Reuters), above the $12.9B forecast**; Thanksgiving
+  $7.1B, also above forecast; gaming and electronics strong. Cyber Monday (30 Nov) forecast $15.1B (+6.2%).
+  Positive read for online retailers and Amazon at Monday's open.
 
 **Mon 30 Nov** — first full session after the holiday; Cyber Monday.
 
@@ -37,8 +38,8 @@ Then the **Fed decision on 9 Dec** (traders heavily favour a rate increase, per 
    https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html
 2. Unusually large Black Friday gain caps best week for stocks since April 2025 — TheStreet Pro, 27 Nov 2026,
    https://pro.thestreet.com/market-commentary/not-your-typical-black-friday-unusually-large-gain-caps-best-week-for-stocks-since-april-2025
-3. S&P 500 posts weekly gains as Wall Street rebounds from steep losses — Seeking Alpha via TradingView, 27 Nov 2026,
-   https://www.tradingview.com/news/seekingalpha:4316117dc094b:0-s-p-500-posts-weekly-gains-as-wall-street-rebounds-from-steep-losses/
+3. Black Friday online shopping rises to $13.1 billion in the US, Adobe Analytics data shows — US News (Reuters), 28 Nov 2026,
+   https://www.usnews.com/news/world/articles/2026-11-28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows
 4. Week in focus Nov 30th–Dec 4th 2026: US NFP, ISM PMIs, NVDA hearings — Newsquawk, Nov 2026,
    https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election
 5. Jensen Huang agrees to face Congress over Nvidia scandal — Axios, 17 Nov 2026,
