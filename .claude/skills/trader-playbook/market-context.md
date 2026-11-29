@@ -1,12 +1,14 @@
 # Market context
 
-**Updated:** 2026-11-28 16:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-11-29 00:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours
-**Sat 28 – Sun 29 Nov** — US markets closed. Watch weekend headlines on Black Friday sales, tariffs and the Fed.
+**Sun 29 Nov** — US markets closed (futures reopen Sunday evening ET).
+- Black Friday 2026 sales: no official figures yet. Adobe's September forecast: Black Friday online $12.9B (+9.2%),
+  Cyber Week $47.5B (+7.4%), Cyber Monday (30 Nov) $15.1B (+6.2%). Actual numbers vs these targets will move retailers.
 
-**Mon 30 Nov** (just after the window) — first full session after the holiday.
+**Mon 30 Nov** — first full session after the holiday; Cyber Monday.
 
 **Next week (30 Nov – 4 Dec)** — per Newsquawk and calendars:
 - Tue 1 Dec: ISM manufacturing (expected ~55.2 vs 55.5). Earnings: Marvell, Okta.
