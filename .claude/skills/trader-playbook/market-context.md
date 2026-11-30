@@ -1,6 +1,6 @@
 # Market context
 
-**Updated:** 2026-11-30 00:06 UTC (8-hour refresh; no report yet on Sunday-evening futures). Verify against official schedules /
+**Updated:** 2026-11-30 08:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours
@@ -9,6 +9,8 @@ company IR before trading.
   Positive read for online retailers and Amazon at Monday's open.
 
 **Mon 30 Nov** — first full session after the holiday; Cyber Monday (online forecast $15.1B).
+- Overnight: US futures higher (Nasdaq 100 +0.3/+1.1%, S&P 500 +0.1/+0.8% depending on the snapshot); Asia led by tech:
+  KOSPI +3.6%, Taiwan +2.4%, Nikkei +1.3%, Hang Seng +0.1%. Oil up after OPEC+ met without disclosing 2027 output targets.
 
 **This week (30 Nov – 4 Dec)** — per Newsquawk and calendars:
 - Tue 1 Dec: ISM manufacturing (expected ~55.2 vs 55.5). Earnings: Marvell, Okta.
@@ -41,7 +43,9 @@ Then the **Fed decision on 9 Dec** (traders heavily favour a rate increase, per 
    https://www.usnews.com/news/world/articles/2026-11-28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows
 4. Week in focus Nov 30th–Dec 4th 2026: US NFP, ISM PMIs, NVDA hearings — Newsquawk, Nov 2026,
    https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election
-5. Jensen Huang agrees to face Congress over Nvidia scandal — Axios, 17 Nov 2026,
+5. Asian markets advance following last week's rally on Wall Street — AP via US News, 29–30 Nov 2026,
+   https://usnews.com/news/us/articles/2026-11-29/asian-markets-advance-following-last-weeks-rally-on-wall-street
+6. Jensen Huang agrees to face Congress over Nvidia scandal — Axios, 17 Nov 2026,
    https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates
 
 ## Practical notes (from existing rules, no change)
