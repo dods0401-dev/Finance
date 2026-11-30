@@ -1,15 +1,14 @@
 # Market context
 
-**Updated:** 2026-11-29 16:06 UTC (8-hour refresh; no further news since 08:06 UTC). Verify against official schedules /
+**Updated:** 2026-11-30 00:06 UTC (8-hour refresh; no report yet on Sunday-evening futures). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours
-**Sun 29 Nov** — US markets closed (futures reopen Sunday evening ET).
 - **Black Friday 2026 online sales: $13.1B, +11.1% a year (Adobe via Reuters), above the $12.9B forecast**; Thanksgiving
   $7.1B, also above forecast; gaming and electronics strong. Cyber Monday (30 Nov) forecast $15.1B (+6.2%).
   Positive read for online retailers and Amazon at Monday's open.
 
-**Mon 30 Nov** — first full session after the holiday; Cyber Monday.
+**Mon 30 Nov** — first full session after the holiday; Cyber Monday (online forecast $15.1B).
 
 **Next week (30 Nov – 4 Dec)** — per Newsquawk and calendars:
 - Tue 1 Dec: ISM manufacturing (expected ~55.2 vs 55.5). Earnings: Marvell, Okta.
