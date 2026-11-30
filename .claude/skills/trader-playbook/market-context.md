@@ -10,7 +10,7 @@ company IR before trading.
 
 **Mon 30 Nov** — first full session after the holiday; Cyber Monday (online forecast $15.1B).
 
-**Next week (30 Nov – 4 Dec)** — per Newsquawk and calendars:
+**This week (30 Nov – 4 Dec)** — per Newsquawk and calendars:
 - Tue 1 Dec: ISM manufacturing (expected ~55.2 vs 55.5). Earnings: Marvell, Okta.
 - Wed 2 Dec: Salesforce, Canadian banks.
 - Thu 3 Dec: ISM services; RBC, TD.
