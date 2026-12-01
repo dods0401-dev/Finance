@@ -1,11 +1,12 @@
 # Market context
 
-**Updated:** 2026-12-01 00:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-12-01 08:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours (US, times ET)
 **Tue 1 Dec** — **10:00 ISM manufacturing** (expected ~55.2 vs 55.5). After close: Marvell, Okta.
-Cyber Monday sales figures (Adobe forecast $15.1B) expected today.
+Cyber Monday: Adobe now sees up to **$15.2–15.7B** online (+7/+10% a year), above its $15.1B forecast; Cyber Week
+(5 days) up to $48.6B. Final tally not yet published → supportive for online retail.
 
 **Wed 2 Dec** — Salesforce earnings; Canadian banks.
 
@@ -31,8 +32,8 @@ Nvidia's Jensen Huang and general counsel to testify before Congress in early De
    https://www.foxbusiness.com/markets/stocks-11-30-2026
 3. Market review: November 30, 2026 — Investrade, 30 Nov 2026,
    https://investrade.com/market-review-november-30-2026/
-4. Financial & forex market recap: Nov. 30, 2026 — Babypips, 30 Nov 2026,
-   https://www.babypips.com/news/daily-financial-forex-market-recap-2026-11-30
+4. US Cyber Monday sales top $15.6B as inflation fails to slow demand — Global Banking & Finance (Reuters), 1 Dec 2026,
+   https://www.globalbankingandfinance.com/cyber-monday-sales-reach-up-15-6-billion-us-despite-20261201/
 5. Week in focus Nov 30th–Dec 4th 2026: US NFP, ISM PMIs, NVDA hearings — Newsquawk, Nov 2026,
    https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election
 
