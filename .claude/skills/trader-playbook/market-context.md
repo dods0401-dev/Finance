@@ -1,46 +1,46 @@
 # Market context
 
-**Updated:** 2026-12-01 16:06 UTC (8-hour refresh). Early-session figures; verify against
-official schedules / company IR before trading.
+**Updated:** 2026-12-02 00:06 UTC (8-hour refresh). Verify against official schedules /
+company IR before trading.
 
 ## Next 48 hours (US, times ET)
-**Tue 1 Dec (rest of day)**
-- **Jensen Huang testifies in Washington today** (Congress, Nvidia national-security / China ties) → NVDA and chip headline risk intraday.
-- 10:00 ISM manufacturing: one report says 55.4 (vs 55.5 prior, ~55.0 expected) — unconfirmed, check ISM site.
-- After close: **Marvell**, Okta (also Rubrik in focus).
-- Cyber Monday: Adobe sees up to $15.6–15.7B online (+7/+10%), above forecast.
+**Wed 2 Dec**
+- Marvell reaction: after-hours about -6% despite a narrow beat (adj. EPS $1.11 vs $1.10, revenue $3.16B vs $3.15B, +52% a year)
+  after closing +6% in the session → chip-sector mood check at the open.
+- After close: **Salesforce** earnings; Canadian banks.
 
-**Wed 2 Dec** — Salesforce earnings (after close); Canadian banks.
+**Thu 3 Dec**
+- **Jensen Huang public testimony before the Senate Banking Committee** (after a closed-door House session on 1 Dec) →
+  NVDA/chip headline risk during the session.
+- ISM services; RBC, TD earnings.
 
-**Thu 3 Dec (morning)** — ISM services; RBC, TD.
+**Then** — Fri 4: **November jobs report**; **Fed decision 9 Dec** (hike nearly fully priced).
 
-**Then** — Fri 4: November jobs report; **Fed decision 9 Dec** (hike nearly fully priced).
-
-## Today so far
-- Higher open: S&P 500 ~7,380 (+0.47%) at 09:45 ET; tech leading again; VIX easing.
-- Brent oil up about 2% on Strait of Hormuz tensions.
-- Monday close: S&P 500 7,344.73 (+0.7%), Nasdaq 24,479 (+1.5%), Dow 50,824 (+0.1%). November: S&P -3.1% (worst since 2008).
+## What happened Tuesday 1 Dec
+- Seventh straight day of recovery: S&P 500 about +0.8%, Nasdaq 100 +1.8%, small caps +0.7%; VIX below 20 (19.3).
+- Chips strong: AMD +8.4%, Micron +6%, Nvidia +2.7%; Microsoft -2.4%. Oil up ~2% on Strait of Hormuz tensions.
+- ISM manufacturing reportedly 55.4 (vs 55.5), still solid growth — confirm on ISM site.
 
 ## Risk mood (3 lines)
-- Recovery continuing for a sixth day; fear falling (VIX ~22).
-- Huang's testimony and Hormuz/oil headlines are today's event risks.
-- Rates: December Fed hike nearly certain; Friday's jobs report can move that view.
+- Fear is fading (VIX < 20) and tech has nearly erased November's losses.
+- Event risk stays high: Huang's public Senate testimony Thursday, jobs Friday, Fed hike next week.
+- Marvell's after-hours drop shows the bar for chip results is still high.
 
 ## Headlines that matter for day trading
-1. Dow, S&P 500, Nasdaq edge higher as AI trade steadies, Jensen Huang testifies in D.C. — Yahoo Finance, 1 Dec 2026,
+1. Marvell stock tumbles as Q3 results narrowly top estimates — Yahoo Finance, 1 Dec 2026,
+   https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-as-q3-results-narrowly-top-estimates-212417597.html
+2. Huang to meet with U.S. lawmakers; Marvell to report — what's moving markets — Investing.com, 1 Dec 2026,
+   https://in.investing.com/news/economy-news/huang-to-meet-with-us-lawmakers-marvell-to-report--whats-moving-markets-5731926
+3. Jensen Huang testimony and Marvell earnings tonight — Gotrade, 1 Dec 2026,
+   https://www.heygotrade.com/en/news/jensen-huang-testimony-and-marvell-earnings-tonight/
+4. Futures climb as Nvidia's Huang faces Congress; Marvell earnings on deck — BigGo Finance, 1 Dec 2026,
+   https://finance.biggo.com/news/d60c139c-9040-4fa9-b668-8ccaf01bf75a
+5. Dow, S&P 500, Nasdaq edge higher as AI trade steadies, Jensen Huang testifies in D.C. — Yahoo Finance, 1 Dec 2026,
    https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html
-2. Futures rise as investors focus on Jensen Huang hearings; NVDA, MRVL, RBRK in spotlight — Benzinga, 1 Dec 2026,
-   https://www.benzinga.com/markets/equities/26/12/63735401/stock-market-today-dow-sp-500-and-nasdaq-100-futures-rise-as-investors-focus-on-jensen-huang-hearings-nvda-mrvl-rbrk-in-spotlight
-3. Stock market news for Dec 1, 2026 — Zacks via MetaTrader, 1 Dec 2026,
-   https://www.metatrader.com/en/news/zacks/5153399-stock-market-news-for-dec-1-2026
-4. Wall Street opens higher as S&P 500 gains 0.47% — uCapital, 1 Dec 2026,
-   https://ucapital.com/en/news/markets/wall-street-opens-higher-sp-500-gains-vix-eases-6b0eddbec884248cf7d001f6
-5. US Cyber Monday sales top $15.6B as inflation fails to slow demand — Global Banking & Finance (Reuters), 1 Dec 2026,
-   https://www.globalbankingandfinance.com/cyber-monday-sales-reach-up-15-6-billion-us-despite-20261201/
 
 ## Practical notes (from existing rules, no change)
-- NVDA: live testimony today = unpredictable swings; it also carries red-flag headlines in the diary.
-- Earnings days skipped by autopilot (8-K check): MRVL, OKTA, RBRK (Wed after Tue-night reports), CRM (Thu).
+- Earnings days skipped by autopilot (8-K check): MRVL, OKTA, RBRK today; CRM Thursday.
+- NVDA on Thursday: live public testimony = unpredictable swings; red-flag headlines still in the diary.
 
 ## Proposals for the user
 - None this run.
