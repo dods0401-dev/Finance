@@ -1,49 +1,48 @@
 # Market context
 
-**Updated:** 2026-12-02 08:06 UTC (8-hour refresh). Verify against official schedules /
-company IR before trading.
+**Updated:** 2026-12-02 16:06 UTC (8-hour refresh). Intraday snapshots; verify against
+official schedules / company IR before trading.
 
 ## Next 48 hours (US, times ET)
-**Wed 2 Dec**
-- Marvell reaction: after-hours about -6% despite a narrow beat (adj. EPS $1.11 vs $1.10, revenue $3.16B vs $3.15B, +52% a year)
-  after closing +6% in the session → chip-sector mood check at the open.
+**Wed 2 Dec (rest of day)**
+- Done: ADP private payrolls (Nov) +76K vs ~80K expected (Oct revised to 67K) — hiring soft but positive.
+- **Warren Buffett has died at 96** (Yahoo Finance live blog) → Berkshire Hathaway (BRK.A/BRK.B) headline risk.
 - After close: **Salesforce** earnings; Canadian banks.
-- Overnight: US futures slightly lower (S&P 500 -0.1/-0.3%, Nasdaq 100 -0.3/-0.8%) on reports that Nvidia overlooked warning
-  signs of possible chip smuggling to China; Asia mixed (KOSPI +1.4%, Nikkei +1%, Hang Seng -1.2%, Taiwan -0.9%).
-  Rising bond yields tested the recovery; Japan's finance minister warned of "decisive action" with the yen near 161 per dollar.
 
 **Thu 3 Dec**
-- **Jensen Huang public testimony before the Senate Banking Committee** (after a closed-door House session on 1 Dec) →
-  NVDA/chip headline risk during the session.
+- **Jensen Huang public testimony before the Senate Banking Committee** (one report says yesterday's closed-door House session
+  lasted ~11 hours and left lawmakers of both parties unconvinced) → NVDA/chip headline risk.
 - ISM services; RBC, TD earnings.
 
-**Then** — Fri 4: **November jobs report**; **Fed decision 9 Dec** (hike nearly fully priced).
+**Then** — Fri 4: **November jobs report** (Barclays ~+100K); **Fed decision 9 Dec** (hike nearly fully priced).
 
-## What happened Tuesday 1 Dec
-- Seventh straight day of recovery: S&P 500 about +0.8%, Nasdaq 100 +1.8%, small caps +0.7%; VIX below 20 (19.3).
-- Chips strong: AMD +8.4%, Micron +6%, Nvidia +2.7%; Microsoft -2.4%. Oil up ~2% on Strait of Hormuz tensions.
-- ISM manufacturing reportedly 55.4 (vs 55.5), still solid growth — confirm on ISM site.
+## Today so far (Wed 2 Dec)
+- Split market: Dow about +0.8% (~51,346), S&P 500 roughly flat (~7,410), Nasdaq about -0.5%; **Nvidia about -4%**, chips lead the fall.
+- Overnight: reports that Nvidia overlooked warning signs of possible chip smuggling to China; yen near 161/$ with Japan
+  threatening "decisive action"; bond yields rising.
+- Washington: the President hailed a bipartisan permitting-reform bill (energy/infrastructure projects).
 
 ## Risk mood (3 lines)
-- Fear is fading (VIX < 20) and tech has nearly erased November's losses.
-- Event risk stays high: Huang's public Senate testimony Thursday, jobs Friday, Fed hike next week.
-- Marvell's after-hours drop shows the bar for chip results is still high.
+- Rotation out of chips into the Dow's industrial/defensive names; overall index level steady near recent highs of the rebound.
+- Nvidia scrutiny is back as the main AI risk ahead of Huang's public testimony tomorrow.
+- Rates: Fed hike next week nearly certain; Friday's jobs data and rising yields matter for tech valuations.
 
 ## Headlines that matter for day trading
-1. Marvell stock tumbles as Q3 results narrowly top estimates — Yahoo Finance, 1 Dec 2026,
-   https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-as-q3-results-narrowly-top-estimates-212417597.html
-2. Huang to meet with U.S. lawmakers; Marvell to report — what's moving markets — Investing.com, 1 Dec 2026,
-   https://in.investing.com/news/economy-news/huang-to-meet-with-us-lawmakers-marvell-to-report--whats-moving-markets-5731926
-3. Jensen Huang testimony and Marvell earnings tonight — Gotrade, 1 Dec 2026,
-   https://www.heygotrade.com/en/news/jensen-huang-testimony-and-marvell-earnings-tonight/
+1. Dow, S&P 500, Nasdaq mixed as investors mourn Warren Buffett, AI rally comes under pressure — Yahoo Finance, 2 Dec 2026,
+   https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html
+2. Dow gains 410 points, Nasdaq slips 0.52% as Nvidia testimony weighs on chip stocks — Around Prague, 2 Dec 2026,
+   https://aroundprague.cz/en/news/us/stock-market-today-dow-gains-410-points-nasdaq-slips-0-52-as-nvidia-testimony
+3. Futures mixed as Trump hails bipartisan permitting reform; MRVL, OKTA, CRDO in focus — Benzinga, 2 Dec 2026,
+   https://www.benzinga.com/markets/equities/26/12/63780571/stock-market-today-dow-jones-sp-500-futures-trade-mixed-as-trump-hails-most-significant-bipartisan-victory-after-permitting-reform-bill-mrvl-okta-crdo-in-focus
 4. Asian stocks lose momentum as Nvidia scrutiny revives AI trade jitters — Investing.com, 2 Dec 2026,
    https://investing.com/news/stock-market-news/asian-stocks-lose-momentum-as-nvidia-scrutiny-revives-ai-trade-jitters-5060310
-5. Dow, S&P 500, Nasdaq edge higher as AI trade steadies, Jensen Huang testifies in D.C. — Yahoo Finance, 1 Dec 2026,
-   https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html
+5. Stock market today: Dow, S&P 500 and Nasdaq in focus at the opening bell — 24/7 Wall St., 2 Dec 2026,
+   https://247wallst.com/investing/2026/12/02/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-4/
 
 ## Practical notes (from existing rules, no change)
-- Earnings days skipped by autopilot (8-K check): MRVL, OKTA, RBRK today; CRM Thursday.
-- NVDA on Thursday: live public testimony = unpredictable swings; red-flag headlines still in the diary.
+- NVDA carries red-flag headlines (probes, smuggling reports, testimony): autopilot skips it.
+- BRK: news-driven moves after Buffett's death are not a setup for our rules.
+- Earnings days skipped (8-K check): MRVL, OKTA, CRDO today; CRM Thursday.
 
 ## Proposals for the user
 - None this run.
