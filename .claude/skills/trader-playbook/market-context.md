@@ -1,44 +1,45 @@
 # Market context
 
-**Updated:** 2026-12-03 16:06 UTC (8-hour refresh). Intraday snapshots; verify against
-official schedules / company IR before trading.
+**Updated:** 2026-12-04 00:06 UTC (8-hour refresh). Verify against official schedules /
+company IR before trading.
 
 ## Next 48 hours (US, times ET)
-**Thu 3 Dec (rest of day)**
-- **Jensen Huang testifying before the Senate Banking Committee**; lawmakers said Nvidia's general counsel's testimony at times
-  contradicted what Huang told Congress earlier in the week → NVDA about -2% (~$146–149), more than -4% pre-market.
-- Done: **ISM services 55.8 (vs ~54.7 expected, +1.3 pts), highest since February** → strong economy, supports a Fed hike.
-- Salesforce about -11% after a weak outlook (beat on Q3).
-- Bitcoin falling sharply on encryption-security worries; crypto stocks under pressure.
+**Fri 4 Dec**
+- **08:30 November jobs report**: consensus about +80K to +90K payrolls (CNBC 86K, Kiplinger 90K, Natixis 75K) after +165K
+  in October; unemployment expected 4.1% (Natixis 4.2%); hourly pay +0.3% m/m, 3.0% y/y. ADP was +76K (below 80K).
+  A hot number strengthens the expected Fed hike; a weak one could ease rate fears.
 
-**Fri 4 Dec** — **08:30 November jobs report** (Barclays ~+100K; pay +0.3% m/m, 3.0% y/y). ADP was +76K.
+**Sat 5 – Sun 6 Dec** — markets closed.
 
-**Weekend** — closed. **Fed decision 9 Dec** (hike nearly fully priced).
+**Next week** — **Fed decision Wed 9 Dec** (hike nearly fully priced); Broadcom earnings expected (Oppenheimer upbeat).
 
-## Today so far
-- Early: Dow -0.5% (~50,982, ending a seven-day winning streak), S&P 500 about -0.4%, Nasdaq lower; Nvidia and crypto lead declines.
+## What happened Thursday 3 Dec
+- Morning dip, close mixed: S&P 500 flat, Nasdaq 100 +0.9%; chips strong (AMD +7%, Micron +5.8% after Goldman upgrade to Buy,
+  Sandisk +12%); Nvidia -0.8% during Huang's Senate testimony (lawmakers say the general counsel's account contradicted Huang's).
+- **ISM services 55.8** (vs ~54.7), highest since February.
+- **Crypto crash**: bitcoin ETF (IBIT) -12%, Strategy -15.5% on encryption-security fears; finance sector -1.4%, regional banks -2.1%.
+- Salesforce about -11% on weak Q4 guidance.
 
 ## Risk mood (3 lines)
-- Nvidia governance/testimony risk is back in focus; contradictions between executives keep the story alive.
-- Strong services data + jobs Friday → rate-hike pressure on growth stocks.
-- Fear still moderate (VIX ~18–19) after the recovery; Friday's 08:30 data is the next big swing factor.
+- Equities resilient (VIX ~18.5), tech recovering, but finance and crypto are under real stress.
+- Strong services data + jobs Friday decide the size of rate pressure ahead of the Fed.
+- Nvidia governance questions remain an open headline risk.
 
 ## Headlines that matter for day trading
-1. Nasdaq breaks three-day rally as Nvidia shares sink — Yahoo Finance, 3 Dec 2026,
+1. The November 2026 jobs report will be released Friday. Here's what to expect — CNBC, 3 Dec 2026,
+   https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html
+2. November jobs report preview: key insights from experts — Kiplinger, Dec 2026,
+   https://www.kiplinger.com/investing/economy/jobs-report-november-2026-what-to-expect
+3. Nasdaq breaks three-day rally as Nvidia shares sink — Yahoo Finance, 3 Dec 2026,
    https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html
-2. Dow falls 275 points, S&P 500 and Nasdaq slip as Nvidia and crypto selloff weigh — Around Prague, 3 Dec 2026,
+4. Dow falls 275 points as Nvidia and crypto selloff weigh — Around Prague, 3 Dec 2026,
    https://aroundprague.cz/en/news/us/stock-market-today-dow-falls-275-points-s-p-500-and-nasdaq-slip-as-nvidia-and
-3. Why is NVIDIA stock sliding today? — InvestorsHub, 3 Dec 2026,
-   https://investorshub.advfn.com/market-news/article/41191/why-is-nvidia-stock-sliding-today
-4. S&P 500 today: what investors need to know after the stock market opened — 24/7 Wall St., 3 Dec 2026,
-   https://247wallst.com/investing/2026/12/03/sp-500-today-what-investors-need-to-know-after-the-stock-market-opened/
-5. Earnings call transcript: Salesforce beats Q3 estimates, shares tumble after hours — Investing.com, 2 Dec 2026,
-   https://www.investing.com/news/transcripts/earnings-call-transcript-salesforce-beats-q3-2026-estimates-shares-tumble-after-hours-93CH-5062889
+5. November jobs report expected to show slower, steady hiring — Morningstar, Dec 2026,
+   https://www.morningstar.com/economy/november-jobs-report-expected-show-slower-steady-hiring
 
 ## Practical notes (from existing rules, no change)
-- NVDA: live testimony and red-flag headlines → autopilot skips it.
-- Friday 08:30 jobs data lands before the open: expect a gap; wait for the opening range.
-- Earnings days skipped (8-K check): CRM today.
+- 08:30 data before the open: expect a gap; wait for the opening range and keep the stop.
+- Crypto-linked stocks (MSTR, COIN, HOOD, miners) are extremely volatile now: not a setup for our rules.
 
 ## Proposals for the user
 - None this run.
