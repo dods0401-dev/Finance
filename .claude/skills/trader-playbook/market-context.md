@@ -1,6 +1,6 @@
 # Market context
 
-**Updated:** 2026-12-05 08:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-12-05 16:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours
@@ -13,7 +13,8 @@ company IR before trading.
   After close: **Broadcom** (AI chips; revenue ~$37.3B expected), Adobe.
 - **Thu 10: 08:30 November CPI** (headline ~3.7% y/y, flat m/m; core ~2.9%); Ciena, Costco.
 - Fri 11: no major events.
-- Nvidia's delayed quarterly filing (10-Q) remains a key watch item; IBM "Quantum Day" flagged (relevant to the encryption scare).
+- Nvidia's quarterly filing (10-Q) was due 4 Dec (40 days after the 25 Oct quarter end); Nvidia told UBS the delay is about
+  whether to disclose more on the investigation into Huang. Filing status after 4 Dec not confirmed — check SEC EDGAR Monday; IBM "Quantum Day" flagged (relevant to the encryption scare).
 
 ## What happened Friday 4 Dec
 - Close: **S&P 500 7,297.07 (-1.47%)**, Nasdaq Composite 24,186.78 (about -2.4%), Dow 50,760.79. The S&P 500 ended the
