@@ -1,13 +1,19 @@
 # Market context
 
-**Updated:** 2026-12-05 00:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-12-05 08:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours
 **Sat 5 – Sun 6 Dec** — US markets closed. Weekend headline risk: Nvidia filing/legal news, OpenAI, crypto security.
 
-**Next week** — **Fed decision Wed 9 Dec** (hike was nearly fully priced before Friday's weak jobs data; now less certain).
-Broadcom earnings expected (date to confirm). Nvidia's delayed quarterly filing (10-Q) is a key watch item.
+**Next week (7–11 Dec)** — per CMC Markets and Seeking Alpha:
+- Mon 7: no major data/earnings.
+- Tue 8: AutoZone, Synopsys, Casey's, Lululemon. FOMC meeting starts.
+- **Wed 9: 14:00 ET Fed decision** — futures still expect a 0.25-point hike to 4.00–4.25% (odds of 0.50 fell to ~7% after jobs).
+  After close: **Broadcom** (AI chips; revenue ~$37.3B expected), Adobe.
+- **Thu 10: 08:30 November CPI** (headline ~3.7% y/y, flat m/m; core ~2.9%); Ciena, Costco.
+- Fri 11: no major events.
+- Nvidia's delayed quarterly filing (10-Q) remains a key watch item; IBM "Quantum Day" flagged (relevant to the encryption scare).
 
 ## What happened Friday 4 Dec
 - Close: **S&P 500 7,297.07 (-1.47%)**, Nasdaq Composite 24,186.78 (about -2.4%), Dow 50,760.79. The S&P 500 ended the
@@ -34,8 +40,10 @@ Broadcom earnings expected (date to confirm). Nvidia's delayed quarterly filing 
    https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026
 4. OpenAI worries wipe out the S&P 500's week: chips drop 6.4% — The Company Chronicle, 4 Dec 2026,
    https://thecompanychronicle.com/story/stocks-close-openai-nvidia-nasdaq-chips-slide-sp-500-flat-week-december-4-2026
-5. November US jobs report: 6,000 fall in payrolls, sharply below forecasts — Morningstar, 4 Dec 2026,
-   https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts
+5. The week ahead: Fed meeting, US CPI, Broadcom earnings — CMC Markets, Dec 2026,
+   https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings
+6. Catalyst watch: Fed meeting, crypto chaos, IBM's Quantum Day, Costco — Seeking Alpha, Dec 2026,
+   https://seekingalpha.com/news/4679475-catalyst-watch-fed-meeting-crypto-chaos-ibms-quantum-day-and-costco-trends
 
 ## Practical notes (from existing rules, no change)
 - NVDA: delayed filing + probes = severe red flags; autopilot must skip it.
