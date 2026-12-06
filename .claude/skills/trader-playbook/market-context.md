@@ -1,6 +1,6 @@
 # Market context
 
-**Updated:** 2026-12-06 08:06 UTC (8-hour refresh; still no new dated weekend market news). Verify against official schedules /
+**Updated:** 2026-12-06 16:06 UTC (8-hour refresh; no new dated weekend market news). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours
@@ -9,7 +9,7 @@ company IR before trading.
 **Next week (7–11 Dec)** — per CMC Markets and Seeking Alpha:
 - Mon 7: no major data/earnings.
 - Tue 8: AutoZone, Synopsys, Casey's, Lululemon. FOMC meeting starts.
-- **Wed 9: 14:00 ET Fed decision** — futures still expect a 0.25-point hike to 4.00–4.25% (odds of 0.50 fell to ~7% after jobs).
+- **Wed 9: 14:00 ET Fed decision** (one source says the meeting runs 9–10 Dec — confirm the date on federalreserve.gov; up to three dissents possible) — futures still expect a 0.25-point hike to 4.00–4.25% (odds of 0.50 fell to ~7% after jobs).
   After close: **Broadcom** (AI chips; revenue ~$37.3B expected), Adobe.
 - **Thu 10: 08:30 November CPI** (headline ~3.7% y/y, flat m/m; core ~2.9%); Ciena, Costco.
 - Fri 11: no major events.
@@ -25,7 +25,7 @@ company IR before trading.
 - Broadcom and AMD about -8%; chips index -6.4%; Oracle -9% (credit risk at record).
 - **WSJ: OpenAI revenue ~20% below internal Q4 target** → AI-demand doubts.
 - **November payrolls -6,000** (vs +80–90K expected), unemployment 4.0%.
-- Bitcoin ~-12% on the week to ~$51K on post-quantum encryption fears.
+- Bitcoin ~-12% on the week to ~$51K (two-year low) after AI companies and the NSA flagged quantum-computing risks to encryption.
 
 ## Risk mood (3 lines)
 - AI trade under renewed attack: Nvidia governance/filing issues + OpenAI revenue miss; VIX back above 21.
