@@ -1,10 +1,10 @@
 # Market context
 
-**Updated:** 2026-12-05 16:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-12-06 00:06 UTC (8-hour refresh; no new dated weekend market news). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours
-**Sat 5 – Sun 6 Dec** — US markets closed. Weekend headline risk: Nvidia filing/legal news, OpenAI, crypto security.
+**Sun 6 Dec** — US markets closed (futures reopen Sunday evening ET). Weekend headline risk: Nvidia filing/legal news, OpenAI, crypto security.
 
 **Next week (7–11 Dec)** — per CMC Markets and Seeking Alpha:
 - Mon 7: no major data/earnings.
