@@ -9,9 +9,9 @@ company IR before trading.
   exchanges** → more price moves outside regular hours, possible larger gaps at the 09:30 open.
 - **Nvidia disclosed material weaknesses in its internal controls**, the reason for its delayed 10-Q (stock $138.81 Friday,
   about -25% in November). Material weakness = auditors/management found control gaps; more scrutiny likely.
-- Fed: a hike is near-certain; focus on the 2027 outlook — one preview sees the dot plot rising to 4.6% from 4.1%. Weekend headline risk: Nvidia filing/legal news, OpenAI, crypto security.
+- Fed: a hike is near-certain; focus on the 2027 outlook — one preview sees the dot plot rising to 4.6% from 4.1%.
 
-**Next week (7–11 Dec)** — per CMC Markets and Seeking Alpha:
+**This week (7–11 Dec)** — per CMC Markets and Seeking Alpha:
 - Mon 7: no major data/earnings.
 - Tue 8: AutoZone, Synopsys, Casey's, Lululemon. FOMC meeting starts.
 - **Wed 9: 14:00 ET Fed decision** (one source says the meeting runs 9–10 Dec — confirm the date on federalreserve.gov; up to three dissents possible) — futures still expect a 0.25-point hike to 4.00–4.25% (odds of 0.50 fell to ~7% after jobs).
