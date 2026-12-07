@@ -1,10 +1,15 @@
 # Market context
 
-**Updated:** 2026-12-06 16:06 UTC (8-hour refresh; no new dated weekend market news). Verify against official schedules /
+**Updated:** 2026-12-07 00:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours
-**Sun 6 Dec** — US markets closed (futures reopen Sunday evening ET). Weekend headline risk: Nvidia filing/legal news, OpenAI, crypto security.
+**Mon 7 Dec** — no major data or earnings.
+- Sunday evening: US stock futures edging higher (Nasdaq futures creeping up); **23-hour overnight trading started on five US
+  exchanges** → more price moves outside regular hours, possible larger gaps at the 09:30 open.
+- **Nvidia disclosed material weaknesses in its internal controls**, the reason for its delayed 10-Q (stock $138.81 Friday,
+  about -25% in November). Material weakness = auditors/management found control gaps; more scrutiny likely.
+- Fed: a hike is near-certain; focus on the 2027 outlook — one preview sees the dot plot rising to 4.6% from 4.1%. Weekend headline risk: Nvidia filing/legal news, OpenAI, crypto security.
 
 **Next week (7–11 Dec)** — per CMC Markets and Seeking Alpha:
 - Mon 7: no major data/earnings.
@@ -43,13 +48,17 @@ company IR before trading.
    https://thecompanychronicle.com/story/stocks-close-openai-nvidia-nasdaq-chips-slide-sp-500-flat-week-december-4-2026
 5. The week ahead: Fed meeting, US CPI, Broadcom earnings — CMC Markets, Dec 2026,
    https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings
-6. Catalyst watch: Fed meeting, crypto chaos, IBM's Quantum Day, Costco — Seeking Alpha, Dec 2026,
+6. Nasdaq futures creep higher as markets parse Nvidia scandal, rate hike bets — Yahoo Finance, 6–7 Dec 2026,
+   https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-nvidia-005906420.html
+7. US futures rise as 23-hour trading starts, Fed and Huang in focus — GazeWire, 6–7 Dec 2026,
+   https://gazewire.com/economy/capital-markets/us-futures-extend-gains-as-23-hour-trading-launches-fed-meeting-and-huang-testimony-loom
+8. Catalyst watch: Fed meeting, crypto chaos, IBM's Quantum Day, Costco — Seeking Alpha, Dec 2026,
    https://seekingalpha.com/news/4679475-catalyst-watch-fed-meeting-crypto-chaos-ibms-quantum-day-and-costco-trends
 
 ## Practical notes (from existing rules, no change)
 - NVDA: delayed filing + probes = severe red flags; autopilot must skip it.
 - A missed 10-Q deadline can bring exchange notices and big gaps: avoid related names on news days.
-- Monday open after a weekend of headlines: wait for the opening range.
+- Monday open after a weekend of headlines (and new 23-hour trading): wait for the opening range.
 
 ## Proposals for the user
 - None this run.
