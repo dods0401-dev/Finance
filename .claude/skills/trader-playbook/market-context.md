@@ -1,10 +1,13 @@
 # Market context
 
-**Updated:** 2026-12-08 00:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-12-08 08:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours (US, times ET)
 **Tue 8 Dec** — FOMC meeting begins. Earnings: AutoZone, Synopsys, Casey's, Lululemon.
+- Overnight: Japan/Korea index futures pointed lower after Monday's tech selloff; Hong Kong futures higher after China's leaders
+  reaffirmed support for the stock market; oil lower. One report says US futures found some relief and NVDA rose ~2.5% after hours
+  (single source, details inconsistent — treat with caution).
 
 **Wed 9 Dec**
 - **Nvidia deadline to file its 10-Q.** The late-filing notice cites material weaknesses in internal controls and a re-evaluation
@@ -36,8 +39,10 @@ company IR before trading.
    https://mlq.ai/news/sp-500-falls-1-as-tesla-sinks-10-and-chipmakers-drop-4-ahead-of-the-fed/
 4. Stocks close: Tesla sinks 10%, Nvidia 5.8%, S&P 500 drops 1% two days before the Fed — The Company Chronicle, 7 Dec 2026,
    https://thecompanychronicle.com/story/stocks-close-sp500-down-1-percent-tesla-10-percent-nvidia-5-8-percent-december-7-2026
-5. The week ahead: Fed meeting, US CPI, Broadcom earnings — CMC Markets, Dec 2026,
-   https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings
+5. Asian stocks to drop on Nvidia woes, oil declines: markets wrap — Bloomberg, 7 Dec 2026,
+   https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap
+6. US futures find some relief as tech stocks look to pick themselves up — investingLive, 8 Dec 2026,
+   https://investinglive.com/stocks/us-futures-find-some-relief-as-tech-stocks-look-to-pick-themselves-up
 
 ## Practical notes (from existing rules, no change)
 - NVDA: severe red flags (material weakness, export-control review, probes) → skip.
