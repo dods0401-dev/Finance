@@ -1,0 +1,2591 @@
+{
+ "date": "2026-12-11",
+ "created_at": "2026-12-11T21:36:12+00:00",
+ "data": {
+  "regime": {
+   "SPY": {
+    "close": 705.29,
+    "r1": 0.25,
+    "r5": -3.13,
+    "r20": -6.85,
+    "a50": false,
+    "a200": false,
+    "hi20": false,
+    "lo20": false,
+    "rvol": 1.02
+   },
+   "QQQ": {
+    "close": 640.57,
+    "r1": 1.26,
+    "r5": -2.11,
+    "r20": -6.92,
+    "a50": false,
+    "a200": false,
+    "hi20": false,
+    "lo20": false,
+    "rvol": 0.96
+   },
+   "IWM": {
+    "close": 263.25,
+    "r1": -0.33,
+    "r5": -4.55,
+    "r20": -5.46,
+    "a50": false,
+    "a200": false,
+    "hi20": false,
+    "lo20": false,
+    "rvol": 1.12
+   },
+   "VIX": {
+    "close": 23.25,
+    "r1": -11.36
+   },
+   "breadth": {
+    "pct_above_50d": 35.4,
+    "pct_above_200d": 39.0,
+    "new_20d_highs": 122,
+    "new_20d_lows": 636,
+    "stocks": 2788
+   }
+  },
+  "sectors": {
+   "Altro": {
+    "n": 230,
+    "r1": 0.56,
+    "r5": -3.12,
+    "r20": -3.83,
+    "pct_above_50d": 34.3,
+    "rvol": 1.11,
+    "leaders": [
+     [
+      "TCOM",
+      11.3
+     ],
+     [
+      "FNKO",
+      10.8
+     ],
+     [
+      "QNST",
+      10.3
+     ],
+     [
+      "UTI",
+      9.7
+     ],
+     [
+      "BR",
+      9.7
+     ]
+    ],
+    "laggards": [
+     [
+      "MBC",
+      -14.0
+     ],
+     [
+      "NN",
+      -17.2
+     ],
+     [
+      "DAKT",
+      -26.5
+     ]
+    ],
+    "etf": null,
+    "news_count": 52,
+    "headlines": [
+     {
+      "t": "2026-12-11T21:31",
+      "symbols": [
+       "NFLX"
+      ],
+      "headline": "Netflix Secures US Broadcasting Rights for 2030 and 2034 FIFA World Cups",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T20:31",
+      "symbols": [
+       "AFYA"
+      ],
+      "headline": "Afya Limited Announces New Share Repurchase Program",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "AKAM"
+      ],
+      "headline": "Oppenheimer Analysts Note Potential Long-Term Benefits for Akamai from Post-Quantum Cryptography Shift",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "OZK"
+      ],
+      "headline": "Bank OZK Provides $94 Million Construction Loan for Belvedere Park Project",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "UBER"
+      ],
+      "headline": "Uber Drivers File Class Action Lawsuit Over Insurance Charges",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "LYFT"
+      ],
+      "headline": "Colorado Implements New Rideshare Safety Legislation",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "GHC"
+      ],
+      "headline": "Purdue Global and Kaplan Announce Transition of Support Services",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "MBGL"
+      ],
+      "headline": "Mobility Global CIO Joedy Lenz Receives 2026 St. Louis Global ORBIE Award",
+      "source": "fiscal.ai"
+     }
+    ]
+   },
+   "Comunicazioni": {
+    "n": 69,
+    "r1": 0.0,
+    "r5": -0.01,
+    "r20": -0.47,
+    "pct_above_50d": 53.6,
+    "rvol": 1.07,
+    "leaders": [
+     [
+      "CHTR",
+      16.9
+     ],
+     [
+      "SKYD",
+      10.1
+     ],
+     [
+      "LBTYA",
+      9.7
+     ],
+     [
+      "LBTYK",
+      9.6
+     ],
+     [
+      "AD",
+      8.5
+     ]
+    ],
+    "laggards": [
+     [
+      "ATEX",
+      -10.3
+     ],
+     [
+      "ASTS",
+      -14.4
+     ],
+     [
+      "FUBO",
+      -14.7
+     ]
+    ],
+    "etf": {
+     "symbol": "XLC",
+     "r1": 1.32,
+     "r5": 2.73,
+     "r20": 3.18
+    },
+    "news_count": 17,
+    "headlines": [
+     {
+      "t": "2026-12-11T18:01",
+      "symbols": [
+       "SPOT"
+      ],
+      "headline": "Morgan Stanley Maintains Bullish Rating and Raises Spotify Price Target",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T16:01",
+      "symbols": [
+       "T"
+      ],
+      "headline": "AT&T Joins 6G Technology Leadership Coalition",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T16:01",
+      "symbols": [
+       "VZ"
+      ],
+      "headline": "Verizon Joins 6G Technology Leadership Coalition",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T14:31",
+      "symbols": [
+       "TMUS"
+      ],
+      "headline": "Serve Robotics and T-Mobile Announce Strategic Partnership to Advance Physical AI",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T13:01",
+      "symbols": [
+       "T"
+      ],
+      "headline": "AT&T CEO John Stankey Signals Openness to Additional Satellite Partnerships",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T12:32",
+      "symbols": [
+       "SKYD"
+      ],
+      "headline": "Morgan Stanley Adjusts Price Target on Paramount Skydance",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T12:32",
+      "symbols": [
+       "FWONA"
+      ],
+      "headline": "Citigroup Downgrades Liberty Media Formula One Group to Neutral",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T11:31",
+      "symbols": [
+       "T"
+      ],
+      "headline": "AT&T and Ericsson Collaborate on Cloud RAN AI Software Deployment",
+      "source": "fiscal.ai"
+     }
+    ]
+   },
+   "Consumi di base": {
+    "n": 57,
+    "r1": -0.45,
+    "r5": -3.63,
+    "r20": -2.81,
+    "pct_above_50d": 45.6,
+    "rvol": 1.0,
+    "leaders": [
+     [
+      "CELH",
+      4.6
+     ],
+     [
+      "SAM",
+      2.1
+     ],
+     [
+      "MICC",
+      1.5
+     ],
+     [
+      "HSY",
+      0.6
+     ],
+     [
+      "SMPL",
+      0.4
+     ]
+    ],
+    "laggards": [
+     [
+      "COCO",
+      -9.9
+     ],
+     [
+      "FIZZ",
+      -10.2
+     ],
+     [
+      "MAMA",
+      -24.7
+     ]
+    ],
+    "etf": {
+     "symbol": "XLP",
+     "r1": -0.7,
+     "r5": -3.61,
+     "r20": -1.95
+    },
+    "news_count": 12,
+    "headlines": [
+     {
+      "t": "2026-12-11T21:32",
+      "symbols": [
+       "MNST"
+      ],
+      "headline": "2027 Schedule Announced for Monster Energy AMA Amateur National Motocross Championship",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T20:01",
+      "symbols": [
+       "PM"
+      ],
+      "headline": "Insider Transaction: Group Controller Receives Shares",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "LW"
+      ],
+      "headline": "Jefferies Maintains Buy Rating for Lamb Weston",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:01",
+      "symbols": [
+       "MDLZ"
+      ],
+      "headline": "Mondelēz International Declares Regular Quarterly Dividend",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T14:32",
+      "symbols": [
+       "GIS"
+      ],
+      "headline": "Reports Suggest Froneri Evaluating Potential Interest in General Mills' Häagen-Dazs Business",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T14:32",
+      "symbols": [
+       "GIS"
+      ],
+      "headline": "BofA Securities Adjusts Price Target on General Mills to $36",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T13:02",
+      "symbols": [
+       "BG"
+      ],
+      "headline": "BAWAG Group Supports PTSB's Appeal Against Irish High Court Takeover Ruling",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T11:32",
+      "symbols": [
+       "MO"
+      ],
+      "headline": "Altria and Japan Tobacco Reportedly Planning Joint Takeover Bid for Imperial Brands",
+      "source": "fiscal.ai"
+     }
+    ]
+   },
+   "Consumi discrezionali": {
+    "n": 286,
+    "r1": 0.81,
+    "r5": -2.68,
+    "r20": -2.06,
+    "pct_above_50d": 50.3,
+    "rvol": 1.1,
+    "leaders": [
+     [
+      "MOD",
+      77.4
+     ],
+     [
+      "CHWY",
+      32.2
+     ],
+     [
+      "MANU",
+      15.6
+     ],
+     [
+      "CPRT",
+      12.8
+     ],
+     [
+      "XPEV",
+      10.4
+     ]
+    ],
+    "laggards": [
+     [
+      "KRUS",
+      -19.5
+     ],
+     [
+      "BIRK",
+      -24.2
+     ],
+     [
+      "RH",
+      -34.1
+     ]
+    ],
+    "etf": {
+     "symbol": "XLY",
+     "r1": 0.8,
+     "r5": -3.9,
+     "r20": -4.31
+    },
+    "news_count": 88,
+    "headlines": [
+     {
+      "t": "2026-12-11T21:32",
+      "symbols": [
+       "AMZN"
+      ],
+      "headline": "AWS CEO Matt Garman Comments on Nvidia Chip Competition",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T21:31",
+      "symbols": [
+       "MAR"
+      ],
+      "headline": "Frasers House, a Luxury Collection Hotel, Singapore Highlights Corporate Event Capabilities",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T21:31",
+      "symbols": [
+       "DIS"
+      ],
+      "headline": "Disneyland Hotel Workers Authorize Strike",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T21:02",
+      "symbols": [
+       "RACE"
+      ],
+      "headline": "BofA Securities Maintains Buy Rating and Raises Price Target for Ferrari",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T20:02",
+      "symbols": [
+       "AMZN"
+      ],
+      "headline": "Amazon Announces AI-Powered Initiatives at Amazon Smbhav in India",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T20:02",
+      "symbols": [
+       "AMZN"
+      ],
+      "headline": "Amazon to Invest $3 Billion in Sidney, Ohio Data Center Campus",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T20:02",
+      "symbols": [
+       "CVS"
+      ],
+      "headline": "CVS Health Provides Guidance on Year-End FSA and HSA Benefit Utilization",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T20:01",
+      "symbols": [
+       "SBUX"
+      ],
+      "headline": "Starbucks Launches Eight New Coffeehouse-Inspired Creamer Flavors",
+      "source": "fiscal.ai"
+     }
+    ]
+   },
+   "Energia": {
+    "n": 139,
+    "r1": -4.6,
+    "r5": -6.15,
+    "r20": -8.61,
+    "pct_above_50d": 10.8,
+    "rvol": 1.38,
+    "leaders": [
+     [
+      "VAL",
+      10.4
+     ],
+     [
+      "BIPC",
+      8.2
+     ],
+     [
+      "GTE",
+      4.1
+     ],
+     [
+      "TGS",
+      2.2
+     ],
+     [
+      "NE",
+      1.1
+     ]
+    ],
+    "laggards": [
+     [
+      "HPK",
+      -19.9
+     ],
+     [
+      "TTI",
+      -20.3
+     ],
+     [
+      "BKV",
+      -36.0
+     ]
+    ],
+    "etf": {
+     "symbol": "XLE",
+     "r1": -4.81,
+     "r5": -6.5,
+     "r20": -8.57
+    },
+    "news_count": 53,
+    "headlines": [
+     {
+      "t": "2026-12-11T19:04",
+      "symbols": [
+       "HP"
+      ],
+      "headline": "UBS Adjusts Price Target on Helmerich & Payne to $47 From $50, Maintains Buy Rating",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:04",
+      "symbols": [
+       "CRK"
+      ],
+      "headline": "UBS Adjusts Price Target on Comstock Resources to $10 From $14",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:04",
+      "symbols": [
+       "MUR"
+      ],
+      "headline": "UBS Adjusts Price Target on Murphy Oil to $34 From $40, Keeps Neutral Rating",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:04",
+      "symbols": [
+       "AR"
+      ],
+      "headline": "UBS Adjusts Antero Resources Price Target to $55 From $54",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:03",
+      "symbols": [
+       "EQT"
+      ],
+      "headline": "UBS Adjusts EQT Corporation Price Target to $75",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:03",
+      "symbols": [
+       "SM"
+      ],
+      "headline": "UBS Adjusts Price Target on SM Energy to $47",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:03",
+      "symbols": [
+       "CRC"
+      ],
+      "headline": "UBS Adjusts Price Target on California Resources Corporation",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:03",
+      "symbols": [
+       "EXE"
+      ],
+      "headline": "UBS Adjusts Price Target on Expand Energy to $116 From $117",
+      "source": "fiscal.ai"
+     }
+    ]
+   },
+   "Finanza": {
+    "n": 444,
+    "r1": -1.34,
+    "r5": -5.34,
+    "r20": -11.14,
+    "pct_above_50d": 13.7,
+    "rvol": 1.32,
+    "leaders": [
+     [
+      "FRHC",
+      40.6
+     ],
+     [
+      "BLSH",
+      20.9
+     ],
+     [
+      "USDE",
+      19.2
+     ],
+     [
+      "QFIN",
+      13.1
+     ],
+     [
+      "VXX",
+      8.6
+     ]
+    ],
+    "laggards": [
+     [
+      "ASST",
+      -17.1
+     ],
+     [
+      "PFG",
+      -18.3
+     ],
+     [
+      "BHF",
+      -38.7
+     ]
+    ],
+    "etf": {
+     "symbol": "XLF",
+     "r1": -0.66,
+     "r5": -3.79,
+     "r20": -6.7
+    },
+    "news_count": 153,
+    "headlines": [
+     {
+      "t": "2026-12-11T21:32",
+      "symbols": [
+       "BX"
+      ],
+      "headline": "UBS Maintains Neutral Rating on Blackstone",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T21:32",
+      "symbols": [
+       "TFC"
+      ],
+      "headline": "Truist Securities Adjusts Price Target on Costco Wholesale",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T21:31",
+      "symbols": [
+       "CM"
+      ],
+      "headline": "Wells Fargo Initiates Coverage of Canadian Imperial Bank of Commerce with Overweight Rating",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T21:31",
+      "symbols": [
+       "ELV"
+      ],
+      "headline": "BJC HealthCare Accuses Anthem of Improperly Communicating Medicaid Plan Split",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T20:02",
+      "symbols": [
+       "AXP"
+      ],
+      "headline": "Cyber Incident at Principal Financial Impacts American Express 401(k) Plan",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T20:01",
+      "symbols": [
+       "SCHW"
+      ],
+      "headline": "Autonomous Research Adjusts Price Target on Charles Schwab to $102 From $98",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T20:01",
+      "symbols": [
+       "BLK"
+      ],
+      "headline": "BlackRock Discloses Opening Position in DCC Energy plc",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T20:01",
+      "symbols": [
+       "JPM"
+      ],
+      "headline": "JPMorgan Chase & Co. Increases Stake in Mitie Group PLC",
+      "source": "fiscal.ai"
+     }
+    ]
+   },
+   "Immobiliare": {
+    "n": 143,
+    "r1": 0.47,
+    "r5": -1.85,
+    "r20": -1.41,
+    "pct_above_50d": 51.0,
+    "rvol": 1.23,
+    "leaders": [
+     [
+      "VAC",
+      15.3
+     ],
+     [
+      "XRN",
+      8.3
+     ],
+     [
+      "DEI",
+      7.5
+     ],
+     [
+      "INN",
+      4.9
+     ],
+     [
+      "MFA",
+      4.6
+     ]
+    ],
+    "laggards": [
+     [
+      "BXMT",
+      -7.0
+     ],
+     [
+      "HHH",
+      -7.5
+     ],
+     [
+      "KREF",
+      -11.2
+     ]
+    ],
+    "etf": {
+     "symbol": "XLRE",
+     "r1": 0.46,
+     "r5": -1.78,
+     "r20": -1.78
+    },
+    "news_count": 57,
+    "headlines": [
+     {
+      "t": "2026-12-11T19:04",
+      "symbols": [
+       "KIM"
+      ],
+      "headline": "Jefferies Adjusts Price Target on Kimco Realty to $26 From $25",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:04",
+      "symbols": [
+       "CCI"
+      ],
+      "headline": "Morgan Stanley Revises Rating on Crown Castle to Neutral",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:04",
+      "symbols": [
+       "CCI"
+      ],
+      "headline": "Morgan Stanley Adjusts Price Target on Crown Castle to $95 From $85",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:04",
+      "symbols": [
+       "CCI"
+      ],
+      "headline": "Jefferies Adjusts Crown Castle Price Target to $86 From $83",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:04",
+      "symbols": [
+       "CCI"
+      ],
+      "headline": "Jefferies Downgrades Crown Castle to Sell",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:04",
+      "symbols": [
+       "ESS"
+      ],
+      "headline": "Jefferies Adjusts Price Target on Essex Property Trust to $320 From $304",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:04",
+      "symbols": [
+       "SBAC"
+      ],
+      "headline": "Jefferies & Co Adjusts SBA Communications Price Target to $171 From $165",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:03",
+      "symbols": [
+       "UDR"
+      ],
+      "headline": "Jefferies Adjusts Price Target on UDR to $42 From $41",
+      "source": "fiscal.ai"
+     }
+    ]
+   },
+   "Industria": {
+    "n": 349,
+    "r1": 0.59,
+    "r5": -3.6,
+    "r20": -2.93,
+    "pct_above_50d": 40.7,
+    "rvol": 1.18,
+    "leaders": [
+     [
+      "AVAV",
+      30.5
+     ],
+     [
+      "CRTO",
+      23.6
+     ],
+     [
+      "AGLT",
+      22.0
+     ],
+     [
+      "AIOK",
+      19.3
+     ],
+     [
+      "MMYT",
+      17.8
+     ]
+    ],
+    "laggards": [
+     [
+      "OIS",
+      -16.8
+     ],
+     [
+      "MEC",
+      -18.7
+     ],
+     [
+      "SYM",
+      -19.9
+     ]
+    ],
+    "etf": {
+     "symbol": "XLI",
+     "r1": 0.66,
+     "r5": -4.17,
+     "r20": -3.49
+    },
+    "news_count": 67,
+    "headlines": [
+     {
+      "t": "2026-12-11T19:03",
+      "symbols": [
+       "WFRD"
+      ],
+      "headline": "UBS Adjusts Price Target on Weatherford International to $106 From $111",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "NEO"
+      ],
+      "headline": "xCures and NeoGenomics Present Two Breast Cancer Studies at SABCS 2026",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "FTI"
+      ],
+      "headline": "UBS Adjusts Price Target on TechnipFMC",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "STGW"
+      ],
+      "headline": "Allison Worldwide Launches European Advisory Board",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "IT"
+      ],
+      "headline": "Gartner Survey Finds 35% of Organizations Remain in AI Pilot Phase",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "MDA"
+      ],
+      "headline": "Stifel Maintains Buy Rating on MDA Space, Adjusts Price Target",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "J"
+      ],
+      "headline": "Jacobs Selected to Support BHP's Minerals Australia Operations",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "JBHT"
+      ],
+      "headline": "BofA Securities Maintains Buy Rating on J.B. Hunt Transport Services, Adjusts Price Target",
+      "source": "fiscal.ai"
+     }
+    ]
+   },
+   "Materiali": {
+    "n": 174,
+    "r1": 0.64,
+    "r5": -4.9,
+    "r20": -7.78,
+    "pct_above_50d": 24.7,
+    "rvol": 1.06,
+    "leaders": [
+     [
+      "MATW",
+      16.5
+     ],
+     [
+      "BOOM",
+      3.8
+     ],
+     [
+      "PKX",
+      3.5
+     ],
+     [
+      "GFI",
+      3.4
+     ],
+     [
+      "HWM",
+      2.5
+     ]
+    ],
+    "laggards": [
+     [
+      "OLN",
+      -16.6
+     ],
+     [
+      "HUN",
+      -16.8
+     ],
+     [
+      "IP",
+      -170.9
+     ]
+    ],
+    "etf": {
+     "symbol": "XLB",
+     "r1": 0.22,
+     "r5": -5.19,
+     "r20": -4.74
+    },
+    "news_count": 44,
+    "headlines": [
+     {
+      "t": "2026-12-11T19:04",
+      "symbols": [
+       "HCC"
+      ],
+      "headline": "UBS Adjusts Price Target on Warrior Met Coal to $95 From $97, Maintains Buy Rating",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:03",
+      "symbols": [
+       "FNV"
+      ],
+      "headline": "Analysts Update Price Targets for Franco-Nevada Corporation",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "AA"
+      ],
+      "headline": "Jefferies Maintains Alcoa With Buy Rating and Raises Price Target to $55",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "REYN"
+      ],
+      "headline": "Rita Fisher, CIO and EVP of Supply Chain at Reynolds Consumer Products, Appointed to TraceLink Board",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "AUGO"
+      ],
+      "headline": "Director Bruno Sousa Mauad Sells 20,000 Shares of Aura Minerals Inc.",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T17:02",
+      "symbols": [
+       "VALE"
+      ],
+      "headline": "Jefferies Names Vale as a Top Pick in Mining Sector",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T16:03",
+      "symbols": [
+       "FCX"
+      ],
+      "headline": "UBS Adjusts Price Target on Freeport-McMoRan to $75 From $85",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T16:03",
+      "symbols": [
+       "SCCO"
+      ],
+      "headline": "UBS Cuts Price Target on Southern Copper to $160 From $180",
+      "source": "fiscal.ai"
+     }
+    ]
+   },
+   "Salute": {
+    "n": 381,
+    "r1": 0.29,
+    "r5": -3.98,
+    "r20": -0.98,
+    "pct_above_50d": 51.7,
+    "rvol": 1.14,
+    "leaders": [
+     [
+      "MBX",
+      30.1
+     ],
+     [
+      "BBNX",
+      25.0
+     ],
+     [
+      "DNTH",
+      16.6
+     ],
+     [
+      "IRTC",
+      12.1
+     ],
+     [
+      "VKTX",
+      10.8
+     ]
+    ],
+    "laggards": [
+     [
+      "ODTX",
+      -26.3
+     ],
+     [
+      "SCTX",
+      -30.5
+     ],
+     [
+      "COGT",
+      -37.7
+     ]
+    ],
+    "etf": {
+     "symbol": "XLV",
+     "r1": -0.1,
+     "r5": -3.19,
+     "r20": -4.46
+    },
+    "news_count": 72,
+    "headlines": [
+     {
+      "t": "2026-12-11T21:31",
+      "symbols": [
+       "LLY"
+      ],
+      "headline": "FDA Approves Lilly's Foundayo (orforglipron) for Type 2 Diabetes",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T20:01",
+      "symbols": [
+       "MDT"
+      ],
+      "headline": "Medtronic Announces Potential Exit from Slower-Growing China Business Segments",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:03",
+      "symbols": [
+       "WRBY"
+      ],
+      "headline": "Warby Parker Begins Retail Sales of Google-Samsung AI Smart Glasses",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:03",
+      "symbols": [
+       "MBX"
+      ],
+      "headline": "MBX Biosciences Prices $400 Million Public Offering",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "HIMS"
+      ],
+      "headline": "J.P. Morgan Maintains Hold Rating and Lowers Price Target for Hims & Hers Health",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "ALNY"
+      ],
+      "headline": "Bank of America Maintains Bullish Rating on Alnylam Pharmaceuticals",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "ISRG"
+      ],
+      "headline": "Allegheny Health Network Orders 24 da Vinci 5 Surgical Systems",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T18:01",
+      "symbols": [
+       "ROIV"
+      ],
+      "headline": "H.C. Wainwright Maintains Buy Rating and Raises Price Target for Roivant Sciences",
+      "source": "fiscal.ai"
+     }
+    ]
+   },
+   "Tecnologia": {
+    "n": 440,
+    "r1": 0.48,
+    "r5": -4.37,
+    "r20": -6.48,
+    "pct_above_50d": 30.9,
+    "rvol": 1.0,
+    "leaders": [
+     [
+      "FEIM",
+      30.7
+     ],
+     [
+      "SENS",
+      22.4
+     ],
+     [
+      "RBLX",
+      19.8
+     ],
+     [
+      "APP",
+      15.8
+     ],
+     [
+      "SHOP",
+      13.8
+     ]
+    ],
+    "laggards": [
+     [
+      "APLD",
+      -26.4
+     ],
+     [
+      "BRUN",
+      -28.5
+     ],
+     [
+      "MEI",
+      -46.2
+     ]
+    ],
+    "etf": {
+     "symbol": "XLK",
+     "r1": 1.21,
+     "r5": -2.95,
+     "r20": -10.19
+    },
+    "news_count": 151,
+    "headlines": [
+     {
+      "t": "2026-12-11T21:32",
+      "symbols": [
+       "ADI"
+      ],
+      "headline": "Analog Devices Insider Sold Shares Worth $953,152",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T21:32",
+      "symbols": [
+       "GOOG"
+      ],
+      "headline": "J.P. Morgan Maintains Buy Rating and $375 Price Target on Alphabet",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T21:31",
+      "symbols": [
+       "DDOG"
+      ],
+      "headline": "Stifel Maintains Buy Rating and $245 Price Target for Datadog",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T21:31",
+      "symbols": [
+       "QCOM"
+      ],
+      "headline": "Qualcomm Joins New 6G Technology Leadership Coalition",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T21:31",
+      "symbols": [
+       "IBM"
+      ],
+      "headline": "Oppenheimer Analyzes IBM's Quantum Computing Growth Potential",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T21:01",
+      "symbols": [
+       "SAP"
+      ],
+      "headline": "KaarTech and Lyzr Announce Joint AI-Driven Managed Services for SAP Environments",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T20:02",
+      "symbols": [
+       "ORCL"
+      ],
+      "headline": "Mizuho Adjusts Price Target for Oracle",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T20:01",
+      "symbols": [
+       "SPCX"
+      ],
+      "headline": "SpaceX Successfully Executes NROL-53 Mission",
+      "source": "fiscal.ai"
+     }
+    ]
+   },
+   "Utility": {
+    "n": 76,
+    "r1": -1.57,
+    "r5": -4.18,
+    "r20": -2.85,
+    "pct_above_50d": 44.7,
+    "rvol": 1.22,
+    "leaders": [
+     [
+      "KEP",
+      2.8
+     ],
+     [
+      "NWE",
+      2.6
+     ],
+     [
+      "AWR",
+      2.5
+     ],
+     [
+      "BKH",
+      2.2
+     ],
+     [
+      "PAM",
+      1.7
+     ]
+    ],
+    "laggards": [
+     [
+      "ORA",
+      -11.8
+     ],
+     [
+      "XIFR",
+      -16.4
+     ],
+     [
+      "NNE",
+      -19.3
+     ]
+    ],
+    "etf": {
+     "symbol": "XLU",
+     "r1": -2.5,
+     "r5": -5.85,
+     "r20": -4.57
+    },
+    "news_count": 24,
+    "headlines": [
+     {
+      "t": "2026-12-11T21:01",
+      "symbols": [
+       "DTE"
+      ],
+      "headline": "Deutsche Telekom AG Reports Share Buy-Back Progress",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "CMS"
+      ],
+      "headline": "CMS Energy Executive Vice President & Chief Operating Officer Tonya L. Berry Sells 2,800 Shares",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "EIX"
+      ],
+      "headline": "Energy Safety Denies Southern California Edison's 2026 Executive Incentive Compensation Structure",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T18:01",
+      "symbols": [
+       "DTE"
+      ],
+      "headline": "Jan Hofmeyr, Member of the Managing Body, Discloses Share Purchase",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T14:33",
+      "symbols": [
+       "CEG"
+      ],
+      "headline": "Goldman Sachs Adjusts Price Target on Constellation Energy to $313 From $318",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T14:33",
+      "symbols": [
+       "ED"
+      ],
+      "headline": "Goldman Sachs Adjusts Price Target on Consolidated Edison to $109 From $107",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T14:32",
+      "symbols": [
+       "PPL"
+      ],
+      "headline": "BMO Capital Adjusts PPL Corporation Price Target to $38",
+      "source": "fiscal.ai"
+     },
+     {
+      "t": "2026-12-11T14:32",
+      "symbols": [
+       "POR"
+      ],
+      "headline": "Ben Felton Departs Portland General Electric to Rejoin DTE Energy",
+      "source": "fiscal.ai"
+     }
+    ]
+   }
+  },
+  "positions": [
+   {
+    "symbol": "AAOI",
+    "sector": "Tecnologia",
+    "qty": "21.642715647",
+    "unrealized_pl": "-240.320671",
+    "metrics": {
+     "close": 34.99,
+     "r1": 1.54,
+     "r5": -10.85,
+     "r20": -33.79,
+     "a50": false,
+     "a200": false,
+     "hi20": false,
+     "lo20": false,
+     "rvol": 0.56
+    },
+    "headlines": []
+   },
+   {
+    "symbol": "AXTI",
+    "sector": "Tecnologia",
+    "qty": "27.12035565",
+    "unrealized_pl": "-82.498359",
+    "metrics": {
+     "close": 33.66,
+     "r1": 3.03,
+     "r5": -8.28,
+     "r20": -22.69,
+     "a50": false,
+     "a200": false,
+     "hi20": false,
+     "lo20": false,
+     "rvol": 0.42
+    },
+    "headlines": []
+   },
+   {
+    "symbol": "CDNA",
+    "sector": "Salute",
+    "qty": "12.96318382",
+    "unrealized_pl": "51.982367",
+    "metrics": {
+     "close": 81.17,
+     "r1": 2.84,
+     "r5": -2.49,
+     "r20": 1.7,
+     "a50": true,
+     "a200": true,
+     "hi20": false,
+     "lo20": false,
+     "rvol": 1.78
+    },
+    "headlines": [
+     "CareDx to Participate in the 45th Annual J.P. Morgan Healthcare Conference"
+    ]
+   },
+   {
+    "symbol": "HBAN",
+    "sector": "Finanza",
+    "qty": "-63",
+    "unrealized_pl": "187.677",
+    "metrics": {
+     "close": 12.64,
+     "r1": -6.65,
+     "r5": -11.61,
+     "r20": -19.64,
+     "a50": false,
+     "a200": false,
+     "hi20": false,
+     "lo20": true,
+     "rvol": 5.97
+    },
+    "headlines": [
+     "Huntington Bancshares Investigating Cybersecurity Breach"
+    ]
+   },
+   {
+    "symbol": "KEY",
+    "sector": "Finanza",
+    "qty": "-46",
+    "unrealized_pl": "154.56",
+    "metrics": {
+     "close": 17.91,
+     "r1": -2.02,
+     "r5": -6.82,
+     "r20": -15.2,
+     "a50": false,
+     "a200": false,
+     "hi20": false,
+     "lo20": true,
+     "rvol": 1.05
+    },
+    "headlines": []
+   },
+   {
+    "symbol": "LITE",
+    "sector": "Tecnologia",
+    "qty": "1.828829733",
+    "unrealized_pl": "52.968719",
+    "metrics": {
+     "close": 574.78,
+     "r1": 4.01,
+     "r5": -0.53,
+     "r20": -7.98,
+     "a50": false,
+     "a200": false,
+     "hi20": false,
+     "lo20": false,
+     "rvol": 1.09
+    },
+    "headlines": [
+     "Marvell Technology CEO Defends Proposed Acquisition of Lumentum Holdings"
+    ]
+   },
+   {
+    "symbol": "MRNA",
+    "sector": "Salute",
+    "qty": "4.612564376",
+    "unrealized_pl": "92.200522",
+    "metrics": {
+     "close": 235.11,
+     "r1": -1.5,
+     "r5": -7.2,
+     "r20": 1.63,
+     "a50": true,
+     "a200": true,
+     "hi20": false,
+     "lo20": false,
+     "rvol": 1.17
+    },
+    "headlines": [
+     "EMA Committee Recommends Approval of Moderna's Influenza Vaccine mFlusiva",
+     "Moderna Executives Execute Stock Unit Conversions"
+    ]
+   },
+   {
+    "symbol": "MU",
+    "sector": "Tecnologia",
+    "qty": "1.384132005",
+    "unrealized_pl": "52.181785",
+    "metrics": {
+     "close": 756.75,
+     "r1": 6.62,
+     "r5": 4.08,
+     "r20": -5.22,
+     "a50": false,
+     "a200": false,
+     "hi20": false,
+     "lo20": false,
+     "rvol": 1.14
+    },
+    "headlines": [
+     "Micron Technology to Dispatch Qualified Samples of LPDDR6 Memory"
+    ]
+   },
+   {
+    "symbol": "MXL",
+    "sector": "Tecnologia",
+    "qty": "19.676898858",
+    "unrealized_pl": "-137.738292",
+    "metrics": {
+     "close": 43.6,
+     "r1": 2.78,
+     "r5": -6.03,
+     "r20": -26.05,
+     "a50": false,
+     "a200": false,
+     "hi20": false,
+     "lo20": false,
+     "rvol": 0.59
+    },
+    "headlines": []
+   },
+   {
+    "symbol": "SNDK",
+    "sector": "Tecnologia",
+    "qty": "9.838413376",
+    "unrealized_pl": "-153.479249",
+    "metrics": {
+     "close": 85.59,
+     "r1": 0.19,
+     "r5": -16.46,
+     "r20": -26.96,
+     "a50": false,
+     "a200": false,
+     "hi20": false,
+     "lo20": false,
+     "rvol": 0.76
+    },
+    "headlines": [
+     "Barclays Maintains Buy Rating on SanDisk",
+     "SanDisk Corporation Presents at Barclays 24th Annual Global Technology Conference"
+    ]
+   },
+   {
+    "symbol": "SPY",
+    "sector": "ETF",
+    "qty": "6.708443466",
+    "unrealized_pl": "-257.187554",
+    "metrics": {
+     "close": 705.29,
+     "r1": 0.25,
+     "r5": -3.13,
+     "r20": -6.85,
+     "a50": false,
+     "a200": false,
+     "hi20": false,
+     "lo20": false,
+     "rvol": 1.02
+    },
+    "headlines": []
+   },
+   {
+    "symbol": "SSO",
+    "sector": "ETF",
+    "qty": "76.414499847",
+    "unrealized_pl": "-544.00835",
+    "metrics": {
+     "close": 58.02,
+     "r1": 0.54,
+     "r5": -6.37,
+     "r20": -14.18,
+     "a50": false,
+     "a200": false,
+     "hi20": false,
+     "lo20": false,
+     "rvol": 0.78
+    },
+    "headlines": []
+   },
+   {
+    "symbol": "TWST",
+    "sector": "Salute",
+    "qty": "9.529972362",
+    "unrealized_pl": "-63.183717",
+    "metrics": {
+     "close": 98.44,
+     "r1": -2.2,
+     "r5": -10.57,
+     "r20": -13.82,
+     "a50": false,
+     "a200": false,
+     "hi20": false,
+     "lo20": true,
+     "rvol": 6.7
+    },
+    "headlines": []
+   },
+   {
+    "symbol": "TXG",
+    "sector": "Tecnologia",
+    "qty": "17.893410706",
+    "unrealized_pl": "70.761694",
+    "metrics": {
+     "close": 59.96,
+     "r1": 2.51,
+     "r5": -1.37,
+     "r20": 1.46,
+     "a50": false,
+     "a200": true,
+     "hi20": false,
+     "lo20": false,
+     "rvol": 1.23
+    },
+    "headlines": []
+   },
+   {
+    "symbol": "XLF",
+    "sector": "ETF",
+    "qty": "33.709099269",
+    "unrealized_pl": "-138.712101",
+    "metrics": {
+     "close": 54.31,
+     "r1": -0.66,
+     "r5": -3.79,
+     "r20": -6.7,
+     "a50": false,
+     "a200": true,
+     "hi20": false,
+     "lo20": true,
+     "rvol": 0.99
+    },
+    "headlines": []
+   },
+   {
+    "symbol": "XLP261218C00095000",
+    "sector": null,
+    "qty": "1",
+    "unrealized_pl": "-140",
+    "metrics": {},
+    "headlines": []
+   },
+   {
+    "symbol": "XLV261218C00195000",
+    "sector": null,
+    "qty": "1",
+    "unrealized_pl": "-265",
+    "metrics": {},
+    "headlines": []
+   }
+  ],
+  "themes": {
+   "Intelligenza artificiale": {
+    "news_count": 109,
+    "news_avg_prev": 98.5,
+    "heat": 1.11,
+    "basket_r1": 2.07,
+    "basket_r5": -2.24,
+    "basket_r20": -14.89,
+    "movers": [
+     [
+      "GOOGL",
+      -1.2
+     ],
+     [
+      "MSFT",
+      -0.4
+     ],
+     [
+      "AVGO",
+      8.7
+     ],
+     [
+      "MU",
+      6.6
+     ]
+    ],
+    "headlines": [
+     {
+      "t": "2026-12-11T21:32",
+      "symbols": [
+       "AMZN"
+      ],
+      "headline": "AWS CEO Matt Garman Comments on Nvidia Chip Competition"
+     },
+     {
+      "t": "2026-12-11T21:01",
+      "symbols": [
+       "SAP"
+      ],
+      "headline": "KaarTech and Lyzr Announce Joint AI-Driven Managed Services for SAP Environments"
+     },
+     {
+      "t": "2026-12-11T20:02",
+      "symbols": [
+       "AMZN"
+      ],
+      "headline": "Amazon Announces AI-Powered Initiatives at Amazon Smbhav in India"
+     },
+     {
+      "t": "2026-12-11T20:02",
+      "symbols": [
+       "AMZN"
+      ],
+      "headline": "Amazon to Invest $3 Billion in Sidney, Ohio Data Center Campus"
+     },
+     {
+      "t": "2026-12-11T19:03",
+      "symbols": [
+       "WRBY"
+      ],
+      "headline": "Warby Parker Begins Retail Sales of Google-Samsung AI Smart Glasses"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "VRT"
+      ],
+      "headline": "Vertiv Participates in $320 Million Series B Funding for Karman Industries"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "IT"
+      ],
+      "headline": "Gartner Survey Finds 35% of Organizations Remain in AI Pilot Phase"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "AMD"
+      ],
+      "headline": "AMD and Sabi Announce Collaboration for Brain-AI Interface"
+     }
+    ]
+   },
+   "Energia per l'AI": {
+    "news_count": 12,
+    "news_avg_prev": 15.5,
+    "heat": 0.78,
+    "basket_r1": -1.47,
+    "basket_r5": -6.54,
+    "basket_r20": -10.77,
+    "movers": [
+     [
+      "VST",
+      -4.7
+     ],
+     [
+      "CEG",
+      -3.1
+     ],
+     [
+      "VRT",
+      1.1
+     ],
+     [
+      "TLN",
+      0.8
+     ]
+    ],
+    "headlines": [
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "MIR"
+      ],
+      "headline": "Paragon Energy Solutions, a Mirion Technologies Company, Awarded $6.3 Million TANDF Grant"
+     },
+     {
+      "t": "2026-12-11T16:32",
+      "symbols": [
+       "PNE3"
+      ],
+      "headline": "PNE AG Welcomes Adoption of EEG Amendment and Grid Connection Package"
+     },
+     {
+      "t": "2026-12-11T15:31",
+      "symbols": [
+       "ENEL"
+      ],
+      "headline": "Enel Renews Electricity Distribution Concession in Rio de Janeiro"
+     },
+     {
+      "t": "2026-12-11T15:31",
+      "symbols": [
+       "SU"
+      ],
+      "headline": "Schneider Electric Advisory Services Supports Royal Cosun Renewable Procurement"
+     },
+     {
+      "t": "2026-12-11T14:32",
+      "symbols": [
+       "POR"
+      ],
+      "headline": "Ben Felton Departs Portland General Electric to Rejoin DTE Energy"
+     },
+     {
+      "t": "2026-12-11T14:04",
+      "symbols": [
+       "NGG"
+      ],
+      "headline": "Berenberg Maintains 'Hold' Rating on National Grid plc, Citing Confidence in Investment Plan"
+     },
+     {
+      "t": "2026-12-11T14:02",
+      "symbols": [
+       "NNE"
+      ],
+      "headline": "Titan Partners Initiates Coverage of NANO Nuclear Energy with Buy Rating"
+     },
+     {
+      "t": "2026-12-11T12:01",
+      "symbols": [
+       "FORTUM"
+      ],
+      "headline": "Fortum Releases AFRY Study on Economic Impact of New Nuclear Power in Finland"
+     }
+    ]
+   },
+   "Petrolio e gas": {
+    "news_count": 12,
+    "news_avg_prev": 13.7,
+    "heat": 0.87,
+    "basket_r1": -5.28,
+    "basket_r5": -7.1,
+    "basket_r20": -11.22,
+    "movers": [
+     [
+      "HAL",
+      -8.0
+     ],
+     [
+      "XOP",
+      -5.8
+     ],
+     [
+      "OXY",
+      -4.7
+     ],
+     [
+      "XLE",
+      -4.8
+     ]
+    ],
+    "headlines": [
+     {
+      "t": "2026-12-11T19:04",
+      "symbols": [
+       "MUR"
+      ],
+      "headline": "UBS Adjusts Price Target on Murphy Oil to $34 From $40, Keeps Neutral Rating"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "MGY"
+      ],
+      "headline": "UBS Adjusts Price Target on Magnolia Oil & Gas to $30 From $35"
+     },
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "AAL"
+      ],
+      "headline": "US Airline Shares Rise as Crude Oil Prices Decline"
+     },
+     {
+      "t": "2026-12-11T16:01",
+      "symbols": [
+       "2222"
+      ],
+      "headline": "Saudi Aramco Resumes Crude Oil Loading at Egypt's Sidi Kerir Terminal"
+     },
+     {
+      "t": "2026-12-11T14:04",
+      "symbols": [
+       "TAO"
+      ],
+      "headline": "TAG Oil Provides Operational Update on T-200 Well in Egypt"
+     },
+     {
+      "t": "2026-12-11T14:03",
+      "symbols": [
+       "HME"
+      ],
+      "headline": "Hemisphere Energy Reports Fire Incident at Atlee Buffalo Oil Battery"
+     },
+     {
+      "t": "2026-12-11T14:01",
+      "symbols": [
+       "600938"
+      ],
+      "headline": "Offshore Oil Engineering Co., Ltd. Commences Construction on Qatar NFPS COMP5 EPC Project"
+     },
+     {
+      "t": "2026-12-11T12:31",
+      "symbols": [
+       "WTRG"
+      ],
+      "headline": "Peoples Natural Gas and Oncourse Home Solutions Complete Sale of Peoples Protection Program and Reliable HomeWorks Businesses"
+     }
+    ]
+   },
+   "Guerra e difesa": {
+    "news_count": 20,
+    "news_avg_prev": 18.9,
+    "heat": 1.06,
+    "basket_r1": -0.13,
+    "basket_r5": -1.43,
+    "basket_r20": 2.39,
+    "movers": [
+     [
+      "LMT",
+      -1.3
+     ],
+     [
+      "GD",
+      -1.3
+     ],
+     [
+      "ITA",
+      1.3
+     ],
+     [
+      "GLD",
+      0.8
+     ]
+    ],
+    "headlines": [
+     {
+      "t": "2026-12-11T19:01",
+      "symbols": [
+       "SAF"
+      ],
+      "headline": "Safran Identified as Participant in France-Led Freyja Defense Coalition"
+     },
+     {
+      "t": "2026-12-11T17:31",
+      "symbols": [
+       "PTSB"
+      ],
+      "headline": "Permanent TSB to Appeal High Court Refusal of BAWAG Takeover"
+     },
+     {
+      "t": "2026-12-11T17:02",
+      "symbols": [
+       "RHM"
+      ],
+      "headline": "Leonardo Integrates Joint Venture with Rheinmetall into New Land Platforms Division"
+     },
+     {
+      "t": "2026-12-11T17:02",
+      "symbols": [
+       "IVG"
+      ],
+      "headline": "Leonardo Creates New Land Platforms & Defence Systems Division Integrating IDV"
+     },
+     {
+      "t": "2026-12-11T17:02",
+      "symbols": [
+       "EMBJ"
+      ],
+      "headline": "First Flight of Embraer C-390M for the Austrian Armed Forces"
+     },
+     {
+      "t": "2026-12-11T16:01",
+      "symbols": [
+       "VAIAS"
+      ],
+      "headline": "Vaisala Secures EUR 16 Million Meteorological Modernization Contract in Ukraine"
+     },
+     {
+      "t": "2026-12-11T14:05",
+      "symbols": [
+       "BURU"
+      ],
+      "headline": "Nuburu Initiates 2027 Revenue Guidance"
+     },
+     {
+      "t": "2026-12-11T14:04",
+      "symbols": [
+       "SKUR"
+      ],
+      "headline": "Sekur Private Data Signs Distributor Agreement with W.S. Darley & Co."
+     }
+    ]
+   },
+   "Tassi e Fed": {
+    "news_count": 5,
+    "news_avg_prev": 4.4,
+    "heat": 1.15,
+    "basket_r1": -0.03,
+    "basket_r5": -3.86,
+    "basket_r20": -3.9,
+    "movers": [
+     [
+      "KRE",
+      -1.9
+     ],
+     [
+      "XLF",
+      -0.7
+     ],
+     [
+      "ITB",
+      0.7
+     ],
+     [
+      "XLRE",
+      0.5
+     ]
+    ],
+    "headlines": [
+     {
+      "t": "2026-12-11T14:03",
+      "symbols": [
+       "HODL"
+      ],
+      "headline": "Sol Strategies Extends Payment Deadline for Houdini Acquisition"
+     },
+     {
+      "t": "2026-12-11T11:01",
+      "symbols": [
+       "9984"
+      ],
+      "headline": "SoftBank Group Shares Decline Amid Global Tech Sell-Off"
+     },
+     {
+      "t": "2026-12-11T10:01",
+      "symbols": [
+       "SKHY"
+      ],
+      "headline": "SK hynix Shares Decline Amid Broader Market Sell-off Driven by AI Funding Concerns"
+     },
+     {
+      "t": "2026-12-10T23:01",
+      "symbols": [
+       "EIX"
+      ],
+      "headline": "Edison International Announces Leadership Changes"
+     },
+     {
+      "t": "2026-12-10T22:01",
+      "symbols": [
+       "BCS"
+      ],
+      "headline": "Barclays Economists Update U.S. Interest Rate Forecast"
+     }
+    ]
+   },
+   "Cina e dazi": {
+    "news_count": 11,
+    "news_avg_prev": 14.4,
+    "heat": 0.77,
+    "basket_r1": 2.26,
+    "basket_r5": 2.16,
+    "basket_r20": -4.57,
+    "movers": [
+     [
+      "AAPL",
+      -0.8
+     ],
+     [
+      "NVDA",
+      1.6
+     ],
+     [
+      "PDD",
+      4.6
+     ],
+     [
+      "JD",
+      3.3
+     ]
+    ],
+    "headlines": [
+     {
+      "t": "2026-12-11T20:01",
+      "symbols": [
+       "MDT"
+      ],
+      "headline": "Medtronic Announces Potential Exit from Slower-Growing China Business Segments"
+     },
+     {
+      "t": "2026-12-11T14:32",
+      "symbols": [
+       "ALB"
+      ],
+      "headline": "Albemarle Reportedly Exploring Sale of Lithium Refineries in China"
+     },
+     {
+      "t": "2026-12-11T14:01",
+      "symbols": [
+       "601628"
+      ],
+      "headline": "CMB International Issues Research Report on China Life Insurance"
+     },
+     {
+      "t": "2026-12-11T14:01",
+      "symbols": [
+       "BABA"
+      ],
+      "headline": "Alibaba's Amap Launches AI Star Map with Beijing Planetarium"
+     },
+     {
+      "t": "2026-12-11T13:01",
+      "symbols": [
+       "AIR"
+      ],
+      "headline": "Satair to Establish New Logistics Facility in Guangzhou"
+     },
+     {
+      "t": "2026-12-11T12:32",
+      "symbols": [
+       "UMG"
+      ],
+      "headline": "Universal Music Group and Temasek to Establish Joint Venture"
+     },
+     {
+      "t": "2026-12-11T12:31",
+      "symbols": [
+       "JPM"
+      ],
+      "headline": "JPMorgan Chase Advising Albemarle on Potential China Refinery Divestment"
+     },
+     {
+      "t": "2026-12-11T12:01",
+      "symbols": [
+       "601939"
+      ],
+      "headline": "China Construction Bank to Redeem $2 Billion Tier 2 Bonds in January"
+     }
+    ]
+   },
+   "Cripto": {
+    "news_count": 9,
+    "news_avg_prev": 8.1,
+    "heat": 1.11,
+    "basket_r1": -4.76,
+    "basket_r5": -5.6,
+    "basket_r20": -30.12,
+    "movers": [
+     [
+      "MARA",
+      -8.7
+     ],
+     [
+      "RIOT",
+      -7.5
+     ],
+     [
+      "IBIT",
+      -1.8
+     ],
+     [
+      "COIN",
+      -3.0
+     ]
+    ],
+    "headlines": [
+     {
+      "t": "2026-12-11T19:02",
+      "symbols": [
+       "TW"
+      ],
+      "headline": "Tradeweb Participates in Canton Network Governance Approval"
+     },
+     {
+      "t": "2026-12-11T14:05",
+      "symbols": [
+       "PWCM"
+      ],
+      "headline": "PowerCompute, Inc. Announces Preliminary November 2026 Bitcoin Mining Results"
+     },
+     {
+      "t": "2026-12-11T14:04",
+      "symbols": [
+       "MEDS"
+      ],
+      "headline": "DataMEDS AI Enters Blockchain Infrastructure Partnership with MindWave Innovations"
+     },
+     {
+      "t": "2026-12-11T14:04",
+      "symbols": [
+       "APUS"
+      ],
+      "headline": "MindWave Innovations Launches Public Testnet for MindChain Blockchain"
+     },
+     {
+      "t": "2026-12-11T14:04",
+      "symbols": [
+       "APUS"
+      ],
+      "headline": "Apimeds Subsidiary MindWave Signs Infrastructure Agreement with DataMEDS AI"
+     },
+     {
+      "t": "2026-12-11T12:31",
+      "symbols": [
+       "COIN"
+      ],
+      "headline": "Coinbase Increases Loan Limits for Crypto-Backed Lending"
+     },
+     {
+      "t": "2026-12-11T09:02",
+      "symbols": [
+       "SWC"
+      ],
+      "headline": "The Smarter Web Company Announces Additional Bitcoin Treasury Purchase"
+     },
+     {
+      "t": "2026-12-11T08:32",
+      "symbols": [
+       "3350"
+      ],
+      "headline": "Metaplanet Revises Capital Allocation Policy and Withdraws Bitcoin Accumulation Target"
+     }
+    ]
+   }
+  },
+  "red_flags": {
+   "SVRN": {
+    "grave": 1,
+    "attenzione": 0,
+    "headlines": [
+     "SVRN, Inc. Announces Financial Statement Restatement and Withdrawal of 2026 Guidance"
+    ]
+   },
+   "MA": {
+    "grave": 1,
+    "attenzione": 0,
+    "headlines": [
+     "Mastercard Partners with Credit Card Association of the Philippines for Anti-Fraud Campaign"
+    ]
+   }
+  },
+  "news_total": 1713,
+  "universe": 4208
+ },
+ "assessment": {
+  "market": {
+   "tone": -1,
+   "regime_change_risk": "alto",
+   "summary": "Dopo il crollo di giovedì il mercato si ferma: S&P +0,2%, Nasdaq +1,3% grazie ai chip (Broadcom +8,7%, Micron +6,6), ma i piccoli titoli calano e il petrolio crolla di circa il 7%. La paura scende un po' (VIX 23), ma i titoli ai minimi del mese (636) superano ancora di molto quelli ai massimi (122). Settimana chiusa con S&P -3,1%."
+  },
+  "sectors": {
+   "Tecnologia": {
+    "tone": -1,
+    "trend_change_risk": "alto",
+    "deep_dive": true,
+    "drivers": [
+     "Rimbalzo dei chip: Broadcom +8,7%, Micron +6,6%",
+     "Dubbi sul finanziamento dei data center",
+     "Marvell propone di comprare Lumentum"
+    ],
+    "why": "Rimbalza oggi ma -4,4% in settimana e solo il 31% dei titoli sopra la media di 50 giorni; qui sta gran parte delle nostre posizioni."
+   },
+   "Finanza": {
+    "tone": -2,
+    "trend_change_risk": "medio",
+    "deep_dive": true,
+    "drivers": [
+     "Huntington (HBAN) indaga su un attacco informatico",
+     "Banche regionali in calo",
+     "Tassi più alti"
+    ],
+    "why": "Il settore più debole: -11% in 20 giorni, solo il 14% dei titoli sopra la media, scambi sopra il normale; HBAN -6,7% oggi."
+   },
+   "Energia": {
+    "tone": -2,
+    "trend_change_risk": "alto",
+    "deep_dive": true,
+    "drivers": [
+     "Petrolio in crollo di circa il 7%"
+    ],
+    "why": "-4,6% oggi, solo l'11% dei titoli sopra la media: il calo del petrolio colpisce tutto il settore."
+   },
+   "Materiali": {
+    "tone": -1,
+    "trend_change_risk": "medio",
+    "deep_dive": false,
+    "drivers": [
+     "Domanda industriale debole"
+    ],
+    "why": "-7,8% nel mese, solo un quarto dei titoli sopra la media."
+   },
+   "Industria": {
+    "tone": -1,
+    "trend_change_risk": "medio",
+    "deep_dive": false,
+    "drivers": [
+     "Difesa e droni forti, il resto debole"
+    ],
+    "why": "-3,6% in settimana."
+   },
+   "Utility": {
+    "tone": -1,
+    "trend_change_risk": "medio",
+    "deep_dive": false,
+    "drivers": [
+     "Tassi più alti",
+     "Meno entusiasmo per l'energia ai data center"
+    ],
+    "why": "L'ETF perde il 5,8% in settimana: non fa più da rifugio."
+   },
+   "Consumi di base": {
+    "tone": -1,
+    "trend_change_risk": "medio",
+    "deep_dive": false,
+    "drivers": [
+     "Costco conti sopra le attese ma titolo debole"
+    ],
+    "why": "-3,6% in settimana, non ha protetto nel calo."
+   },
+   "Salute": {
+    "tone": 0,
+    "trend_change_risk": "medio",
+    "deep_dive": false,
+    "drivers": [
+     "Notizie su singoli farmaci"
+    ],
+    "why": "Metà dei titoli sopra la media; -4% in settimana."
+   },
+   "Consumi discrezionali": {
+    "tone": -1,
+    "trend_change_risk": "medio",
+    "deep_dive": false,
+    "drivers": [
+     "Tesla e grandi nomi deboli"
+    ],
+    "why": "L'ETF perde il 3,9% in settimana."
+   },
+   "Comunicazioni": {
+    "tone": 0,
+    "trend_change_risk": "basso",
+    "deep_dive": false,
+    "drivers": [
+     "Charter in forte rialzo"
+    ],
+    "why": "Il più stabile: ETF +2,7% in settimana."
+   },
+   "Immobiliare": {
+    "tone": 0,
+    "trend_change_risk": "medio",
+    "deep_dive": false,
+    "drivers": [
+     "Tassi più alti"
+    ],
+    "why": "Metà dei titoli sopra la media; -1,9% in settimana."
+   },
+   "Altro": {
+    "tone": -1,
+    "trend_change_risk": "medio",
+    "deep_dive": false,
+    "drivers": [
+     "Nessun tema dominante"
+    ],
+    "why": "Segue il mercato, -3% in settimana."
+   }
+  },
+  "themes": {
+   "Intelligenza artificiale": {
+    "tone": -1,
+    "outlook": "stabile",
+    "impact": "alto",
+    "why": "Rimbalzo dei chip oggi (+2,1%), ma il paniere perde il 15% nel mese e restano i dubbi sui finanziamenti."
+   },
+   "Energia per l'AI": {
+    "tone": -1,
+    "outlook": "in indebolimento",
+    "impact": "medio",
+    "why": "-6,5% in settimana; data center messi in pausa riducono la domanda attesa di elettricità."
+   },
+   "Petrolio e gas": {
+    "tone": -2,
+    "outlook": "in indebolimento",
+    "impact": "alto",
+    "why": "Il petrolio crolla di circa il 7%; il paniere -11% nel mese."
+   },
+   "Guerra e difesa": {
+    "tone": 0,
+    "outlook": "stabile",
+    "impact": "medio",
+    "why": "Stabile, ancora positivo nel mese."
+   },
+   "Tassi e Fed": {
+    "tone": -1,
+    "outlook": "stabile",
+    "impact": "alto",
+    "why": "Il crollo del petrolio può raffreddare l'inflazione, ma la Fed ha appena annunciato altri rialzi."
+   },
+   "Cina e dazi": {
+    "tone": 0,
+    "outlook": "stabile",
+    "impact": "medio",
+    "why": "Titoli cinesi in rialzo oggi; restano le indagini sul contrabbando di chip Nvidia."
+   },
+   "Cripto": {
+    "tone": -2,
+    "outlook": "in indebolimento",
+    "impact": "medio",
+    "why": "-4,8% oggi e -30% nel mese."
+   }
+  },
+  "positions": {
+   "AAOI": {
+    "hold_bias": "chiudere",
+    "why": "In perdita e -11% in settimana, nonostante il rimbalzo di oggi."
+   },
+   "AXTI": {
+    "hold_bias": "neutro",
+    "why": "Rimbalza oggi (+3%), ancora in perdita."
+   },
+   "CDNA": {
+    "hold_bias": "tenere",
+    "why": "In guadagno, +2,8% oggi."
+   },
+   "HBAN": {
+    "hold_bias": "neutro",
+    "why": "-6,7% oggi per l'indagine su un attacco informatico; il risultato in dollari sale nonostante il calo del prezzo: da verificare il tipo di posizione."
+   },
+   "KEY": {
+    "hold_bias": "neutro",
+    "why": "In guadagno ma le banche regionali sono il gruppo più debole."
+   },
+   "LITE": {
+    "hold_bias": "tenere",
+    "why": "+4% oggi e in guadagno; Marvell propone di acquistare Lumentum."
+   },
+   "MRNA": {
+    "hold_bias": "neutro",
+    "why": "In guadagno, -7% in settimana."
+   },
+   "MU": {
+    "hold_bias": "tenere",
+    "why": "+6,6% oggi, tornato in guadagno."
+   },
+   "MXL": {
+    "hold_bias": "neutro",
+    "why": "Rimbalza ma resta in perdita."
+   },
+   "SNDK": {
+    "hold_bias": "chiudere",
+    "why": "-16,5% in settimana e in perdita."
+   },
+   "SPY": {
+    "hold_bias": "neutro",
+    "why": "Indice stabile oggi dopo una settimana a -3%."
+   },
+   "SSO": {
+    "hold_bias": "chiudere",
+    "why": "Versione a leva dell'indice: perdita di circa 540 $ con la volatilità ancora alta."
+   },
+   "TWST": {
+    "hold_bias": "neutro",
+    "why": "-10,6% in settimana, passato in perdita."
+   },
+   "TXG": {
+    "hold_bias": "tenere",
+    "why": "In guadagno, +2,5% oggi."
+   },
+   "XLF": {
+    "hold_bias": "neutro",
+    "why": "Finanza il settore più debole del mese."
+   },
+   "XLP261218C00095000": {
+    "hold_bias": "neutro",
+    "why": "Opzione in scadenza venerdì prossimo; consumi di base deboli."
+   },
+   "XLV261218C00195000": {
+    "hold_bias": "neutro",
+    "why": "Opzione in scadenza venerdì prossimo; salute -3% in settimana."
+   }
+  },
+  "watch": [
+   "HBAN",
+   "LITE",
+   "MRVL",
+   "AVGO",
+   "MU",
+   "NVDA",
+   "XLE",
+   "XLF",
+   "KRE",
+   "SPY"
+  ],
+  "assessed_at": "2026-12-11T21:36:41+00:00"
+ }
+}
