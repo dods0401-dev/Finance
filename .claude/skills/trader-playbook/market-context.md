@@ -1,12 +1,15 @@
 # Market context
 
-**Updated:** 2026-12-12 08:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-12-12 16:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours (US, times ET)
 **Sat 12 – Sun 13 Dec** — market closed; no scheduled US releases. Watch weekend news on Nvidia (China-smuggling probe of
 a former customer, congressional scrutiny), AI data-centre financing, oil, and Huntington's cyber incident.
 **Mon 14 Dec** — no major US release confirmed.
+- Weekend check (Sat 16:00 UTC): no new Nvidia news found. **Huntington (HBAN)**: a hacking group emailed executives
+  claiming a "Tier-1" breach with over 1 TB of data taken; the bank confirms it is investigating — no further update
+  found. Watch for an 8-K before Monday's open.
 
 ## Week ahead (14–18 Dec, from previews — verify dates)
 - **Tue 15**: PPI (producer prices; one preview: headline -0.2% m/m, core +0.2%; y/y figures in previews look
@@ -32,16 +35,16 @@ a former customer, congressional scrutiny), AI data-centre financing, oil, and H
 - The S&P is close to a 10% drop from its peak: that level can trigger more selling or a bounce.
 
 ## Headlines that matter for day trading
-1. What's on tap next week? US retail sales and three big central bank decisions — investingLive, Dec 2026,
+1. Email to Huntington executives claims 'Tier-1' data breach; bank says it is investigating — News 5 Cleveland, Dec 2026,
+   https://www.news5cleveland.com/news/local-news/investigations/news-5-exclusive-email-to-huntington-executives-claims-tier-1-data-breach-bank-says-it-is-investigating
+2. What's on tap next week? US retail sales and three big central bank decisions — investingLive, Dec 2026,
    https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/
-2. Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week — CNBC, 11 Dec 2026,
+3. Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week — CNBC, 11 Dec 2026,
    https://cnbc.com/2026/12/10/stock-market-today-live-updates.html
-3. Stocks close mixed: chips jump 4.2% and the Nasdaq gains 1.1%, but the Dow slips as oil sinks 6% — The Company Chronicle, 11 Dec 2026,
+4. Stocks close mixed: chips jump 4.2% and the Nasdaq gains 1.1%, but the Dow slips as oil sinks 6% — The Company Chronicle, 11 Dec 2026,
    https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026
-4. Stocks are mixed despite crude oil's collapse — Kiplinger, 11 Dec 2026,
+5. Stocks are mixed despite crude oil's collapse — Kiplinger, 11 Dec 2026,
    https://www.kiplinger.com/investing/stocks/stocks-are-mixed-despite-crude-oils-collapse-stock-market-today
-5. Friday's charts: the S&P 500 ends back below its 50-week average — TheStreet Pro, 11 Dec 2026,
-   https://pro.thestreet.com/market-commentary/fridays-charts-the-sp-500-ends-back-below-its-50-week-average
 
 ## Practical notes (from existing rules, no change)
 - NVDA: material weaknesses, export-control review, DOJ/China-smuggling probes, congressional scrutiny → skip.
