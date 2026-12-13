@@ -1,13 +1,13 @@
 # Market context
 
-**Updated:** 2026-12-13 00:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-12-13 08:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours (US, times ET)
 **Sun 13 Dec** — market closed; no scheduled US releases. Watch weekend news on Nvidia (China-smuggling probe of
 a former customer, congressional scrutiny), AI data-centre financing, oil, and Huntington's cyber incident.
 **Mon 14 Dec** — no major US release confirmed.
-- Weekend check (Sun 00:00 UTC): still no new Nvidia, Fed or AI-funding news found. **Huntington (HBAN)**: a hacking group emailed executives
+- Weekend check (Sun 08:00 UTC): still no new Nvidia, Fed or AI-funding news found. **Huntington (HBAN)**: a hacking group emailed executives
   claiming a "Tier-1" breach with over 1 TB of data taken; the bank confirms it is investigating — no further update
   found. Watch for an 8-K before Monday's open.
 
