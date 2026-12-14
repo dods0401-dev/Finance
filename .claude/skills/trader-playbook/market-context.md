@@ -1,21 +1,21 @@
 # Market context
 
-**Updated:** 2026-12-13 16:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-12-14 00:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours (US, times ET)
-**Sun 13 Dec** — market closed; no scheduled US releases. Watch weekend news on Nvidia (China-smuggling probe of
+**Sun 13 Dec** (done) — no market-moving news found on Nvidia (China-smuggling probe of
 a former customer, congressional scrutiny), AI data-centre financing, oil, and Huntington's cyber incident.
-**Mon 14 Dec** — no major US release confirmed.
+**Mon 14 Dec** — no major US release confirmed; first session after the S&P's -3.2% week.
 **Tue 15 Dec** — 08:30 PPI (producer prices) and NY Fed manufacturing index (see week ahead).
-- Weekend check (Sun 16:00 UTC): still no new Nvidia, Fed or AI-funding news found. **Huntington (HBAN)**: a hacking group emailed executives
+- Weekend check (Mon 00:00 UTC): no reliable report yet on the Sunday futures reopening or Asia's Monday open. **Huntington (HBAN)**: a hacking group emailed executives
   claiming a "Tier-1" breach with over 1 TB of data taken; the bank confirms it is investigating — no further update
   found. Watch for an 8-K before Monday's open.
 
 ## Week ahead (14–18 Dec, from previews — verify dates)
 - **Tue 15**: PPI (producer prices; one preview: headline -0.2% m/m, core +0.2%; y/y figures in previews look
   inconsistent with CPI — check the BLS release), NY Fed manufacturing index.
-- **Wed 16**: retail sales (expected flat; ex-autos -0.1%), industrial production, NAHB housing index.
+- **Wed 16** (just outside the 48h window): retail sales (expected flat; ex-autos -0.1%), industrial production, NAHB housing index.
 - **Thu 17 after close**: **Micron (MU — open position)** fiscal Q1 results (~$61.9B revenue expected).
 - **Fri 18**: December options expiry (XLP and XLV calls in the account expire that day).
 - Read through the lens of the Fed's hike and signal of more: hot data = more rate-hike fears.
