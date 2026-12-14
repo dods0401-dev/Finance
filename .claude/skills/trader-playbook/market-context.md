@@ -1,6 +1,6 @@
 # Market context
 
-**Updated:** 2026-12-14 00:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-12-14 08:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours (US, times ET)
@@ -8,7 +8,11 @@ company IR before trading.
 a former customer, congressional scrutiny), AI data-centre financing, oil, and Huntington's cyber incident.
 **Mon 14 Dec** — no major US release confirmed; first session after the S&P's -3.2% week.
 **Tue 15 Dec** — 08:30 PPI (producer prices) and NY Fed manufacturing index (see week ahead).
-- Weekend check (Mon 00:00 UTC): no reliable report yet on the Sunday futures reopening or Asia's Monday open. **Huntington (HBAN)**: a hacking group emailed executives
+- **Overnight (Mon 14 Dec)**: rebound — Nikkei about +2/+2.3% (Japan's Tankan survey: big manufacturers most upbeat
+  since 1991), Kospi about +2% on chipmakers; **US futures up** (S&P ~+0.5%, Nasdaq 100 ~+0.4%, Dow ~+0.3%). Brent near
+  $85 amid rival claims about mines in the Strait of Hormuz. Reports that OpenAI missed some revenue targets keep AI
+  worries alive. Index futures roll to March contracts today.
+- **Huntington (HBAN)**: a hacking group emailed executives
   claiming a "Tier-1" breach with over 1 TB of data taken; the bank confirms it is investigating — no further update
   found. Watch for an 8-K before Monday's open.
 
@@ -36,16 +40,16 @@ a former customer, congressional scrutiny), AI data-centre financing, oil, and H
 - The S&P is close to a 10% drop from its peak: that level can trigger more selling or a bounce.
 
 ## Headlines that matter for day trading
-1. Email to Huntington executives claims 'Tier-1' data breach; bank says it is investigating — News 5 Cleveland, Dec 2026,
+1. Stock futures rise following a losing week for traders — CNBC, 13 Dec 2026,
+   https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html
+2. Nikkei jumps 2% on Tankan and chip rebound as oil shrugs off rival Hormuz mine claims — investingLive, 14 Dec 2026,
+   https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/
+3. Email to Huntington executives claims 'Tier-1' data breach; bank says it is investigating — News 5 Cleveland, Dec 2026,
    https://www.news5cleveland.com/news/local-news/investigations/news-5-exclusive-email-to-huntington-executives-claims-tier-1-data-breach-bank-says-it-is-investigating
-2. What's on tap next week? US retail sales and three big central bank decisions — investingLive, Dec 2026,
+4. What's on tap next week? US retail sales and three big central bank decisions — investingLive, Dec 2026,
    https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/
-3. Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week — CNBC, 11 Dec 2026,
+5. Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week — CNBC, 11 Dec 2026,
    https://cnbc.com/2026/12/10/stock-market-today-live-updates.html
-4. Stocks close mixed: chips jump 4.2% and the Nasdaq gains 1.1%, but the Dow slips as oil sinks 6% — The Company Chronicle, 11 Dec 2026,
-   https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026
-5. Stocks are mixed despite crude oil's collapse — Kiplinger, 11 Dec 2026,
-   https://www.kiplinger.com/investing/stocks/stocks-are-mixed-despite-crude-oils-collapse-stock-market-today
 
 ## Practical notes (from existing rules, no change)
 - NVDA: material weaknesses, export-control review, DOJ/China-smuggling probes, congressional scrutiny → skip.
