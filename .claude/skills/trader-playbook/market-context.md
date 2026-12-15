@@ -1,6 +1,6 @@
 # Market context
 
-**Updated:** 2026-12-15 00:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-12-15 08:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours (US, times ET)
@@ -13,6 +13,13 @@ index. Oracle reacts at the open to its results (below).
   cut by Morgan Stanley and Wedbush on Monday; an officer filed to sell shares.
 - **Fri 18**: December options expiry (XLP and XLV calls in the account expire that day).
 
+## Overnight (Mon 14 → Tue 15 Dec)
+- **US futures up ~0.7%** (S&P 500 and Nasdaq 100) after Oracle's beat; Oracle about +1/+4% after hours (~$103),
+  cloud-infrastructure revenue up sharply on AI demand.
+- **Asia weaker**: regional benchmark about -1.6% to a three-week low, chipmakers leading, on worries about more
+  global rate hikes. Bitcoin slumping.
+- PPI previews now: headline about -0.1% m/m, ~6% y/y.
+
 ## What happened Monday 14 Dec
 - **Early rally faded into a loss**: S&P 500 ~6,985 (-1.15%), Nasdaq -1.2/-1.4%, Dow about -1% (~-490 points).
   The S&P is now roughly 10% below its 6 Oct high — the threshold usually called a "correction".
@@ -24,21 +31,21 @@ index. Oracle reacts at the open to its results (below).
 - Breadth very weak: 772 stocks at 20-day lows vs 116 at highs.
 
 ## Risk mood (3 lines)
-- Rebounds are being sold: Friday's and Monday's early gains did not hold.
+- Rebounds are being sold: Friday's and Monday's early gains did not hold; futures up again this morning.
 - Oracle's beat is a small positive for AI; PPI this morning and retail sales Wednesday can move rate fears.
 - Index at the 10%-drop line, volatility elevated: wide ranges, stops easier to hit.
 
 ## Headlines that matter for day trading
-1. Dow, S&P 500, Nasdaq retreat as tech slides, with Oracle earnings in focus — Yahoo Finance, 14 Dec 2026,
-   https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html
-2. U.S. stocks give up early gains ahead of Oracle earnings — TipRanks, 14 Dec 2026,
-   https://www.tipranks.com/news/u-s-stocks-give-up-early-gains-ahead-of-oracle-earnings
-3. Why the stock market fell today: Dow drops 494 points, S&P 500 slides 1.15% as tech sells off — AroundPrague, 14 Dec 2026,
+1. US futures climb after Oracle beat, Bitcoin slumps: markets wrap — Bloomberg via swissinfo, 15 Dec 2026,
+   https://swissinfo.ch/eng/us-futures-climb-after-oracle-beat,-bitcoin-slumps:-markets-wrap/92541958
+2. Asia stocks fall as chipmakers slide, AI concerns outweigh Oracle beat — Investing.com, 15 Dec 2026,
+   https://za.investing.com/news/stock-market-news/asia-stocks-fall-as-chipmakers-slide-ai-concerns-outweigh-oracle-beat-4628111
+3. Four things Oracle's results tell markets about a bruised AI trade — investingLive, 15 Dec 2026,
+   https://investinglive.com/stocks/four-things-oracle-s-results-tell-markets-about-a-bruised-ai-trade
+4. Oracle earnings lift U.S. stock futures ahead of November PPI report — TipRanks, 15 Dec 2026,
+   https://www.tipranks.com/news/oracle-earnings-lift-u-s-stock-futures-ahead-of-november-ppi-report
+5. Why the stock market fell today: Dow drops 494 points, S&P 500 slides 1.15% as tech sells off — AroundPrague, 14 Dec 2026,
    https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-494-points-s-p-500-slides-1-15-as
-4. S&P 500 today: index slips after early rally as Oracle reports — Eastern Herald, 14 Dec 2026,
-   https://easternherald.com/market/sp-500-today-december-14-2026/
-5. Bitcoin slips to $46,000 as promising session for stocks turns ugly — CoinDesk, 14 Dec 2026,
-   https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak
 
 ## Practical notes (from existing rules, no change)
 - NVDA: material weaknesses, export-control review, DOJ/China-smuggling probes, congressional scrutiny → skip.
