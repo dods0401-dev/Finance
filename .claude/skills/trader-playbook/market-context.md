@@ -1,13 +1,18 @@
 # Market context
 
-**Updated:** 2026-12-16 00:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-12-16 08:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours (US, times ET)
 **Wed 16 Dec** — 08:30 **retail sales** (expected flat; ex-autos -0.1%), industrial production, NAHB housing index.
 **Thu 17 Dec** — after close: **Micron (MU — open position)** fiscal Q1 results (~$61.9B revenue expected; price
 targets recently cut by Morgan Stanley, Wedbush).
-**Fri 18 Dec** (just outside the window) — December options expiry (XLP and XLV calls in the account expire).
+**Fri 18 Dec** — December options expiry (XLP and XLV calls in the account expire).
+
+## Overnight (Tue 15 → Wed 16 Dec)
+- **Asia sold off**: Nikkei -2%+, Kospi -1.8%, Hang Seng -1.6% on AI-valuation worries and the hawkish Fed.
+- **US futures mixed/slightly lower** (reports range from Nasdaq 100 -0.4% to S&P +0.3%).
+- US oil at its lowest since early August.
 
 ## What happened Tuesday 15 Dec
 - **S&P 500 6,893.46 (-1.3%)**, Dow -1.6% (~-786 points), Nasdaq ~-0.8%; indices closed at session lows for the third
@@ -25,16 +30,16 @@ targets recently cut by Morgan Stanley, Wedbush).
 - Good company news (Oracle) is not lifting the market; Micron Thursday is the next AI test.
 
 ## Headlines that matter for day trading
-1. Oracle jumps but US stocks close down as energy shares weigh — Reuters via Investing.com, 15 Dec 2026,
+1. Asian stocks fall sharply as worries over AI trade, US rate hikes swirl — Business Standard, 16 Dec 2026,
+   https://business-standard.com/amp/markets/news/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl-126121600101_1.html
+2. US stock futures fall as market losses deepen — IC Markets, 16 Dec 2026,
+   https://www.icmarkets.com.au/blog/us-stock-futures-fall-as-market-losses-deepen-16th-december-2026-ic-markets/
+3. Oracle jumps but US stocks close down as energy shares weigh — Reuters via Investing.com, 15 Dec 2026,
    https://ca.investing.com/news/stock-market-news/us-stock-futures-up-as-oracle-results-boost-ai-sentiment-5014172
-2. Stock Market Today, Dec. 15: Oracle's gains aren't enough to overcome sticky inflation data — Yahoo Finance, 15 Dec 2026,
+4. Stock Market Today, Dec. 15: Oracle's gains aren't enough to overcome sticky inflation data — Yahoo Finance, 15 Dec 2026,
    https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-223817737.html
-3. S&P 500 and Dow post lowest closes since April on Tuesday — PiQ, 15 Dec 2026,
+5. S&P 500 and Dow post lowest closes since April on Tuesday — PiQ, 15 Dec 2026,
    https://piqmarkets.com/story/s-p-500-and-dow-post-lowest-closes-since-april-on-tuesday
-4. Stocks close lower: Dow drops 786 points, and the Dow and Nasdaq are now down for 2026 — The Company Chronicle, 15 Dec 2026,
-   https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026
-5. SPY falls 1.3% as every sector drops; Oracle jumps 9.9% — Unusual Whales, 15 Dec 2026,
-   https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15
 
 ## Practical notes (from existing rules, no change)
 - NVDA: material weaknesses, export-control issues (China shipments suspended), probes → skip.
