@@ -1,52 +1,50 @@
 # Market context
 
-**Updated:** 2026-12-16 08:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-12-16 16:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours (US, times ET)
-**Wed 16 Dec** — 08:30 **retail sales** (expected flat; ex-autos -0.1%), industrial production, NAHB housing index.
+**Wed 16 Dec (rest of day)** — no further major release.
 **Thu 17 Dec** — after close: **Micron (MU — open position)** fiscal Q1 results (~$61.9B revenue expected; price
-targets recently cut by Morgan Stanley, Wedbush).
-**Fri 18 Dec** — December options expiry (XLP and XLV calls in the account expire).
+targets recently cut by Morgan Stanley, Wedbush). Key test for chips and AI after weeks of selling.
+**Fri 18 Dec** — December options expiry (XLP and XLV calls in the account expire); quarterly expiry days often bring
+heavy volume and erratic moves near the close.
 
-## Overnight (Tue 15 → Wed 16 Dec)
-- **Asia sold off**: Nikkei -2%+, Kospi -1.8%, Hang Seng -1.6% on AI-valuation worries and the hawkish Fed.
-- **US futures mixed/slightly lower** (reports range from Nasdaq 100 -0.4% to S&P +0.3%).
-- US oil at its lowest since early August.
+## Today so far (Wed 16 Dec)
+- **November retail sales flat** (as forecast); ex-autos and gas +0.7% (solid), gas stations -5.3%; +6.2% y/y vs 6.7%
+  expected. Mixed read for rate fears: underlying spending firm.
+- **Mixed open**: mid-morning Nasdaq +0.4% (~23,197) on chip gains, S&P 500 flat (~6,894), Dow -0.4% (~47,533).
+  The Dow's five-day losing streak has erased its 2026 gain.
+- Overnight Asia fell (Nikkei -2%+, Kospi -1.8%); US oil at its lowest since early August.
 
 ## What happened Tuesday 15 Dec
-- **S&P 500 6,893.46 (-1.3%)**, Dow -1.6% (~-786 points), Nasdaq ~-0.8%; indices closed at session lows for the third
-  straight day after early gains. S&P and Dow at their **lowest closes since April**; S&P only ~48 points above its
-  2025 close; Dow and Nasdaq now negative for 2026. 81% of S&P stocks fell; every sector down.
-- **Rate fears**: core PPI firmer than expected (+0.4% m/m); CME FedWatch odds of a **January hike ~83%**; NY Fed's
-  Williams flagged further tightening.
-- **Oracle +9.9%**: beat, cloud revenue +80%, $42B in new contracts with Google and Meta.
-- **Nvidia -3.5%** to its lowest since May 2025; Reuters: it suspended some AI-chip shipments to China.
-- Energy -2.3%, materials -2.2%, industrials -1.8%, financials -1.6%, tech -0.8%. VIX ~25.4.
+- S&P 500 6,893.46 (-1.3%), Dow -1.6%: lowest closes since April; third straight day of rallies fading into the close.
+- Core PPI +0.4% m/m (hotter than expected); January Fed hike odds ~83%. Oracle +9.9%; Nvidia -3.5% to lowest since
+  May 2025 (some China AI-chip shipments suspended).
 
 ## Risk mood (3 lines)
-- Clear downtrend: three days of rallies sold into the close; breadth very weak (1,056 stocks at 20-day lows).
-- Rates are the main driver now: a January hike is largely priced; strong retail sales would add to it.
-- Good company news (Oracle) is not lifting the market; Micron Thursday is the next AI test.
+- Downtrend intact; chips trying to bounce before Micron, broad market still weak.
+- Rate-hike fears dominate; data so far does not ease them.
+- Watch whether today's gains hold into the close — the last three sessions they did not.
 
 ## Headlines that matter for day trading
-1. Asian stocks fall sharply as worries over AI trade, US rate hikes swirl — Business Standard, 16 Dec 2026,
+1. U.S. retail sales unchanged in November — Investing.com, 16 Dec 2026,
+   https://www.investing.com/news/economic-indicators/us-retail-sales-unchanged-in-november-5090131
+2. US stocks mixed; retail sales unchanged for November — Benzinga, 16 Dec 2026,
+   https://www.benzinga.com/markets/market-summary/26/12/64202463/us-stocks-mixed-retail-sales-unchanged-for-november
+3. Nasdaq rises 0.4% at the open on chip gains as the Dow slips 0.4% — MLQ, 16 Dec 2026,
+   https://mlq.ai/news/nasdaq-rises-04-at-the-open-on-chip-gains-as-the-dow-slips-04/
+4. Dow Jones today: what investors should watch ahead of the opening bell — 24/7 Wall St., 16 Dec 2026,
+   https://247wallst.com/investing/2026/12/16/dow-jones-today-what-investors-should-watch-ahead-of-the-opening-bell/
+5. Asian stocks fall sharply as worries over AI trade, US rate hikes swirl — Business Standard, 16 Dec 2026,
    https://business-standard.com/amp/markets/news/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl-126121600101_1.html
-2. US stock futures fall as market losses deepen — IC Markets, 16 Dec 2026,
-   https://www.icmarkets.com.au/blog/us-stock-futures-fall-as-market-losses-deepen-16th-december-2026-ic-markets/
-3. Oracle jumps but US stocks close down as energy shares weigh — Reuters via Investing.com, 15 Dec 2026,
-   https://ca.investing.com/news/stock-market-news/us-stock-futures-up-as-oracle-results-boost-ai-sentiment-5014172
-4. Stock Market Today, Dec. 15: Oracle's gains aren't enough to overcome sticky inflation data — Yahoo Finance, 15 Dec 2026,
-   https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-223817737.html
-5. S&P 500 and Dow post lowest closes since April on Tuesday — PiQ, 15 Dec 2026,
-   https://piqmarkets.com/story/s-p-500-and-dow-post-lowest-closes-since-april-on-tuesday
 
 ## Practical notes (from existing rules, no change)
-- NVDA: material weaknesses, export-control issues (China shipments suspended), probes → skip.
+- NVDA: material weaknesses, export-control issues, probes → skip.
 - HBAN: cyber-breach investigation = red flag → no new entries until clarified.
-- ORCL: post-earnings gap → event-driven. MU: earnings Thu 17 → rule applies Thu/Fri.
-- Retail-sales day: let the 08:30 reaction settle before trusting the opening range.
-- Pattern of the week: morning strength fading by the close → be careful with late-morning entries on gap-ups.
+- MU: earnings Thu 17 after close → earnings rule applies Thu/Fri.
+- Fri 18 expiry: avoid relying on late-day moves.
+- Pattern of the week: morning strength fading by the close.
 
 ## Proposals for the user
 - None this run.
