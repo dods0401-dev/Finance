@@ -1,51 +1,47 @@
 # Market context
 
-**Updated:** 2026-12-18 08:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-12-18 16:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours (US, times ET)
-**Fri 18 Dec** — **Bank of Japan done: hiked to 1.5%** (highest since 1995, third hike this year, 7-2 vote, more hikes
-signalled, no timetable); yen barely moved (~161.4 per dollar).
-**December quarterly options expiry** (XLP and XLV calls in the account expire today): heavy volume, erratic moves
-near the close. **Micron (MU — open position) reacts at the open** to its results (below).
-**Sat 19 – Sun 20 Dec** — market closed.
+**Fri 18 Dec (rest of day)** — **record quarterly options expiry** (~$7.6 trillion notional, the largest ever per one
+preview) plus **S&P and Nasdaq-100 index rebalancing at the close** → very heavy volume and erratic moves into
+16:00. XLP and XLV calls in the account expire today.
+**Sat 19 – Sun 20 Dec** — market closed. Next week is shortened by Christmas (check the holiday schedule).
 
-## Overnight (Thu 17 → Fri 18 Dec)
-- BoJ hike as expected; Nikkei about +1% by midday following Wall Street's tech rally, but some reports say Asian tech
-  retreated on Micron's heavy spending plans — mixed picture. No reliable US futures figure found.
+## Today so far (Fri 18 Dec)
+- **Micron (MU — open position) about -6% pre-market** (~$809 vs $859.81 close; up to -10% after hours) despite record
+  results: guidance implies slower growth and very heavy spending plans. Nvidia -1% pre-market after Thursday's ~+12%.
+- **Indices split**: Dow up ~0.3/+0.8%, S&P 500 roughly flat to +0.4%, Nasdaq -0.3% (snapshots at different times).
+- Treasury yields rising; gold -1.5% pre-market.
+- Overnight: Bank of Japan hiked to 1.5% (highest since 1995), signalled more; yen barely moved.
 
 ## What happened Thursday 17 Dec
-- **One of the year's best days**: S&P 500 7,196.60 (+3.19%), Nasdaq +4.14%. Nvidia ~+10/12%, AMD +11%; chip demand
-  confidence restored (Oracle, Citi: 2027 chip demand not weakening). Commerce Secretary Lutnick testified to the
-  Senate on Nvidia chips reaching China. Jobless claims 181,000 (vs 195,000 expected).
-- Breadth flipped: 307 stocks at 20-day highs vs 144 at lows; VIX -14% to ~20.4. Indices still below 50/200-day averages.
-- **Micron after hours: record quarter but shares about -4/-8%.** Revenue $63.6B (+366% y/y) vs ~$62.3B expected,
-  EPS $39.93 vs ~$38.50; next-quarter guidance $66.5–69.5B (midpoint $68B vs ~$67.4B consensus). Shares had closed
-  +7% (~$860) into the report; growth implied by guidance slows to ~7% q/q from 17%, and "peak AI spending" talk
-  weighed. Wells Fargo downgraded MU on Thursday; Micron announced a $25B New York packaging plant.
+- S&P 500 7,196.60 (+3.19%), Nasdaq +4.14%: one of the year's best days, led by Nvidia (~+12%) and AMD (+11%).
+- Breadth flipped positive (307 stocks at 20-day highs vs 144 at lows); VIX ~20.4.
 
 ## Risk mood (3 lines)
-- Strong two-day tech rally, but Micron's "beat and fall" shows expectations are very high.
-- Friday combines BoJ hike, quarterly options expiry and a Micron gap: expect a choppy, volatile session.
-- Rate-hike fears (January Fed hike still likely) remain in the background.
+- The AI rally is pausing: Micron's "beat but fall" shows the bar is very high.
+- Record expiry and index rebalancing make today's close unreliable as a signal.
+- Rate fears in background (January Fed hike likely; BoJ tightening; yields rising).
 
 ## Headlines that matter for day trading
-1. Bank of Japan raises interest rates to 31-year high, signals more hikes — Business Standard, 18 Dec 2026,
+1. Dow, S&P 500, Nasdaq rise after Micron earnings — Yahoo Finance, 18 Dec 2026,
+   https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html
+2. S&P 500, Nasdaq open subdued as Micron results halt AI rally — Reuters via WHTC, 18 Dec 2026,
+   https://whtc.com/2026/12/18/sp-500-nasdaq-open-subdued-as-micron-results-halt-ai-rally/
+3. Before the bell: Nasdaq futures slip 0.6% as Micron falls 5.9% premarket, gold sinks 1.5% — The Company Chronicle, 18 Dec 2026,
+   https://thecompanychronicle.com/story/before-the-bell-december-18-2026
+4. US stocks split as Micron earnings beat fails to halt tech sell-off — TLDR Daily News, 18 Dec 2026,
+   https://tldrdailynews.com/news/business/markets/us-stocks-split-as-micron-earnings-beat-fails-to-halt-tech-sell-off-z-jncfawbo
+5. Bank of Japan raises interest rates to 31-year high, signals more hikes — Business Standard, 18 Dec 2026,
    https://business-standard.com/amp/world-news/bank-of-japan-raises-interest-rates-to-31-year-high-signals-more-hikes-126121800203_1.html
-2. Micron shares slip 5% despite record quarter, strong outlook — Investing.com, 17 Dec 2026,
-   https://investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542
-3. Micron revenue grows 366% to $63.6B and guides to $68B, shares fall after hours — StockAnalysis, 17 Dec 2026,
-   https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/
-4. Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally — Yahoo Finance, 17 Dec 2026,
-   https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html
-5. This time the rally holds, as tech leads the S&P 500 to its best day in nearly three weeks — TheStreet Pro, 17 Dec 2026,
-   https://pro.thestreet.com/market-commentary/this-time-the-rally-holds-as-tech-leads-the-sp-500-to-its-best-day-in-nearly-three-weeks
 
 ## Practical notes (from existing rules, no change)
 - MU: post-earnings gap today → skip per earnings rule.
 - NVDA: material weaknesses, export-control issues, probes → skip.
 - HBAN: cyber-breach investigation = red flag → no new entries until clarified.
-- Quarterly expiry + BoJ today: avoid relying on late-day moves.
+- Expiry + rebalancing: avoid relying on late-day moves; check holiday hours for next week.
 
 ## Proposals for the user
 - None this run.
