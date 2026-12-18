@@ -1,13 +1,18 @@
 # Market context
 
-**Updated:** 2026-12-18 00:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-12-18 08:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours (US, times ET)
-**Fri 18 Dec** — **Bank of Japan decision** (hike to 1.5% expected; yen moves can spill into global stocks).
+**Fri 18 Dec** — **Bank of Japan done: hiked to 1.5%** (highest since 1995, third hike this year, 7-2 vote, more hikes
+signalled, no timetable); yen barely moved (~161.4 per dollar).
 **December quarterly options expiry** (XLP and XLV calls in the account expire today): heavy volume, erratic moves
 near the close. **Micron (MU — open position) reacts at the open** to its results (below).
 **Sat 19 – Sun 20 Dec** — market closed.
+
+## Overnight (Thu 17 → Fri 18 Dec)
+- BoJ hike as expected; Nikkei about +1% by midday following Wall Street's tech rally, but some reports say Asian tech
+  retreated on Micron's heavy spending plans — mixed picture. No reliable US futures figure found.
 
 ## What happened Thursday 17 Dec
 - **One of the year's best days**: S&P 500 7,196.60 (+3.19%), Nasdaq +4.14%. Nvidia ~+10/12%, AMD +11%; chip demand
@@ -25,16 +30,16 @@ near the close. **Micron (MU — open position) reacts at the open** to its resu
 - Rate-hike fears (January Fed hike still likely) remain in the background.
 
 ## Headlines that matter for day trading
-1. Micron shares slip 5% despite record quarter, strong outlook — Investing.com, 17 Dec 2026,
+1. Bank of Japan raises interest rates to 31-year high, signals more hikes — Business Standard, 18 Dec 2026,
+   https://business-standard.com/amp/world-news/bank-of-japan-raises-interest-rates-to-31-year-high-signals-more-hikes-126121800203_1.html
+2. Micron shares slip 5% despite record quarter, strong outlook — Investing.com, 17 Dec 2026,
    https://investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542
-2. Micron revenue grows 366% to $63.6B and guides to $68B, shares fall after hours — StockAnalysis, 17 Dec 2026,
+3. Micron revenue grows 366% to $63.6B and guides to $68B, shares fall after hours — StockAnalysis, 17 Dec 2026,
    https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/
-3. Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally — Yahoo Finance, 17 Dec 2026,
+4. Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally — Yahoo Finance, 17 Dec 2026,
    https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html
-4. This time the rally holds, as tech leads the S&P 500 to its best day in nearly three weeks — TheStreet Pro, 17 Dec 2026,
+5. This time the rally holds, as tech leads the S&P 500 to its best day in nearly three weeks — TheStreet Pro, 17 Dec 2026,
    https://pro.thestreet.com/market-commentary/this-time-the-rally-holds-as-tech-leads-the-sp-500-to-its-best-day-in-nearly-three-weeks
-5. Micron beats estimates but shares slide on demand worries — Seoul Economic Daily, 18 Dec 2026,
-   https://en.sedaily.com/world/2026/12/18/micron-beats-estimates-but-shares-slide-as-investors-want
 
 ## Practical notes (from existing rules, no change)
 - MU: post-earnings gap today → skip per earnings rule.
