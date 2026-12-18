@@ -1,49 +1,46 @@
 # Market context
 
-**Updated:** 2026-12-17 16:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-12-18 00:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours (US, times ET)
-**Thu 17 Dec (rest of day)** — after close: **Micron (MU — open position)** fiscal Q1 results (~$62B revenue, ~$38.30
-EPS expected); options imply about an **8.4% move either way**.
 **Fri 18 Dec** — **Bank of Japan decision** (hike to 1.5% expected; yen moves can spill into global stocks).
-**December quarterly options expiry** (XLP and XLV calls in the account expire); heavy volume and erratic moves
-near the close are common.
+**December quarterly options expiry** (XLP and XLV calls in the account expire today): heavy volume, erratic moves
+near the close. **Micron (MU — open position) reacts at the open** to its results (below).
+**Sat 19 – Sun 20 Dec** — market closed.
 
-## Today so far (Thu 17 Dec)
-- **Tech rally extends**: early session S&P 500 ~+1.4/+1.5% (~7,080), Nasdaq ~+2% (~23,945), Dow ~+0.6/+0.7%
-  (~48,266). Nvidia ~+5% pre-market.
-- **Jobless claims 181,000** vs 195,000 expected — labor market still "low hire, low fire".
-- Futures were lifted by reports that Trump is expanding a White House AI accord; Commerce Secretary Lutnick faces
-  a Senate hearing today.
-- Overnight Asia: Nikkei +2.1%, Kospi +2.0%.
-
-## What happened Wednesday 16 Dec
-- S&P 500 6,974.08 (+1.17%), Nasdaq +1.48%, Dow +0.43% (5-day slide ended). Chips +6%: Micron ~+8% (Apple $8.5B deal),
-  AMD +6/+9% (signals of more US chip exports to China).
+## What happened Thursday 17 Dec
+- **One of the year's best days**: S&P 500 7,196.60 (+3.19%), Nasdaq +4.14%. Nvidia ~+10/12%, AMD +11%; chip demand
+  confidence restored (Oracle, Citi: 2027 chip demand not weakening). Commerce Secretary Lutnick testified to the
+  Senate on Nvidia chips reaching China. Jobless claims 181,000 (vs 195,000 expected).
+- Breadth flipped: 307 stocks at 20-day highs vs 144 at lows; VIX -14% to ~20.4. Indices still below 50/200-day averages.
+- **Micron after hours: record quarter but shares about -4/-8%.** Revenue $63.6B (+366% y/y) vs ~$62.3B expected,
+  EPS $39.93 vs ~$38.50; next-quarter guidance $66.5–69.5B (midpoint $68B vs ~$67.4B consensus). Shares had closed
+  +7% (~$860) into the report; growth implied by guidance slows to ~7% q/q from 17%, and "peak AI spending" talk
+  weighed. Wells Fargo downgraded MU on Thursday; Micron announced a $25B New York packaging plant.
 
 ## Risk mood (3 lines)
-- Two-day tech-led rebound; fear easing but indices still below their 50- and 200-day averages.
-- Micron tonight decides whether the chip rally continues; ~8% swing priced in.
-- Strong jobs data keeps the January Fed hike likely; BoJ hike and quarterly expiry Friday add volatility.
+- Strong two-day tech rally, but Micron's "beat and fall" shows expectations are very high.
+- Friday combines BoJ hike, quarterly options expiry and a Micron gap: expect a choppy, volatile session.
+- Rate-hike fears (January Fed hike still likely) remain in the background.
 
 ## Headlines that matter for day trading
-1. Dow, S&P 500, Nasdaq surge as chip stocks rally, Lutnick faces Senate hearing — Yahoo Finance, 17 Dec 2026,
+1. Micron shares slip 5% despite record quarter, strong outlook — Investing.com, 17 Dec 2026,
+   https://investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542
+2. Micron revenue grows 366% to $63.6B and guides to $68B, shares fall after hours — StockAnalysis, 17 Dec 2026,
+   https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/
+3. Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally — Yahoo Finance, 17 Dec 2026,
    https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html
-2. Nasdaq surges 2%; US initial jobless claims decline — Benzinga, 17 Dec 2026,
-   https://www.benzinga.com/markets/market-summary/26/12/64245328/nasdaq-surges-2-us-initial-jobless-claims-decline
-3. Dow Jones, S&P 500, Nasdaq 100 futures rise as Trump expands White House AI accord — Benzinga, 17 Dec 2026,
-   https://www.benzinga.com/markets/equities/26/12/64237368/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-expands-white-house-ai-accord-mu-len-nke-xom-in-focus
-4. Before the bell: Nasdaq futures jump 1.9% ahead of Micron, Nvidia up 5% premarket — The Company Chronicle, 17 Dec 2026,
-   https://thecompanychronicle.com/story/before-the-bell-december-17-2026
-5. Market Pulse — Thursday, Dec. 17 — TalkMarkets, 17 Dec 2026,
-   https://talkmarkets.com/article/market-pulse-thursday-dec-17
+4. This time the rally holds, as tech leads the S&P 500 to its best day in nearly three weeks — TheStreet Pro, 17 Dec 2026,
+   https://pro.thestreet.com/market-commentary/this-time-the-rally-holds-as-tech-leads-the-sp-500-to-its-best-day-in-nearly-three-weeks
+5. Micron beats estimates but shares slide on demand worries — Seoul Economic Daily, 18 Dec 2026,
+   https://en.sedaily.com/world/2026/12/18/micron-beats-estimates-but-shares-slide-as-investors-want
 
 ## Practical notes (from existing rules, no change)
-- NVDA: material weaknesses, export-control issues, probes → skip (big headline-driven gaps).
+- MU: post-earnings gap today → skip per earnings rule.
+- NVDA: material weaknesses, export-control issues, probes → skip.
 - HBAN: cyber-breach investigation = red flag → no new entries until clarified.
-- MU: earnings tonight → earnings rule applies Thu/Fri.
-- Fri 18 quarterly expiry + BoJ: avoid relying on late-day moves.
+- Quarterly expiry + BoJ today: avoid relying on late-day moves.
 
 ## Proposals for the user
 - None this run.
