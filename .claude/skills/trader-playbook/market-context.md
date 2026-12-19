@@ -1,13 +1,15 @@
 # Market context
 
-**Updated:** 2026-12-19 08:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-12-19 16:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours (US, times ET)
 **Sat 19 – Sun 20 Dec** — market closed; no scheduled US releases.
+**Mon 21 Dec** — no major US release confirmed.
 
 ## Christmas week ahead (21–25 Dec)
-- Mon 21 – Wed 23: normal sessions (macro calendar not found at this refresh — check before Monday's open).
+- Mon 21 – Wed 23: normal sessions.
+- **Wed 23 Dec: PCE inflation and Q3 GDP** (single source: Thrive in Markets calendar — confirm on bea.gov).
 - **Thu 24 Dec: early close at 13:00 ET** (Christmas Eve, per the trader-alerts NYSE calendar).
 - **Fri 25 Dec: market closed** (Christmas).
 - Holiday weeks usually bring thin volume: moves can be exaggerated on little news.
