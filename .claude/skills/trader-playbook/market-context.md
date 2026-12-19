@@ -1,47 +1,47 @@
 # Market context
 
-**Updated:** 2026-12-18 16:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-12-19 00:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours (US, times ET)
-**Fri 18 Dec (rest of day)** — **record quarterly options expiry** (~$7.6 trillion notional, the largest ever per one
-preview) plus **S&P and Nasdaq-100 index rebalancing at the close** → very heavy volume and erratic moves into
-16:00. XLP and XLV calls in the account expire today.
-**Sat 19 – Sun 20 Dec** — market closed. Next week is shortened by Christmas (check the holiday schedule).
+**Sat 19 – Sun 20 Dec** — market closed; no scheduled US releases.
 
-## Today so far (Fri 18 Dec)
-- **Micron (MU — open position) about -6% pre-market** (~$809 vs $859.81 close; up to -10% after hours) despite record
-  results: guidance implies slower growth and very heavy spending plans. Nvidia -1% pre-market after Thursday's ~+12%.
-- **Indices split**: Dow up ~0.3/+0.8%, S&P 500 roughly flat to +0.4%, Nasdaq -0.3% (snapshots at different times).
-- Treasury yields rising; gold -1.5% pre-market.
-- Overnight: Bank of Japan hiked to 1.5% (highest since 1995), signalled more; yen barely moved.
+## Christmas week ahead (21–25 Dec)
+- Mon 21 – Wed 23: normal sessions (macro calendar not found at this refresh — check before Monday's open).
+- **Thu 24 Dec: early close at 13:00 ET** (Christmas Eve, per the trader-alerts NYSE calendar).
+- **Fri 25 Dec: market closed** (Christmas).
+- Holiday weeks usually bring thin volume: moves can be exaggerated on little news.
 
-## What happened Thursday 17 Dec
-- S&P 500 7,196.60 (+3.19%), Nasdaq +4.14%: one of the year's best days, led by Nvidia (~+12%) and AMD (+11%).
-- Breadth flipped positive (307 stocks at 20-day highs vs 144 at lows); VIX ~20.4.
+## What happened Friday 18 Dec
+- **Third straight gain**: S&P 500 7,301.33 (+1.46%), Nasdaq +1.8/+1.9%, Dow ~49,575 (+1.2%, ~+600 points).
+- **Week**: S&P 500 +3.3% (from 7,066.17), after hitting 6,893.46 on Tuesday — a sharp V-shaped recovery.
+- Tech and cybersecurity led; **Micron -6.2%** after its record quarter (cautious read of its outlook and heavy spending).
+- Consumer sentiment at a 10-month high, above expectations. VIX at its lowest close since 29 Oct (~17.4).
+- Record quarterly options expiry ("triple witching") plus index rebalancing → very heavy volume.
+- Bank of Japan hiked to 1.5% (highest since 1995).
 
 ## Risk mood (3 lines)
-- The AI rally is pausing: Micron's "beat but fall" shows the bar is very high.
-- Record expiry and index rebalancing make today's close unreliable as a signal.
-- Rate fears in background (January Fed hike likely; BoJ tightening; yields rising).
+- Sentiment flipped quickly from fear to relief: VIX back near 17, more stocks at monthly highs than lows.
+- Indices still below their 50- and 200-day averages; finance remains the weak spot.
+- Holiday-thin trading next week plus a likely January Fed hike: rallies can be fragile.
 
 ## Headlines that matter for day trading
-1. Dow, S&P 500, Nasdaq rise after Micron earnings — Yahoo Finance, 18 Dec 2026,
-   https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html
-2. S&P 500, Nasdaq open subdued as Micron results halt AI rally — Reuters via WHTC, 18 Dec 2026,
-   https://whtc.com/2026/12/18/sp-500-nasdaq-open-subdued-as-micron-results-halt-ai-rally/
-3. Before the bell: Nasdaq futures slip 0.6% as Micron falls 5.9% premarket, gold sinks 1.5% — The Company Chronicle, 18 Dec 2026,
-   https://thecompanychronicle.com/story/before-the-bell-december-18-2026
-4. US stocks split as Micron earnings beat fails to halt tech sell-off — TLDR Daily News, 18 Dec 2026,
-   https://tldrdailynews.com/news/business/markets/us-stocks-split-as-micron-earnings-beat-fails-to-halt-tech-sell-off-z-jncfawbo
-5. Bank of Japan raises interest rates to 31-year high, signals more hikes — Business Standard, 18 Dec 2026,
-   https://business-standard.com/amp/world-news/bank-of-japan-raises-interest-rates-to-31-year-high-signals-more-hikes-126121800203_1.html
+1. Dow adds 600 points as stocks secure weekly wins — Finviz, 18 Dec 2026,
+   https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins
+2. Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week — The Company Chronicle, 18 Dec 2026,
+   https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026
+3. How major US stock indexes fared Friday 12/18/2026 — AP via Yahoo Finance, 18 Dec 2026,
+   https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html
+4. S&P 500 closes Friday up 1.46% as megacaps lead rally — ad-hoc-news, 18 Dec 2026,
+   https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-500-closes-friday-up-1-46-prozent-as-megacaps-lead-rally/70687659
+5. Stock market news for Dec. 18, 2026 — CNBC, 18 Dec 2026,
+   https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html
 
 ## Practical notes (from existing rules, no change)
-- MU: post-earnings gap today → skip per earnings rule.
 - NVDA: material weaknesses, export-control issues, probes → skip.
 - HBAN: cyber-breach investigation = red flag → no new entries until clarified.
-- Expiry + rebalancing: avoid relying on late-day moves; check holiday hours for next week.
+- MU: post-earnings drift — event-driven, treat with caution.
+- Thu 24 Dec early close: flat-by time must respect the 13:00 ET close.
 
 ## Proposals for the user
 - None this run.
