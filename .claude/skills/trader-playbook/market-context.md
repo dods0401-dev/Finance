@@ -1,11 +1,11 @@
 # Market context
 
-**Updated:** 2026-12-20 08:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-12-20 16:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours (US, times ET)
 **Sun 20 Dec** — market closed; no scheduled US releases.
-**Mon 21 Dec** — no major US release confirmed.
+**Mon 21 – Tue 22 Dec** — no major US release confirmed (2026 week-ahead previews not yet published).
 
 ## Christmas week ahead (21–25 Dec)
 - Mon 21 – Wed 23: normal sessions.
@@ -13,6 +13,8 @@ company IR before trading.
 - **Thu 24 Dec: early close at 13:00 ET** (Christmas Eve, per the trader-alerts NYSE calendar).
 - **Fri 25 Dec: market closed** (Christmas).
 - Holiday weeks usually bring thin volume: moves can be exaggerated on little news.
+- Seasonal 'Santa Claus rally' window (last 5 sessions of December + first 2 of January) starts Thu 24; historically
+  positive on average but not reliable — no reason to change rules.
 
 ## What happened Friday 18 Dec
 - **Third straight gain**: S&P 500 7,301.33 (+1.46%), Nasdaq +1.8/+1.9%, Dow ~49,575 (+1.2%, ~+600 points).
