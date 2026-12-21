@@ -46,7 +46,11 @@ python3 "${CLAUDE_SKILL_DIR}/context.py" show [DATE]
 
 **Red flags**: companies with risk headlines in the last 24h (1 severe word such as fraud,
 indictment, spy, bankruptcy, or 2+ warning words such as probe, lawsuit, resignation) are
-stored in `data.red_flags`; the autopilot does not buy them for 5 diaries. `backtest.py news`
+stored in `data.red_flags`. The words also catch fraud-prevention products, namesakes and other
+firms' troubles, so strategies check the headline itself: Short acts only on `real_trouble()`
+(the company is named and accused, or collapsing); day trading and Day lungo stay away for 5
+diaries / sell in the evening on `avoid_reason()` (real trouble, or two alarming headlines naming it).
+`backtest.py news`
 measures on 2022–today what such events and sudden news spikes did next.
 
 **Plain language everywhere**: every message for the user (Telegram, replies) speaks

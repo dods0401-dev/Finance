@@ -395,11 +395,16 @@ def recent_contexts(now, days=5):
 
 
 def red_flags(now):
-    """{symbol: reason} for companies with risk headlines (probes, lawsuits, departures...) in the last 5 diaries."""
+    """{symbol: reason} for companies really in trouble (context.avoid_reason) in the last 5 diaries."""
+    sys.path.insert(0, os.path.join(SKILLS, "trader-research"))
+    import context as C
+    names = {r["symbol"]: r["name"] for r in C.D.load_universe()}
     out = {}
     for doc in recent_contexts(now):
         for sym, x in ((doc or {}).get("data", {}).get("red_flags") or {}).items():
-            out[sym] = "; ".join(x.get("headlines", [])[:2])
+            why = C.avoid_reason(x.get("headlines", []), names.get(sym), sym)
+            if why:
+                out[sym] = why
     return out
 
 

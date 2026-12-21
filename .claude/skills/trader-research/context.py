@@ -180,6 +180,23 @@ def red_flags(news, words):
     return {k: v for k, v in per.items() if v["grave"] >= 1 or v["attenzione"] >= 2}
 
 
+def _mentions(h, name, sym):
+    """Looser than named_in(): also the ticker in capitals, or the first two words written as one (Supermicro)."""
+    tok = re.findall(r"[a-z0-9]+", (name or "").lower())[:2]
+    return (named_in(h, name) >= 0 or (len(tok) == 2 and len("".join(tok)) >= 7 and "".join(tok) in h.lower())
+            or (len(sym) >= 2 and bool(re.search(r"(?<![A-Za-z])" + re.escape(sym) + r"(?![A-Za-z])", h))))
+
+
+def avoid_reason(headlines, name, sym=""):
+    """Why a long strategy should stay away from this company ("" = no reason): one headline of real
+    trouble, or two alarming ones that name it. Unknown company names stay blocked, to be safe."""
+    if not name:
+        return "; ".join(headlines[:2])
+    real = [h for h in headlines if real_trouble(h, name)]
+    named = [h for h in headlines if _mentions(h, name, sym) and not _HARMLESS.search(h.lower())]
+    return "; ".join((real or (named if len(named) >= 2 else []))[:2])
+
+
 def pct(a, b):
     return 100.0 * (a / b - 1) if b else None
 

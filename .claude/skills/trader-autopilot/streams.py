@@ -814,7 +814,8 @@ def cmd_evening(args):
     spy = [x["c"] for x in daily.get("SPY") or []]
     spy_ok = len(spy) >= 200 and spy[-1] > sum(spy[-200:]) / 200
     words = (J.load(os.path.join(D.RES, "themes.json"), {}) or {}).get("red_flag_words", {})
-    flags = C.red_flags(C.news_24h(30), words)
+    names = {r["symbol"]: r["name"] for r in D.load_universe()}
+    flags = {k for k, x in C.red_flags(C.news_24h(30), words).items() if C.avoid_reason(x["headlines"], names.get(k), k)}
     out = [header(sid, c, "decisione serale", dry)]
     for sym, q in held.items():
         cost = me["cost"].get(sym, 0.0)
