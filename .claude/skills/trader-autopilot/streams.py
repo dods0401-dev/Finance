@@ -389,7 +389,7 @@ def short_entries(c, p, sid, b, free, dry):
     uni = {r["symbol"]: r for r in D.load_universe() if r["type"] == "stock"}
     held_long = {sym for x in b.values() for sym, q in x["qty"].items() if q > 0}
     held_long |= {pp["symbol"] for pp in J.alpaca_get("/v2/positions") or [] if float(pp["qty"]) > 0}
-    cands = [s_ for s_, x in flags.items() if x["grave"] >= 1 and s_ in uni and float(uni[s_]["adv_usd"]) >= p["min_dollar_volume"]
+    cands = [s_ for s_, x in flags.items() if x["real"] and s_ in uni and float(uni[s_]["adv_usd"]) >= p["min_dollar_volume"]
              and float(uni[s_]["price"]) >= 10 and s_ not in held_long and s_ not in b[sid]["qty"]
              and D.SECTOR_ETF.get(uni[s_]["sector"])]
     snaps = stock_snaps(cands)
@@ -413,7 +413,7 @@ def short_entries(c, p, sid, b, free, dry):
         if qty < 1:
             continue
         stop_px = round(px * (1 + p["stop_pct"]), 2)
-        head = flags[s_]["headlines"][0] if flags[s_]["headlines"] else ""
+        head = flags[s_]["real"][0]
         if not dry:
             try:
                 o = send("POST", "/v2/orders", {"symbol": s_, "qty": str(qty), "side": "sell", "type": "market",

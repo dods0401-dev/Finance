@@ -115,8 +115,53 @@ def theme_stats(news, m, themes, day):
     return out
 
 
+_SUFFIX = {"inc", "corp", "corporation", "co", "company", "ltd", "plc", "group", "holdings", "holding", "class", "common",
+           "stock", "the", "sa", "nv", "ag", "llc", "lp"}
+_GENERIC = {"american", "united", "first", "general", "national", "international", "bank", "royal", "global", "new", "public",
+            "applied", "advanced", "texas", "southern", "western", "north", "south", "standard", "energy", "digital"}
+
+
+def named_in(headline, name):
+    """Position of the company's own name in the headline as whole words, -1 if absent. Common first
+    words (American, First, Bank...) and short ones need the second word too."""
+    tok = [t for t in re.findall(r"[a-z0-9&']+", re.sub(r"\.(?=[a-z]\b)", "", (name or "").lower())) if t != "the"]
+    if not tok:
+        return -1
+    key = tok[:1]
+    if len(tok) > 1 and (len(tok[0]) < 4 or tok[0] in _GENERIC) and tok[1] not in _SUFFIX:
+        key = tok[:2]
+    elif len(tok[0]) < 3 or tok[0] in _GENERIC:
+        return -1
+    m = re.search(r"(?<![a-z0-9])" + r"[^a-z0-9]+".join(map(re.escape, key)) + r"(?![a-z0-9])", headline.lower())
+    return m.start() if m else -1
+
+
+_ACCUSED = re.compile(
+    r"\bindict(ed|ment|s)?\b|\bsubpoena|\bsec charges\b|\bcriminal (charge|probe|investigation|referral|case)|\bespionage\b"
+    r"|\b(securities|accounting|wire|cybersecurity|medicare|medicaid|healthcare|tax|bank|investor)[ -]fraud\b"
+    r"|\bfraud(ulent)? (allegation|charge|case|scheme|probe|investigation|lawsuit|suit|claims against)"
+    r"|\b(accused|guilty|convicted|charged)\b[^.]*\bfraud|\brestate(s|d|ment)\b|\bgoing concern\b|\bnot be relied upon\b")
+_COLLAPSE = re.compile(r"\b(files?|filed|filing|commences|prepares) (for )?[^.]*\b(bankruptcy|chapter (7|11))|\bchapter (7|11) filing"
+                       r"|\b(receives|faces) [^.]*delist")
+_HARMLESS = re.compile(
+    r"\banti[- ]fraud|fraud[- ](prevention|detection|awareness|protection|intelligence|management|education)|\bdismiss|\bclears?\b|\bcleared\b"
+    r"|\bacquitted|\balleviat|\bwithdraw|\bvoluntar\w* delist|\bfranchisee|\bsubsidiar|-backed\b|\b(former|ex-) ?\w* ?\w* ?(engineer|employee)"
+    r"|\b(partners|launches|releases|report on|survey|campaign|sponsors)\b")
+
+
+def real_trouble(headline, name):
+    """True only when the headline accuses THIS company or reports its collapse. Stricter than the
+    red-flag words, which also catch fraud-prevention products, namesakes and other firms' troubles."""
+    h, at = headline.lower(), named_in(headline, name)
+    if at < 0 or _HARMLESS.search(h):
+        return False
+    return bool(_ACCUSED.search(h)) or (at <= 4 and bool(_COLLAPSE.search(h)))
+
+
 def red_flags(news, words):
-    """Companies with risk headlines: 1 severe or 2+ warning headlines in 24h."""
+    """Companies with risk headlines: 1 severe or 2+ warning headlines in 24h. "real" keeps the severe
+    headlines that pass real_trouble(): the Short strategy acts only on those."""
+    names = {r["symbol"]: r["name"] for r in D.load_universe()}
     sev = [w.lower() for w in words.get("severe", [])]
     warn = [w.lower() for w in words.get("warning", [])]
     per = {}
@@ -126,8 +171,10 @@ def red_flags(news, words):
         if not level:
             continue
         for sym in [x for x in (n.get("symbols") or []) if about(n, x)][:3]:
-            x = per.setdefault(sym, {"grave": 0, "attenzione": 0, "headlines": []})
+            x = per.setdefault(sym, {"grave": 0, "attenzione": 0, "headlines": [], "real": []})
             x[level] += 1
+            if level == "grave" and real_trouble(n["headline"], names.get(sym)):
+                x["real"].append(n["headline"][:160])
             if len(x["headlines"]) < 4:
                 x["headlines"].append(n["headline"][:160])
     return {k: v for k, v in per.items() if v["grave"] >= 1 or v["attenzione"] >= 2}
