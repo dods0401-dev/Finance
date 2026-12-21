@@ -248,6 +248,11 @@ def fmt(x, d=1):
     return "—" if x is None else ("%+.*f" % (d, x))
 
 
+def is_short(p):
+    """A position that earns when the price falls (negative quantity at Alpaca)."""
+    return float(p.get("qty") or 0) < 0
+
+
 def digest(doc):
     d = doc["data"]
     r = d["regime"]
@@ -285,7 +290,8 @@ def digest(doc):
     if d["positions"]:
         out += ["", "## Posizioni aperte"]
         for p in d["positions"]:
-            out.append("- %s (%s) P/L %s, 1g %s%% 5g %s%%" % (p["symbol"], p["sector"], p["unrealized_pl"],
+            side = "AL RIBASSO: guadagna se scende" if is_short(p) else "al rialzo"
+            out.append("- %s (%s) [%s] P/L %s, prezzo 1g %s%% 5g %s%%" % (p["symbol"], p["sector"], side, p["unrealized_pl"],
                                                             fmt(p["metrics"].get("r1")), fmt(p["metrics"].get("r5"))))
             for h in p["headlines"]:
                 out.append("    · " + h)
@@ -362,9 +368,10 @@ def telegram_card(doc):
     flags = sorted((d.get("red_flags") or {}).items(), key=lambda kv: -(kv[1]["grave"] * 3 + kv[1]["attenzione"]))[:5]
     if flags:
         out.append("🚩 <b>Aziende con notizie preoccupanti</b> (non le compro per qualche giorno): " + J.esc(", ".join(k for k, _ in flags)))
+    shorts = {p["symbol"] for p in d["positions"] if is_short(p)}
     for k, v in (a.get("positions") or {}).items():
         word = {"tenere": "la terrei", "chiudere": "la chiuderei", "neutro": "nessuna preferenza"}[v["hold_bias"]]
-        out.append("📂 %s: %s. %s" % (J.esc(k), word, J.esc(v.get("why") or "")))
+        out.append("📂 %s%s: %s. %s" % (J.esc(k), " (al ribasso)" if k in shorts else "", word, J.esc(v.get("why") or "")))
     if a.get("watch"):
         out.append("👀 Da guardare domani: " + J.esc(", ".join(a["watch"][:10])))
     return "\n".join(out)

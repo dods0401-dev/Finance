@@ -36,7 +36,8 @@ python3 "${CLAUDE_SKILL_DIR}/context.py" show [DATE]
      hyperscalers, the semiconductor ETF), `why` (news temperature vs previous days, basket
      moves, the decisive headlines). Distinguish rumors from confirmed facts;
    - for each open position: `hold_bias` tenere|chiudere|neutro and why (news after the
-     close, sector tone, earnings, extension);
+     close, sector tone, earnings, extension). Positions marked AL RIBASSO are short: a falling
+     price is a gain, so judge the bias from that side;
    - `watch`: up to 10 tickers worth a look tomorrow.
 3. `context.py assess DATE --from FILE` validates, stores and sends the 🧭 card.
    Write every text field for a non-expert reader, in plain Italian: no jargon (no R,

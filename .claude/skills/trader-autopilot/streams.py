@@ -114,10 +114,72 @@ def flat_orders(orders):
             yield leg, s
 
 
+def stock_splits(symbols, since):
+    """{symbol: [(ex_date, factor)]}, factor 8.0 for an 8-for-1 split. Errors propagate on purpose:
+    wrong quantities must never reach an order."""
+    out, syms = {}, sorted(symbols)
+    end = J.now_utc().astimezone(NY).date().isoformat()
+    for i in range(0, len(syms), 50):
+        token = None
+        while True:
+            p = {"symbols": ",".join(syms[i:i + 50]), "types": "forward_split,reverse_split",
+                 "start": since, "end": end, "limit": 1000}
+            if token:
+                p["page_token"] = token
+            r = J.alpaca_get("/v1/corporate-actions", p, J.DATA) or {}
+            for rows in (r.get("corporate_actions") or {}).values():
+                for x in rows:
+                    out.setdefault(x["symbol"], []).append((x["ex_date"], float(x["new_rate"]) / float(x["old_rate"])))
+            token = r.get("next_page_token")
+            if not token:
+                break
+    return out
+
+
+def adjust_splits(orders, splits):
+    """Restate fills made before a split in today's shares (quantity x factor, price / factor), once per order."""
+    for o, _ in flat_orders(orders):
+        if o.get("_split_adjusted") or float(o.get("filled_qty") or 0) <= 0:
+            continue
+        day = (o.get("filled_at") or o.get("submitted_at") or "")[:10]
+        f = 1.0
+        for ex, k in splits.get(o["symbol"], []):
+            if day < ex:
+                f *= k
+        if f != 1.0:
+            o["filled_qty"] = float(o["filled_qty"]) * f
+            o["filled_avg_price"] = float(o["filled_avg_price"]) / f
+        o["_split_adjusted"] = True
+    return orders
+
+
+def expired_options(since):
+    """{option symbol: contracts that expired worthless} from the account activities."""
+    out = {}
+    for a in J.alpaca_get("/v2/account/activities/OPEXP", {"after": since + "T00:00:00Z", "page_size": 100}) or []:
+        out[a["symbol"]] = out.get(a["symbol"], 0.0) + abs(float(a["qty"]))
+    return out
+
+
+def books_mismatch(b, positions):
+    """{symbol: (qty in the books, qty in the account)} where the two differ."""
+    mine, real = {}, {p["symbol"]: float(p["qty"]) for p in positions}
+    for x in b.values():
+        for sym, q in x["qty"].items():
+            mine[sym] = mine.get(sym, 0.0) + q
+    return {s: (mine.get(s, 0.0), real.get(s, 0.0)) for s in sorted(set(mine) | set(real))
+            if abs(mine.get(s, 0.0) - real.get(s, 0.0)) > 1e-4}
+
+
 def books(c=None, orders=None):
-    """Per stream: cash change, holdings {symbol: qty}, cost, opened time, value."""
+    """Per stream: cash change, holdings {symbol: qty}, cost, opened time, value.
+    Quantities are in today's shares (splits applied); expired options are closed at zero."""
     c = c or cfg()
     orders = orders if orders is not None else all_orders(c["start_date"])
+    traded = {o["symbol"] for o, s in flat_orders(orders) if s and float(o.get("filled_qty") or 0) > 0}
+    stocks = {x for x in traded if not OCC.match(x)}
+    if stocks:
+        adjust_splits(orders, stock_splits(stocks, c["start_date"]))
     b = {sid: {"cash": 0.0, "qty": {}, "cost": {}, "opened": {}, "fills": 0} for sid in c["list"]}
     fills = []
     for o, s in flat_orders(orders):
@@ -141,7 +203,23 @@ def books(c=None, orders=None):
             x["qty"].pop(sym)
             x["cost"].pop(sym, None)
             x["opened"].pop(sym, None)
-    prices = {p["symbol"]: float(p["current_price"]) for p in J.alpaca_get("/v2/positions") or []}
+    if any(OCC.match(sym) for x in b.values() for sym in x["qty"]):
+        for sym, left in expired_options(c["start_date"]).items():
+            for x in b.values():
+                q = x["qty"].get(sym, 0.0)
+                gone = min(abs(q), left)
+                if gone <= 0:
+                    continue
+                left -= gone
+                if abs(q) - gone < 1e-9:  # premium already left the cash: the loss is booked
+                    for k in ("qty", "cost", "opened"):
+                        x[k].pop(sym, None)
+                else:
+                    x["cost"][sym] *= (abs(q) - gone) / abs(q)
+                    x["qty"][sym] = q * (abs(q) - gone) / abs(q)
+    positions = J.alpaca_get("/v2/positions") or []
+    prices = {p["symbol"]: float(p["current_price"]) for p in positions}
+    mismatch = books_mismatch(b, positions)
     for sid, x in b.items():
         hold = 0.0
         for sym, q in x["qty"].items():
@@ -154,6 +232,7 @@ def books(c=None, orders=None):
         x["invested"] = sum(abs(q) * prices.get(sym, 0) * (100 if re.match(r"^[A-Z]+\d{6}[CP]\d{8}$", sym) else 1)
                             for sym, q in x["qty"].items())
         x["prices"] = prices
+        x["mismatch"] = mismatch
     return b, orders
 
 
@@ -564,6 +643,10 @@ def cmd_streams(args):
             held.append("%s %d" % (c["list"][sid]["emoji"], n))
     if held:
         out.append("📂 Posizioni aperte: " + " · ".join(held))
+    bad = next(iter(b.values()))["mismatch"] if b else {}
+    if bad:
+        out.append("⚠️ Conteggi da verificare, non coincidono con il conto: " + J.esc(", ".join(
+            "%s (%g contro %g)" % (k, round(v[0], 4), round(v[1], 4)) for k, v in bad.items())))
     if ps:
         names = "tutte" if "all" in ps else ", ".join(c["list"][s_]["name"] for s_ in ps if s_ in c["list"])
         out.append("⏸ In pausa: %s (scrivi «riprendi» + nome)" % names)
