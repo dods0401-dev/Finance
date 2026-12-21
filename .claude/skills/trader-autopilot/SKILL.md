@@ -74,6 +74,14 @@ Every pass sends a Telegram summary of what it checked and why it did or did not
 `min_history_trades`, `max_chase_r`, `targets`, `orb_stop`, `level_stop`. Only
 stricter than `trader-playbook/rules.md`, never looser.
 
+## Alarm for stopped strategies (`streams`, every evening)
+The evening table opens with 🚨 when a strategy that is not paused looks stopped: monthly rebalance not
+sent on the first trading day; short or Day lungo position held beyond its maximum days, day-trading
+position left overnight, option kept past its exit date; or no order at all with nothing open for 3
+trading days (day trading, Day lungo) or 10 (short, options; override with `stale_days` in the strategy's
+settings). It also warns when the books do not match the account. No order can also mean no
+opportunity: check that the strategy's scheduled tasks are enabled.
+
 ## Kill switches
 - Telegram (phone or watch, by replying to any bot message): `/pausa` (or `pausa`, `/stop`).
   The next scheduled task (briefing 08:47, end of day 22:17, rebalance) reads it, pins a

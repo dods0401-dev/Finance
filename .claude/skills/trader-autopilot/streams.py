@@ -592,9 +592,68 @@ def history_path():
     return os.path.join(J.TRADER, "journal", "streams_history.jsonl")
 
 
+STALE_DAYS = {"dt": 3, "dl": 3, "sh": 10, "op": 10}  # sessions without orders before the alarm
+
+
+def stale_alarms(c, b, orders, sessions, ps=()):
+    """[(stream, reason)] for strategies that look stopped. sessions = trading dates (ISO) from the start
+    date to today. Paused strategies are skipped: there the silence is wanted."""
+    if not sessions:
+        return []
+    today, out, sent = sessions[-1], [], {}
+    for o, s in flat_orders(orders):
+        day = (o.get("submitted_at") or o.get("filled_at") or "")[:10]
+        if s and day:
+            sent.setdefault(s, []).append((day, o.get("client_order_id") or ""))
+    for sid, x in c["list"].items():
+        if "all" in ps or sid in ps:
+            continue
+        mine, me = sent.get(sid, []), b[sid]
+        if x["kind"] == "portfolio":
+            due = next(d for d in sessions if d[:7] == today[:7])
+            if due > sessions[0] and not any(d >= due and "-r-" in k for d, k in mine):
+                out.append((sid, "saltato il ribilanciamento del %d %s" % (int(due[8:]), J.MESI[int(due[5:7]) - 1])))
+            continue
+        late = []
+        for sym in me["qty"]:
+            opened = (me["opened"].get(sym) or today)[:10]
+            age = sum(1 for d in sessions if d > opened)
+            if x["kind"] == "options":
+                info = occ_parse(sym)
+                left = (dt.date.fromisoformat(info["expiry"]) - dt.date.fromisoformat(today)).days if info else 99
+                if left < x["exit_days_before_expiry"] - 4:  # 4 = a long weekend
+                    late.append("%s scade tra %d giorni" % (info["under"], left))
+            else:
+                limit = {"short": x.get("hold_days", 5), "daytrade_long": x.get("max_days", 5)}.get(x["kind"], 0)
+                if age > limit:
+                    late.append("%s aperta da %d giorni di borsa (massimo %d)" % (sym, age, limit))
+        if late:
+            out.append((sid, "posizioni non chiuse in tempo: " + ", ".join(late)))
+        elif not me["qty"]:
+            last = max([d for d, _ in mine] or [sessions[0]])
+            idle = sum(1 for d in sessions if d > last)
+            if idle >= x.get("stale_days", STALE_DAYS.get(sid, 10)):
+                out.append((sid, "nessun ordine da %d giorni di borsa" % idle))
+    return out
+
+
+def alarm_text(c, b, orders, today, ps):
+    """Alarm lines for the evening report ("" when all is well); a failed check is said, never hidden."""
+    try:
+        cal = J.alpaca_get("/v2/calendar", {"start": c["start_date"], "end": today}) or []
+        found = stale_alarms(c, b, orders, [x["date"] for x in cal], ps)
+    except Exception as e:
+        return "⚠️ Controllo delle strategie ferme non riuscito (%s)." % type(e).__name__
+    if not found:
+        return ""
+    return "\n".join(["🚨 <b>Strategie che sembrano ferme</b>"] + [
+        "%s %s: %s" % (c["list"][sid]["emoji"], c["list"][sid]["name"], J.esc(why)) for sid, why in found] + [
+        "<i>Controlla che le loro attività programmate siano accese.</i>"])
+
+
 def cmd_streams(args):
     c = cfg()
-    b, _ = books(c)
+    b, orders = books(c)
     ps = paused()
     today = J.now_utc().astimezone(NY).date().isoformat()
     prev = {}
@@ -643,6 +702,9 @@ def cmd_streams(args):
             held.append("%s %d" % (c["list"][sid]["emoji"], n))
     if held:
         out.append("📂 Posizioni aperte: " + " · ".join(held))
+    alarm = alarm_text(c, b, orders, today, ps)
+    if alarm:
+        out.insert(1, alarm)
     bad = next(iter(b.values()))["mismatch"] if b else {}
     if bad:
         out.append("⚠️ Conteggi da verificare, non coincidono con il conto: " + J.esc(", ".join(
