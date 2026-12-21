@@ -1,45 +1,43 @@
 # Market context
 
-**Updated:** 2026-12-21 08:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-12-21 16:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours (US, times ET)
-**Mon 21 Dec** — Anthropic (ANT) reportedly enters the Nasdaq-100 this week (index flows; ANT rose ~12.8% on Friday).
-No major US data.
+**Mon 21 Dec (rest of day)** — no further major release.
 **Tue 22 Dec** — no major US release confirmed. Paychex reports this week (date to confirm).
+**Wed 23 Dec, 08:30** — **Q3 GDP third estimate** (~+4.3%) and **November PCE inflation** (core expected +0.2% m/m,
+~3.3% y/y) — the Fed's preferred gauge; futures price ~85% odds of a January hike.
 
 ## Rest of Christmas week
-- **Wed 23 Dec, 08:30**: **Q3 GDP third estimate** (~+4.3%) and **November PCE inflation** (core expected +0.2% m/m,
-  ~3.3% y/y; headline ~3.7–3.8% y/y) — the Fed's preferred inflation gauge; futures price ~85% odds of a January hike.
-- **Thu 24 Dec: early close 13:00 ET.** **Fri 25 Dec: closed.**
-- Thin holiday volume: moves can be exaggerated. "Santa Claus rally" window starts Thu 24 (seasonal, not reliable).
+- **Thu 24 Dec: early close 13:00 ET.** **Fri 25 Dec: closed.** Thin holiday volume.
 
-## Last week (14–18 Dec)
-- S&P 500 7,301.33 (+3.3% on the week) after Tuesday's scare low (6,893); Nasdaq about +5.5%; best three days since
-  2025. Micron -6% Friday after a record quarter. VIX ~17, lowest since late October.
-- Fed hiked 0.25 points this month (second hike of 2026); Bank of Japan to 1.5%.
+## Today so far (Mon 21 Dec)
+- **Fourth day up**: S&P 500 ~7,355 (+0.7/+0.8%), Dow ~49,873 (+0.5/+0.6%), Nasdaq ~25,011 (+~1%).
+- **Trump called for a 3-point Fed rate cut** (Benzinga) — political pressure on a Fed that is hiking; no policy change.
+- Renewed pressure in Washington for tighter chip-export limits on China; **oil extending gains on escalating Middle
+  East tensions**.
+- Anthropic (ANT) in focus with its Nasdaq-100 inclusion this week.
 
 ## Risk mood (3 lines)
-- Sentiment has swung to relief after a sharp V-shaped rebound.
-- Wednesday's PCE is the last big test of the year for rate fears.
-- Thin, holiday trading: be careful with breakouts that lack volume.
+- Relief rally continues into the holiday week; VIX was ~17 on Friday.
+- Watch-outs: Middle East/oil, chip-export politics, and Wednesday's PCE versus a hawkish Fed.
+- Thin trading can exaggerate moves; don't read too much into holiday sessions.
 
 ## Headlines that matter for day trading
-1. Week ahead: PCE inflation, Q3 GDP and Paychex in a Christmas-shortened week — MLQ, Dec 2026,
+1. Dow, S&P 500, Nasdaq move higher to kick off shortened Christmas trading week — Yahoo Finance, 21 Dec 2026,
+   https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html
+2. Dow Jones, S&P 500 futures rise after Trump calls for 3-point Fed rate cut — Benzinga, 21 Dec 2026,
+   https://www.benzinga.com/markets/equities/26/12/64329494/stock-market-today-dow-jones-sp-500-futures-rise-after-trump-calls-for-3-point-fed-rate-cut-nvda-ant-spcx-in-focus
+3. Week ahead: PCE inflation, Q3 GDP and Paychex in a Christmas-shortened week — MLQ, Dec 2026,
    https://mlq.ai/news/week-ahead-pce-inflation-q3-gdp-and-paychex-in-a-christmas-shortened-week/
-2. Week ahead: PCE report caps the year as markets close early — MarketIntelLabs, 21 Dec 2026,
-   https://marketintellabs.com/research/week-ahead-pce-holiday-2026-12-21
-3. The Week Ahead: US inflation, Anthropic's Nasdaq-100 debut and Santa Claus rally in focus — CoinCentral, Dec 2026,
+4. The Week Ahead: US inflation, Anthropic's Nasdaq-100 debut and Santa Claus rally in focus — CoinCentral, Dec 2026,
    https://coincentral.com/the-week-ahead-us-inflation-anthropics-nasdaq-100-debut-and-santa-claus-rally-in-focus/
-4. The Week Ahead: can a virtuous circle save December? — TheStreet Pro, Dec 2026,
-   https://pro.thestreet.com/market-commentary/the-week-ahead-can-a-virtuous-circle-save-december
-5. Dow adds 600 points as stocks secure weekly wins — Finviz, 18 Dec 2026,
-   https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins
 
 ## Practical notes (from existing rules, no change)
-- NVDA: material weaknesses, export-control issues, probes → skip.
+- NVDA: material weaknesses, export-control issues (new China-export pressure), probes → skip.
 - HBAN: cyber-breach investigation = red flag → no new entries until clarified.
-- ANT: index-inclusion flows → event-driven, not a setup.
+- ANT: index-inclusion flows → event-driven, not a setup. Energy names: oil moving on geopolitics → caution.
 - Wed 23 PCE day: let the 08:30 reaction settle. Thu 24: flat-by time must respect the 13:00 ET close.
 
 ## Proposals for the user
