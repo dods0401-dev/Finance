@@ -17,6 +17,7 @@ A stream that loses 20% of its budget stops itself and says so.
 """
 import datetime as dt
 import json
+import math
 import os
 import re
 import sys
@@ -84,6 +85,14 @@ def send(method, path, body=None):
 
 def err_text(e):
     return e.read().decode()[:160] if hasattr(e, "read") else type(e).__name__
+
+
+DUST = 1e-5  # shares: a rounding leftover, not a position
+
+
+def qty_str(q):
+    """Quantity for an order, rounded DOWN to Alpaca's 9 decimals: rounding up asks for more than is held."""
+    return "%.9f" % (math.floor(q * 1e9 + 1e-3) / 1e9)
 
 
 def cid(sid, tag, sym):
@@ -197,9 +206,9 @@ def books(c=None, orders=None):
         x["cash"] -= sign * q * px * mult
         x["cost"][sym] = x["cost"].get(sym, 0.0) + sign * q * px * mult
         x["fills"] += 1
-        if abs(before) < 1e-9:
+        if abs(before) < DUST:
             x["opened"][sym] = when
-        if abs(x["qty"][sym]) < 1e-9:
+        if abs(x["qty"][sym]) < DUST:
             x["qty"].pop(sym)
             x["cost"].pop(sym, None)
             x["opened"].pop(sym, None)
@@ -333,7 +342,7 @@ def cmd_short(args):
     for short_sym, (etf, hq) in hedges.items():
         if hq > 1e-6 and (short_sym not in me["qty"] or short_sym in closing):
             if not dry:
-                J.safe(send, "POST", "/v2/orders", {"symbol": etf, "qty": "%.6f" % hq, "side": "sell", "type": "market",
+                J.safe(send, "POST", "/v2/orders", {"symbol": etf, "qty": qty_str(hq), "side": "sell", "type": "market",
                                                      "time_in_force": "day", "client_order_id": cid(sid, "hx", short_sym)})
             hedge_sold.append((short_sym, etf))
     out = []
@@ -641,7 +650,8 @@ def alarm_text(c, b, orders, today, ps):
     """Alarm lines for the evening report ("" when all is well); a failed check is said, never hidden."""
     try:
         cal = J.alpaca_get("/v2/calendar", {"start": c["start_date"], "end": today}) or []
-        found = stale_alarms(c, b, orders, [x["date"] for x in cal], ps)
+        since = c.get("resumed") or c["start_date"]  # after a known stop, count from the restart
+        found = stale_alarms(c, b, orders, [x["date"] for x in cal if x["date"] >= since], ps)
     except Exception as e:
         return "⚠️ Controllo delle strategie ferme non riuscito (%s)." % type(e).__name__
     if not found:
@@ -835,7 +845,7 @@ def cmd_evening(args):
             if not dry:
                 for o in open_orders_of(sid, sym):
                     J.safe(send, "DELETE", "/v2/orders/%s" % o["id"])
-                J.safe(send, "POST", "/v2/orders", {"symbol": sym, "qty": "%g" % q, "side": "sell", "type": "market",
+                J.safe(send, "POST", "/v2/orders", {"symbol": sym, "qty": qty_str(q), "side": "sell", "type": "market",
                                                      "time_in_force": "day", "client_order_id": cid(sid, "x", sym)})
             out.append("💤 <b>Vendo %s</b>: %s (%s). Motivo: %s." % (J.esc(sym), J.usd(gain, True),
                                                                    J.pct(100 * gain / cost if cost else 0), why_not))

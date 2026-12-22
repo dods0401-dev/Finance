@@ -630,7 +630,7 @@ def cmd_flatten(args):
         lines.append("venduto %s (%s azioni): %s" % (sym, ("%g" % q), J.usd(pl, True)))
         if not dry:
             try:
-                alpaca_send("POST", "/v2/orders", {"symbol": sym, "qty": "%g" % q, "side": "sell", "type": "market",
+                alpaca_send("POST", "/v2/orders", {"symbol": sym, "qty": ST.qty_str(q), "side": "sell", "type": "market",
                                                    "time_in_force": "day", "client_order_id": ST.cid("dt", "flat", sym)})
             except Exception as e:
                 lines.append("⚠️ vendita di %s non riuscita (%s)" % (sym, type(e).__name__))
@@ -938,13 +938,18 @@ def cmd_rebalance(args):
         orders = [(sym, target.get(sym, 0.0) - hold.get(sym, 0.0)) for sym in sorted(set(target) | set(hold))]
         orders = sorted([o for o in orders if abs(o[1]) >= p["min_trade_usd"]], key=lambda o: o[1])
         done, failed = [], []
+        buying = sum(d for _, d in orders if d > 0)
         for sym, diff in orders:
+            if diff > 0:  # money from sales that failed is not there: buy less, never beyond the budget
+                diff *= max(0.0, 1 - sum(f[3] for f in failed if f[1] == "sell") / buying)
+                if diff < 1:
+                    continue
             side = "buy" if diff > 0 else "sell"
             if side == "sell":
                 q = me["qty"].get(sym, 0.0)
                 px = me["prices"].get(sym) or 0
                 qty = q if target.get(sym, 0) == 0 or not px else min(q, abs(diff) / px)
-                body = {"symbol": sym, "qty": "%.6f" % qty, "side": "sell", "type": "market", "time_in_force": "day",
+                body = {"symbol": sym, "qty": ST.qty_str(qty), "side": "sell", "type": "market", "time_in_force": "day",
                         "client_order_id": ST.cid(sid, "r", sym)}
             else:
                 body = {"symbol": sym, "notional": "%.2f" % diff, "side": "buy", "type": "market", "time_in_force": "day",
@@ -959,7 +964,7 @@ def cmd_rebalance(args):
                                   "stream": sid, "symbol": sym, "side": side, "notional": round(abs(diff), 2),
                                   "order_id": r.get("id"), "why": "ribilanciamento mensile"})
             except Exception as e:
-                failed.append((sym, side, e.read().decode()[:120] if hasattr(e, "read") else type(e).__name__))
+                failed.append((sym, side, e.read().decode()[:120] if hasattr(e, "read") else type(e).__name__, abs(diff)))
         core_name = "nell'indice delle 500 maggiori aziende USA (SPY)" if p["core"] == "SPY" else \
             "nell'indice S&amp;P 500 a leva 2× (SSO: si muove il doppio del mercato)" if p["core"] == "SSO" else "in " + p["core"]
         out = [ST.header(sid, c, "ribilanciamento del mese", dry),
