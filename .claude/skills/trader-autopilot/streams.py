@@ -293,6 +293,54 @@ def market_open():
     return bool((J.alpaca_get("/v2/clock") or {}).get("is_open"))
 
 
+def closing_soon(minutes=20):
+    """True in the last minutes of the session. On half days (13:00 close) the 15:40/15:50 closing tasks
+    come too late, so the last hourly pass does their job."""
+    clock = J.safe(J.alpaca_get, "/v2/clock") or {}
+    try:
+        left = (dt.datetime.fromisoformat(clock["next_close"]) - J.now_utc()).total_seconds() / 60
+    except (KeyError, TypeError, ValueError):
+        return False
+    return bool(clock.get("is_open")) and 0 <= left <= minutes
+
+
+ORDER_DONE = ("filled", "canceled", "expired", "rejected", "replaced")
+
+
+def working_orders(orders, sid, sym=None):
+    """Orders and bracket legs of a stream not finished yet (legs carry no stream tag of their own)."""
+    return [o for o, s in flat_orders(orders) if s == sid and o.get("status") not in ORDER_DONE
+            and (sym is None or o.get("symbol") == sym)]
+
+
+def cancel_and_wait(todo, seconds=20):
+    """Cancels orders and waits for the confirmation: until then Alpaca keeps their shares reserved and
+    refuses a sale. Returns the shares filled meanwhile (a stop can trigger first), not to be traded twice."""
+    for o in todo:
+        J.safe(send, "DELETE", "/v2/orders/%s" % o["id"])
+    end, extra = time.time() + seconds, 0.0
+    for o in todo:
+        while True:
+            x = J.safe(J.alpaca_get, "/v2/orders/%s" % o["id"]) or {}
+            if x.get("status") in ORDER_DONE or time.time() >= end:
+                break
+            time.sleep(1)
+        extra += max(0.0, float(x.get("filled_qty") or 0) - float(o.get("filled_qty") or 0))
+    return extra
+
+
+def close_order(body, tries=4):
+    """Sends a closing order; retries only while the shares are still reserved (403). Returns "" or the error."""
+    for i in range(tries):
+        try:
+            send("POST", "/v2/orders", body)
+            return ""
+        except Exception as e:
+            if getattr(e, "code", None) != 403 or i == tries - 1:
+                return err_text(e)
+            time.sleep(2)
+
+
 def wait_fill(order_id, seconds=30):
     for _ in range(seconds // 2):
         o = J.safe(J.alpaca_get, "/v2/orders/%s" % order_id) or {}
@@ -328,13 +376,15 @@ def cmd_short(args):
         if days < p["hold_days"]:
             continue
         lines.append(("exit", sym, -q, days))
+    failed = {}
     for kind, sym, qty, days in lines:
-        for o, s in flat_orders(J.alpaca_get("/v2/orders", {"status": "open", "nested": "true"}) or []):
-            if s == sid and o.get("symbol") == sym and not dry:
-                J.safe(send, "DELETE", "/v2/orders/%s" % o["id"])
         if not dry:
-            J.safe(send, "POST", "/v2/orders", {"symbol": sym, "qty": str(int(qty)), "side": "buy", "type": "market",
-                                                 "time_in_force": "day", "client_order_id": cid(sid, "x", sym)})
+            qty -= cancel_and_wait(working_orders(orders, sid, sym))
+            err = close_order({"symbol": sym, "qty": str(int(qty)), "side": "buy", "type": "market",
+                               "time_in_force": "day", "client_order_id": cid(sid, "x", sym)}) if qty >= 1 else ""
+            if err:
+                failed[sym] = err
+    lines = [x for x in lines if x[1] not in failed]  # still open: keep the hedge and the slot
     # hedges whose short is gone (closed by the stop or by the exit above)
     hedges = hedge_book(orders)
     closing = {s_ for _, s_, _, _ in lines}
@@ -345,7 +395,8 @@ def cmd_short(args):
                 J.safe(send, "POST", "/v2/orders", {"symbol": etf, "qty": qty_str(hq), "side": "sell", "type": "market",
                                                      "time_in_force": "day", "client_order_id": cid(sid, "hx", short_sym)})
             hedge_sold.append((short_sym, etf))
-    out = []
+    out = ["⚠️ Non sono riuscito a chiudere lo short su <b>%s</b> (%s): è ancora aperto e senza protezione."
+           % (J.esc(s_), J.esc(e)) for s_, e in failed.items()]
     for _, sym, qty, days in lines:
         out.append("✅ Chiuso lo short su <b>%s</b> dopo %d giorni di borsa (%d azioni ricomprate)." % (J.esc(sym), days, qty))
     stopped = [s_ for s_, _ in hedge_sold if s_ not in closing]
@@ -843,10 +894,13 @@ def cmd_evening(args):
                    "sono passati %d giorni, il massimo" % days if days >= p["max_days"] else None)
         if why_not:
             if not dry:
-                for o in open_orders_of(sid, sym):
-                    J.safe(send, "DELETE", "/v2/orders/%s" % o["id"])
-                J.safe(send, "POST", "/v2/orders", {"symbol": sym, "qty": qty_str(q), "side": "sell", "type": "market",
-                                                     "time_in_force": "day", "client_order_id": cid(sid, "x", sym)})
+                q -= cancel_and_wait(working_orders(orders, sid, sym))
+                err = close_order({"symbol": sym, "qty": qty_str(q), "side": "sell", "type": "market",
+                                   "time_in_force": "day", "client_order_id": cid(sid, "x", sym)}) if q > DUST else ""
+                if err:
+                    out.append("⚠️ Non sono riuscito a vendere <b>%s</b> (%s): è ancora aperta e senza protezione."
+                               % (J.esc(sym), J.esc(err)))
+                    continue
             out.append("💤 <b>Vendo %s</b>: %s (%s). Motivo: %s." % (J.esc(sym), J.usd(gain, True),
                                                                    J.pct(100 * gain / cost if cost else 0), why_not))
             continue

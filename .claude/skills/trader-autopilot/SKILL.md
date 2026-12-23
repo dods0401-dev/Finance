@@ -82,6 +82,12 @@ trading days (day trading, Day lungo) or 10 (short, options; override with `stal
 settings). It also warns when the books do not match the account. No order can also mean no
 opportunity: check that the strategy's scheduled tasks are enabled.
 
+## Half days
+On sessions that close early (13:00 New York) the 15:40/15:50 closing tasks come after the close. So a
+`run` pass that starts in the last 20 minutes of a session opens nothing: it does `flatten` (day trading)
+or `evening` (day lungo) instead. Closing orders wait until the protective orders are confirmed
+cancelled, and a refused sale is reported on Telegram with ⚠️.
+
 ## Kill switches
 - Telegram (phone or watch, by replying to any bot message): `/pausa` (or `pausa`, `/stop`).
   The next scheduled task (briefing 08:47, end of day 22:17, rebalance) reads it, pins a

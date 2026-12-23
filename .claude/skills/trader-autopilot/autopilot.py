@@ -52,7 +52,8 @@ SIZE = os.path.join(SKILLS, "trader-budget", "size.py")
 RISK = os.path.join(SKILLS, "trader-risk", "check.py")
 
 # FOMC decision days (statement 14:00 New York): no new entries before 14:30.
-FOMC_DAYS = {"2026-12-09"}
+# 2027: federalreserve.gov schedule as revised on 2026-11-12 (October has no rate decision).
+FOMC_DAYS = {"2026-12-09", "2027-01-27", "2027-03-17", "2027-04-28", "2027-06-09", "2027-07-28", "2027-09-15", "2027-11-17"}
 DAILY_SETUPS = {"breakout_20d", "bull_flag", "reclaim_ma20"}
 SETTINGS_DEFAULT = {"enabled": True, "max_candidates": 40, "min_price": 10, "max_open_positions": 1,
                     "min_tm_avg_r": 0.05, "min_history_trades": 8, "max_chase_r": 0.25,
@@ -458,6 +459,8 @@ def cmd_run(args):
     SID = getattr(args, "stream", None) or "dt"
     os.makedirs(WORK, exist_ok=True)
     cfg, s, now = J.config(), settings(), ny_now(args)
+    if not args.now and ST.closing_soon():  # half day: the 15:40/15:50 closing tasks would come after the close
+        return ST.cmd_evening(args) if SID == "dl" else cmd_flatten(args)
     if SID == "dl":
         moved = ST.trail_stops(args.dry_run or bool(args.now))
         if moved:
@@ -613,27 +616,29 @@ def cmd_flatten(args):
     dry = args.dry_run
     lines = []
     try:
-        b, _ = ST.books()
-        opens = [o for o in J.alpaca_get("/v2/orders", {"status": "open", "nested": "true"}) or []
-                 if ST.sid_of(o.get("client_order_id")) == "dt"]
+        b, orders = ST.books()
+        is_open = ST.market_open()
     except Exception as e:
         print(J.telegram("⚡ Chiusura serale: non riesco a leggere il conto (%s)" % J.esc(type(e).__name__)))
         return 1
-    for o in opens:
-        if not dry:
-            J.safe(alpaca_send, "DELETE", "/v2/orders/%s" % o["id"])
+    # bracket legs have no stream tag: they are found through their parent order
+    todo, sold = ST.working_orders(orders, "dt"), {}
+    if not dry:
+        for sym in {o["symbol"] for o in todo}:
+            sold[sym] = ST.cancel_and_wait([o for o in todo if o["symbol"] == sym])
     me = b["dt"]
-    for sym, q in me["qty"].items():
-        if q <= 0:
+    for sym, held in me["qty"].items():
+        q = held - sold.get(sym, 0.0)  # what the stop or the target sold meanwhile
+        if q <= ST.DUST:
             continue
-        pl = q * me["prices"].get(sym, 0) - me["cost"].get(sym, 0)
-        lines.append("venduto %s (%s azioni): %s" % (sym, ("%g" % q), J.usd(pl, True)))
-        if not dry:
-            try:
-                alpaca_send("POST", "/v2/orders", {"symbol": sym, "qty": ST.qty_str(q), "side": "sell", "type": "market",
-                                                   "time_in_force": "day", "client_order_id": ST.cid("dt", "flat", sym)})
-            except Exception as e:
-                lines.append("⚠️ vendita di %s non riuscita (%s)" % (sym, type(e).__name__))
+        pl = q * me["prices"].get(sym, 0) - me["cost"].get(sym, 0) * q / held
+        err = "" if dry else ST.close_order({"symbol": sym, "qty": ST.qty_str(q), "side": "sell", "type": "market",
+                                             "time_in_force": "day", "client_order_id": ST.cid("dt", "flat", sym)})
+        if err:
+            lines.append("⚠️ vendita di %s non riuscita (%s): è ancora aperta e senza protezione" % (sym, err))
+        else:
+            lines.append("%s %s (%s azioni): %s" % ("venduto" if is_open else "borsa chiusa, vendita alla prossima apertura:",
+                                                    sym, "%g" % q, J.usd(pl, True)))
     if not lines:
         print("flat: nothing open in the day-trading stream")
         return 0
