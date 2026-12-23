@@ -1,43 +1,42 @@
 # Market context
 
-**Updated:** 2026-12-22 16:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-12-23 00:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours (US, times ET)
-**Tue 22 Dec (rest of day)** — after close: **KB Home** earnings (Paychex reported pre-market).
-**Wed 23 Dec, 08:30** — **Q3 GDP third estimate** (~+4.3%) and **November PCE inflation** (core expected +0.2% m/m,
-~3.3% y/y) — the Fed's preferred gauge; futures price ~85% odds of a January hike.
-**Thu 24 Dec** — **early close 13:00 ET.** Fri 25 Dec: closed.
+**Wed 23 Dec, 08:30** — **November PCE inflation** (core consensus +0.2% m/m, some sources +0.3%; ~3.3% y/y) and
+**Q3 GDP third estimate** (~+4.3%). **10:00** — new home sales. Futures price ~83% odds of a January Fed hike.
+**Thu 24 Dec** — **early close 13:00 ET.** **Fri 25 Dec** — closed. No major watchlist earnings found.
 
-## Today so far (Tue 22 Dec)
-- **Chip selloff**: the House voted 331–0 for a bill tightening AI-chip exports to China (more power to Congress, chip
-  tracking against smuggling); it now goes to the president — **not law yet**. Early moves: Nvidia ~-3.8%, AMD ~-6.5%,
-  Micron ~-5.3%.
-- **Indices split**: around 09:43 ET S&P 500 ~7,310 (-0.5%), Nasdaq ~24,718 (-1.2%), Dow ~49,834 (+0.1%).
-- 10-year yield above 5%; Brent ~$90 on attacks on ships in the Strait of Hormuz.
-- Monday: S&P 500 7,349.16 (+0.66%), fourth straight gain.
+## Last session (Tue 22 Dec, close)
+- S&P 500 7,318.07 (-0.42%), Nasdaq 24,745.98 (-1.08%), Dow 49,781.23 (-0.04%): four-day rally over.
+- **Chips did the damage**: chip index about -6%, Nvidia -4.6% to $134.93. Congress passed the AI-chip export bill
+  (House 331–0); it **awaits the president, not law yet**. S&P Global also cut Nvidia's credit rating, citing
+  possible export-control violations and executive oversight.
+- **KB Home** missed after the close: revenue $1.54B (-9%), EPS $1.07 vs ~$1.23 expected, net orders -24%.
+- 10-year yield above 5%; WTI briefly above $85 on Gulf tanker attacks. VIX ~17.4.
 
 ## Risk mood (3 lines)
-- The rally's leaders (chips) are being hit; the rest of the market is holding up better so far.
-- Next catalysts: the president's decision on the bill, and Wednesday's PCE with yields above 5%.
-- Thin pre-Christmas volume can exaggerate moves.
+- Weakness concentrated in chips; energy, communications and real estate rose, so not a general flight from stocks.
+- PCE is the next test: a hot number would firm up the January hike with yields already above 5%.
+- Thin pre-Christmas volume (about 70% of normal on SPY) can exaggerate moves.
 
 ## Headlines that matter for day trading
-1. Nasdaq drops 1.1% as chip stocks fall on China export bill — Quartz, 22 Dec 2026,
-   https://qz.com/nasdaq-chip-stocks-china-export-bill-122226
-2. Nvidia falls 4.7% premarket and AMD drops 4.8% as House sends chip export curbs to Trump — StockAnalysis, 22 Dec 2026,
-   https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/
-3. Nasdaq opens lower as US chip export curbs hit AI stocks and revive trade concerns — Invezz, 22 Dec 2026,
-   https://invezz.com/news/2026/12/22/nasdaq-opens-lower-as-us-chip-export-curbs-hit-ai-stocks-and-revive-trade-concerns/
-4. Wall Street opens lower as chip curbs weigh on Nvidia and semiconductor stocks — Proactive, 22 Dec 2026,
-   https://www.proactiveinvestors.com/companies/news/1103953/markets-live-wall-street-futures-slide-as-chip-curbs-revive-ai-fears-putting-santa-rally-in-doubt-1103953.html
+1. Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure — CNBC, 22 Dec 2026,
+   https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html
+2. Nvidia stock sinks 4% as S&P cuts chip giant's credit rating — Yahoo Finance, 22 Dec 2026,
+   https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html
+3. KB Home reports 2026 fourth quarter and full year results — company release via Yahoo Finance, 22 Dec 2026,
+   https://finance.yahoo.com/real-estate/articles/kb-home-reports-2026-fourth-211000872.html
+4. Gold falls to three-week low near $3,600 ahead of US PCE inflation data — FXStreet, 22 Dec 2026,
+   https://www.fxstreet.com/news/gold-falls-to-three-week-low-near-3-600-ahead-us-pce-inflation-data-202612222312
 
 ## Practical notes (from existing rules, no change)
-- NVDA: material weaknesses, export-control issues, probes → skip.
-- Chip names (AMD, MU, equipment makers): event-driven gaps today → treat with caution.
+- NVDA: rating cut, export-control issues, probes → skip.
+- Chip names (AMD, MU, equipment makers): headline-driven until the president decides → caution.
+- KBH and other homebuilders: post-earnings gap likely, plus new home sales at 10:00 → caution.
 - HBAN: cyber-breach investigation = red flag → no new long entries until clarified.
-- Earnings days skipped (8-K check): PAYX, KBH.
-- Wed 23 PCE day: wait 30 minutes after the release. Thu 24: flat-by time must respect the 13:00 ET close.
+- PCE day: wait 30 minutes after the release. Thu 24: flat-by time must respect the 13:00 ET close.
 
 ## Proposals for the user
 - None this run.
