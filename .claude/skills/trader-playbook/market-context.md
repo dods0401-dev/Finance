@@ -1,44 +1,43 @@
 # Market context
 
-**Updated:** 2026-12-23 16:06 UTC (8-hour refresh). Verify against official schedules /
+**Updated:** 2026-12-24 00:06 UTC (8-hour refresh). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours (US, times ET)
-**Wed 23 Dec (rest of day)** — no other major release found.
-**Thu 24 Dec** — **early close 13:00 ET**, very thin trading. **Fri 25 Dec** — closed. Next session: Mon 28 Dec.
-No major watchlist earnings found.
+**Thu 24 Dec** — **early close 13:00 ET**, very thin trading. No major release or watchlist earnings found
+(weekly jobless claims already came out on Wednesday).
+**Fri 25 Dec** — closed. Next session: **Mon 28 Dec**.
 
-## Today so far (Wed 23 Dec)
-- **Inflation firm but no shock**: November core PCE +3.4% y/y (three-year high, in line; 3.3% before), +0.2% m/m;
-  headline +3.8% y/y (3.7% expected). Figures from press reports, not checked on the BEA release.
-- **Q3 GDP confirmed at +4.3%**, consumer spending revised down.
-- **New home sales weak**: 562,000 in November (-11.1%), lowest since September 2022, vs ~650,000 expected.
-- **Prices at 11:05 ET (Alpaca)**: SPY +0.1%, QQQ +0.4%, SMH -0.4%, NVDA +0.9%, AMD +0.2%, MU -1.5%, KBH +1.8%.
-- **Oil down**: the US oil fund (USO) -4.0%, after the president ruled out new military action against Iran.
-- **Chip bill**: no signature or veto found yet. January Fed hike odds were ~83% before the data.
+## Last session (Wed 23 Dec, close)
+- S&P 500 7,378.44 (+0.82%), Nasdaq 25,028.96 (+1.14%), Dow 50,106.46 (+0.65%): Tuesday's fall recovered.
+- **US and China extended their trade truce by six months, to 10 July 2027.** Nvidia +4.4%.
+- **Chip export bill still open**: the president says it could spark a new trade war, but has not said he will veto it.
+  He reportedly has until 1 January to act.
+- **Data**: core PCE +3.4% y/y (in line, three-year high), Q3 GDP +4.3% confirmed, new home sales -11.1%, jobless
+  claims 181,000 (four-week average the lowest since 1969).
+- Rare-earth miners rallied on talk of Chinese export limits, then gave back much of it on the truce news.
 
 ## Risk mood (3 lines)
-- Quiet and mixed: Tuesday's chip fall has paused, without a real rebound.
-- Solid growth with sticky inflation keeps the 27 January Fed hike likely; yields stay around 5%.
-- Holiday volume and a pending White House decision on chips: small news can move prices a lot.
+- Positive: the truce removed a near-term worry and VIX fell to ~15.7.
+- The rebound leaned on a few large names; only ~42% of stocks are above their 50-day average.
+- Open risks: the chip bill by 1 January, and a likely Fed hike on 27 January with a strong job market.
 
 ## Headlines that matter for day trading
-1. Wall Street drifts in quiet, mixed trading in its last full day of the week — AP via Local 10, 23 Dec 2026,
-   https://www.local10.com/business/2026/12/23/wall-street-drifts-in-quiet-mixed-trading-in-its-last-full-day-of-the-week/
-2. GDP (third estimate), 3rd quarter 2026 — BEA, 23 Dec 2026,
-   https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd
-3. US new home sales fall to 562,000 in November, lowest since September 2022 — StockAnalysis, 23 Dec 2026,
+1. U.S., China extend trade truce by six months as Trump weighs AI chip export bill — CNBC, 23 Dec 2026,
+   https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html
+2. How major US stock indexes fared Wednesday 12/23/2026 — AP via Houston Chronicle, 23 Dec 2026,
+   https://www.chron.com/business/article/how-major-us-stock-indexes-fared-wednesday-22595812.php
+3. US jobless claims hold at 181,000 as four-week average falls to lowest since 1969 — StockAnalysis, 23 Dec 2026,
+   https://stockanalysis.com/news/jobless-claims-december-23-2026/
+4. US new home sales fall to 562,000 in November, lowest since September 2022 — StockAnalysis, 23 Dec 2026,
    https://stockanalysis.com/news/us-new-home-sales-november-2026
-4. US third-quarter GDP growth confirmed at 4.3% (with November PCE) — GlobalEye, 23 Dec 2026,
-   https://globaleye24.com/news/us-third-quarter-gdp-growth-confirmed-at-4-3-pct-in-line-with-forecast-6701
 
 ## Practical notes (from existing rules, no change)
 - NVDA: rating cut, export-control issues, probes → skip.
-- Chip names (AMD, MU, equipment makers): a White House headline can gap them either way → caution.
+- Chip and rare-earth names: a White House or Beijing headline can gap them either way → caution.
 - Homebuilders: weak sales data and KB Home's miss → caution.
-- Energy names: oil falling fast today → caution on new long entries.
 - HBAN: cyber-breach investigation = red flag → no new long entries until clarified.
-- Thu 24: day trades are closed by the 12:52 ET pass, before the 13:00 ET close.
+- Thu 24: day trades are closed by the 12:52 ET pass, before the 13:00 ET close. Three days without trading follow.
 
 ## Proposals for the user
 - None this run.
