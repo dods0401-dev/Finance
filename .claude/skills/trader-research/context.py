@@ -399,7 +399,7 @@ def cmd_assess(a):
     ass["assessed_at"] = J.now_utc().isoformat(timespec="seconds")
     doc["assessment"] = ass
     json.dump(doc, open(path, "w"), indent=1, ensure_ascii=False)
-    print(J.telegram(telegram_card(doc)))
+    print("saved, no message" if a.quiet else J.telegram(telegram_card(doc)))
     return 0
 
 
@@ -490,6 +490,7 @@ def main(argv=None):
     s = sub.add_parser("assess")
     s.add_argument("date")
     s.add_argument("--from", dest="from_file", required=True)
+    s.add_argument("--quiet", action="store_true", help="save only, no Telegram card")
     s = sub.add_parser("evaluate")
     s.add_argument("--horizon", type=int, default=5)
     s = sub.add_parser("show")

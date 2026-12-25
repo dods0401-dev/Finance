@@ -16,7 +16,7 @@ description: >-
 python3 "${CLAUDE_SKILL_DIR}/data.py" universe                 # -> research/universe.csv (+ sectors.json cache)
 python3 "${CLAUDE_SKILL_DIR}/data.py" bars --timeframe 1Day    # 2016-today, research/cache/ (git-ignored)
 python3 "${CLAUDE_SKILL_DIR}/context.py" snapshot              # -> research/context/DATE.json + digest
-python3 "${CLAUDE_SKILL_DIR}/context.py" assess DATE --from assessment.json   # + Telegram card
+python3 "${CLAUDE_SKILL_DIR}/context.py" assess DATE --from assessment.json   # + Telegram card (--quiet: save only, used by the scheduled diary)
 python3 "${CLAUDE_SKILL_DIR}/context.py" evaluate              # did the assessments predict the next 5 days?
 python3 "${CLAUDE_SKILL_DIR}/context.py" show [DATE]
 ```

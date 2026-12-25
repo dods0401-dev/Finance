@@ -5,7 +5,7 @@ description: >-
   passes scan, wait for an opening-range breakout or a close above yesterday's high
   on daily setups, skip earnings days (SEC 8-K), plan the exit at the live price,
   replay it 10,000 times with the Time Machine, size it, run the risk check and send
-  one bracket order (stop + target at Alpaca), reporting every decision to Telegram.
+  one bracket order (stop + target at Alpaca), reporting orders and problems to Telegram.
   A 15:50 pass flattens everything. Use when the user says "autopilot", "trade by
   yourself", "pause the bot", "resume", "why didn't it trade", "autopilot status".
 ---
@@ -67,7 +67,9 @@ Kept for reference; the backtests found no edge after costs.
    reason, Telegram card. Best candidates first, one per free slot; each sized on free
    cash with a 1/5-of-capital cap, the daily loss room recomputed after each order.
 
-Every pass sends a Telegram summary of what it checked and why it did or did not trade.
+Messages (user decision 2026-12-25): a pass writes to Telegram only when it buys, sells or something
+goes wrong; otherwise it prints its summary. The evening table lists the day's trades. Nothing is sent
+on days without a session.
 
 ## Settings: `autopilot.json` (in git)
 `enabled`, `max_candidates`, `min_price`, `max_open_positions`, `min_tm_avg_r`,

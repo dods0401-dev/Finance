@@ -289,6 +289,21 @@ def trading_days_between(d0, d1):
     return max(0, len(cal) - 1)
 
 
+def session_today():
+    """False on weekends and exchange holidays (True if the calendar cannot be read: better one message too many)."""
+    day = J.now_utc().astimezone(NY).date().isoformat()
+    cal = J.safe(J.alpaca_get, "/v2/calendar", {"start": day, "end": day})
+    return True if cal is None else any(x.get("date") == day for x in cal)
+
+
+def tell(args, text, worth):
+    """Telegram only for what is worth a message (orders, problems); the rest is just printed."""
+    print(J.telegram(text) if worth and not args.no_telegram else text)
+
+
+QUIET = ("Nessun", "Tutti i ", "⏸", "⛔", "ℹ️")  # lines that alone do not deserve a message (⛔ is sent by auto_stop)
+
+
 def market_open():
     return bool((J.alpaca_get("/v2/clock") or {}).get("is_open"))
 
@@ -419,7 +434,7 @@ def cmd_short(args):
         print("short: nothing to report")
         return 0
     text = header(sid, c, "scommesse sul calo", dry) + "\n" + "\n\n".join(out)
-    print(text if args.no_telegram else J.telegram(text))
+    tell(args, text, any(not x.startswith(QUIET) for x in out))
     return 0
 
 
@@ -561,7 +576,7 @@ def cmd_options(args):
         print("options: nothing to report")
         return 0
     text = header(sid, c, "scommesse a rischio limitato", dry) + "\n" + "\n\n".join(out)
-    print(text if args.no_telegram else J.telegram(text))
+    tell(args, text, any(not x.startswith(QUIET) for x in out))
     return 0
 
 
@@ -712,7 +727,29 @@ def alarm_text(c, b, orders, today, ps):
         "<i>Controlla che le loro attività programmate siano accese.</i>"])
 
 
+def trades_today(c, orders, today):
+    """One line with what was bought and sold today: stops and targets fill without a message of their own."""
+    done = {}
+    for o, s in flat_orders(orders):
+        when = o.get("filled_at")
+        if s not in c["list"] or not when or float(o.get("filled_qty") or 0) <= 0:
+            continue
+        if dt.datetime.fromisoformat(when[:19] + "+00:00").astimezone(NY).date().isoformat() != today:
+            continue
+        info = occ_parse(o["symbol"])
+        name = "opzione " + info["under"] if info else o["symbol"]
+        syms = done.setdefault((s, o["side"]), [])
+        if name not in syms:
+            syms.append(name)
+    parts = ["%s %s %s" % (c["list"][s]["emoji"], "comprato" if side == "buy" else "venduto",
+                           ", ".join(v[:6]) + ("…" if len(v) > 6 else "")) for (s, side), v in sorted(done.items())]
+    return "🧾 Oggi: " + (J.esc("; ".join(parts)) if parts else "nessuna operazione")
+
+
 def cmd_streams(args):
+    if not args.dry_run and not session_today():
+        print("no session today: no report")
+        return 0
     c = cfg()
     b, orders = books(c)
     ps = paused()
@@ -763,6 +800,7 @@ def cmd_streams(args):
             held.append("%s %d" % (c["list"][sid]["emoji"], n))
     if held:
         out.append("📂 Posizioni aperte: " + " · ".join(held))
+    out.append(trades_today(c, orders, today))
     alarm = alarm_text(c, b, orders, today, ps)
     if alarm:
         out.insert(1, alarm)

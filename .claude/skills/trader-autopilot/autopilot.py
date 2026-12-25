@@ -7,12 +7,12 @@ Commands
             close above yesterday's high for daily setups) -> earnings filter (SEC 8-K) ->
             exit plan at the live price (1.5R and 2R) -> Time Machine (10,000 replays +
             history) -> budget -> risk check -> one bracket order (stop + target live at
-            Alpaca). Every decision, taken or not, goes to Telegram and the journal.
+            Alpaca). Every decision goes to the journal; orders and problems to Telegram.
   flatten   Cancels open orders and closes every position (flat-by, 15:50 New York).
   status    Prints the guards and today's state; sends nothing.
 
 Flags: --dry-run (decide and report, never send an order), --now "YYYY-MM-DD HH:MM"
-(New York; implies --dry-run), --quiet (no Telegram summary when nothing happened).
+(New York; implies --dry-run), --no-telegram (print only). A pass with nothing bought, sold or wrong sends no message.
 
 Hard limits, in code: paper endpoint only; the playbook's limits (rules.md, config.json)
 and the extra autopilot ones below; one open position at a time; kill switches:
@@ -464,12 +464,12 @@ def cmd_run(args):
     if SID == "dl":
         moved = ST.trail_stops(args.dry_run or bool(args.now))
         if moved:
-            print(J.telegram(TITLES["dl"] + " · stop alzati\n" + "\n".join(moved)) if not args.no_telegram else "\n".join(moved))
+            ST.tell(args, TITLES["dl"] + " · stop alzati\n" + "\n".join(moved), any("⚠️" in x for x in moved))
     if s.get("day_trading") is False:
         print("day trading is switched off (autopilot.json): nothing to do")
         return 0
     dry = args.dry_run or bool(args.now)
-    log, sent_order, dec, checked = [], None, [], 0
+    log, sent_order, dec, checked, problem = [], None, [], 0, False
     try:
         st = day_state(cfg, now)
     except Exception as e:
@@ -480,6 +480,7 @@ def cmd_run(args):
         wl, err = ensure_watchlist(now, args)
         if err:
             log.append(err)
+            problem = True
         found, snaps = find_triggers(wl, st, args, s, log)
         checked = len([h for h in wl.get("hits") or []][:int(s["max_candidates"])])
         flags = red_flags(now)
@@ -526,10 +527,11 @@ def cmd_run(args):
     if not dry:
         log_decisions(now, dec + ([{"outcome": "no_search", "detail": stop}] if stop else []))
     text = summary_text(now, stop, checked, dec, log, dry)
-    if args.quiet and stop:
-        print(text)
-        return 0
-    print(J.telegram(text) if not args.no_telegram else text)
+    # a purchase has already sent its own card: here only what went wrong is worth a message
+    rejected = [d["symbol"] for d in dec if d.get("code") == "rejected"]
+    if problem or rejected:
+        text += "\n⚠️ " + J.esc("ordini rifiutati: " + ", ".join(rejected) if rejected else "elenco dei titoli non aggiornato: " + "; ".join(log)[:200])
+    ST.tell(args, text, problem or bool(rejected))
     return 0
 
 
@@ -1009,7 +1011,7 @@ def main(argv=None):
     common = argparse.ArgumentParser(add_help=False)
     common.add_argument("--dry-run", action="store_true")
     common.add_argument("--now", help="pin the New York clock (replay; implies --dry-run)")
-    common.add_argument("--quiet", action="store_true", help="no Telegram when nothing was found")
+    common.add_argument("--quiet", action="store_true", help="kept for old calls: passes with nothing to say are always silent")
     common.add_argument("--no-telegram", action="store_true", help="print instead of sending")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)

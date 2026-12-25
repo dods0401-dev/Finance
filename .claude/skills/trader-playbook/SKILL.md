@@ -20,7 +20,7 @@ Extends the day-trader-skill pack without editing it. Three files:
 | `knowledge.md` | best practices with their source and how strong the evidence is |
 | `checklists.md` | pre-market, pre-entry and post-trade checklists |
 | `sources.md` | worldwide press, podcasts and research to follow |
-| `market-context.md` | the current backdrop (macro calendar, risk mood, notable events), rewritten by the 8-hour refresh |
+| `market-context.md` | the current backdrop (macro calendar, risk mood, notable events), rewritten by the scheduled refresh |
 
 ## How to use it
 
@@ -39,9 +39,10 @@ Extends the day-trader-skill pack without editing it. Three files:
    **research** (peer-reviewed / regulator data), **practitioner** (experienced
    trader's rule of thumb), **opinion**. Never copy paywalled text.
 
-## The 8-hour refresh (scheduled)
+## The scheduled refresh (once per trading day)
 
-A scheduled task runs at most every 8 hours. Each run:
+Since 2026-12-25 (user decision, before: every 8 hours) a task runs once per trading day at 08:47
+New York, after the 08:30 data and before the open; never on weekends or exchange holidays. Each run:
 1. Reads `sources.md` and searches what is new since `market-context.md`'s timestamp.
 2. **Rewrites `market-context.md`**: timestamp (UTC), next 48h of US macro events
    and earnings for the watchlist, the risk mood in 3 lines, 3-5 headlines that
