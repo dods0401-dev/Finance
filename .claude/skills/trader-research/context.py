@@ -313,8 +313,10 @@ def fmt(x, d=1):
 
 
 def is_short(p):
-    """A position that earns when the price falls (negative quantity at Alpaca)."""
-    return float(p.get("qty") or 0) < 0
+    """True if the position gains when the price falls: a short sale or a bought put (a sold put is the opposite)."""
+    sold = str(p.get("side") or "").lower().endswith("short") or float(p.get("qty") or 0) < 0
+    put = bool(re.match(r"^[A-Z]+\d{6}P\d{8}$", p.get("symbol") or ""))
+    return sold != put
 
 
 def digest(doc):
