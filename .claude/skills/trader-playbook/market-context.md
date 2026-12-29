@@ -1,42 +1,41 @@
 # Market context
 
-**Updated:** 2026-12-28 13:48 UTC (once per trading day). Verify against official schedules /
+**Updated:** 2026-12-29 13:48 UTC (once per trading day). Verify against official schedules /
 company IR before trading.
 
 ## Next 48 hours (US, times ET)
-**Mon 28 Dec** — goods trade balance (already out, below); Treasury auctions of 2- and 5-year notes.
-**Tue 29 Dec** — home prices; 7-year note auction.
+**Tue 29 Dec** — home prices; 7-year note auction, the last note auction of the year.
 **Wed 30 Dec** — Chicago business survey; **14:00 Fed minutes** (8–9 Dec meeting).
-Then: Thu 31 Dec jobless claims, last session of the year; Fri 1 Jan closed. No major watchlist earnings found.
+**Thu 31 Dec** — jobless claims; last session of the year. Fri 1 Jan closed. No major watchlist earnings found.
 
 ## Since the last session
-- **Chip export bill becomes law without a signature**: the president said he will let it take effect, reportedly on
-  1 January. On Thursday he had said he would sign it.
-- **Chips down before the open**: Micron -3.2%, Intel -2.7%, AMD -2.6%, Nvidia -2.0/-2.5%, sector fund (SMH) -1.9%.
-- **Rare-earth miners up** on fears of Chinese export limits (none announced): MP +3.1%, USA Rare Earth +9.1%.
-- **US strikes on Cuba** add to caution.
-- Futures: S&P 500 about -0.4%, Nasdaq-100 -0.7/-1.0%. Asia: Kospi -0.9%, Nikkei -0.4%. Brent ~$91.
-- **November goods trade deficit $162.7B, the widest on record** ($149.7B in October).
-- Last close (Thu 24 Dec): S&P 500 7,430.93, highest since 13 Nov.
+- **Bond yields up**: the US 10-year is at about 5.08–5.10%, the highest in over three weeks, in a global bond selloff.
+- **Cuba**: the president said the strikes hit a military facility and a naval shipyard in Havana; Cuba says it is
+  cutting remaining diplomatic ties. Markets treat it as contained so far.
+- **Chip export law**: reported to take effect around 1–2 January without a signature. China has threatened
+  countermeasures; no new rare-earth limits announced yet.
+- Futures slightly lower: S&P 500 about -0.1%, Nasdaq-100 -0.3%. Asian markets largely recovered.
+- Brent ~$89–90, down 0.7% on Monday.
+- Monday close (own data): SPY -0.2%, QQQ -0.3%; chips recovered from a weak open (SMH +0.7%).
 
 ## Risk mood (3 lines)
-- Cautious open: chips and geopolitics weigh, in thin year-end trading.
-- On 22 Dec, when Congress passed the bill, the chip fund lost 4.7%; the bill is now better known, so a repeat is not a given.
-- Main open risk: Beijing's reply on rare earths.
+- Quiet but fragile: thin year-end trading with yields climbing.
+- Higher yields weigh most on expensive tech, housing and small companies.
+- Open risks: Beijing's reply on rare earths, Cuba, and Wednesday's Fed minutes.
 
 ## Headlines that matter for day trading
-1. US stock futures dip as China chip curbs, strikes on Cuba weigh — Yahoo Finance, 28 Dec 2026,
-   https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html
-2. Chip stocks slide premarket as China export bill nears law, with Nvidia down 2.5% — StockAnalysis, 28 Dec 2026,
-   https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/
-3. US goods trade deficit widens to $162.7B in November, the widest on record — StockAnalysis, 28 Dec 2026,
-   https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/
-4. Asian shares and US futures slip, while oil prices rise — AP via US News, 28 Dec 2026,
-   https://www.usnews.com/news/us/articles/2026-12-28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down
+1. Dow, S&P 500, Nasdaq futures little changed as investors weigh Trump's next move with Cuba — Yahoo Finance,
+   29 Dec 2026, https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html
+2. Futures slip as global bond rout sends 10-year yield to 5.10% — ZeroHedge, 29 Dec 2026,
+   https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction
+3. Wall Street ends lower after Cuba strikes as chip stocks recover — Finchannel, 28 Dec 2026,
+   https://finchannel.com/wall-street-ends-lower-after-cuba-strikes-as-chip-stocks-recover/146353/american-business-trends/stock-prices/2026/12/
+4. US rare earth stocks rise as China chip bill nears law, with USA Rare Earth up 13% — StockAnalysis, 28 Dec 2026,
+   https://stockanalysis.com/news/rare-earth-stocks-rise-chip-bill-china-retaliation/
 
 ## Practical notes (from existing rules, no change)
 - NVDA: rating cut, export-control issues, probes → skip.
-- Chip names and rare earths: gaps and fast reversals likely today → caution on new entries.
+- Chip names and rare earths: gaps and fast reversals likely → caution on new entries.
 - HBAN: cyber-breach investigation = red flag → no new long entries until clarified.
 
 ## Proposals for the user
