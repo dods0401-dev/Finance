@@ -266,8 +266,9 @@ def _parse_pinned(text):
     m = re.search(r"#(\d+)", text or "")
     if m:
         ref = int(m.group(1))
-    if (text or "").startswith(PAUSE_MARK):
-        line = text.splitlines()[0]
+    # an automatic stop puts its reason on the first line: the state is on the line that starts with the mark
+    line = next((x for x in (text or "").splitlines() if x.startswith(PAUSE_MARK)), None)
+    if line:
         if "TUTTO" in line.upper():
             ps.add("all")
         for sid, name in STREAM_NAMES.items():

@@ -197,7 +197,7 @@ def guards(args, cfg, st, now):
         why.append("il pilota automatico è spento")
     if not args.now and telegram_paused(SID):
         why.append("questa strategia è in pausa (scrivi «riprendi» + nome per ripartire)")
-    if not args.now and ST.auto_stop(SID, st["value"], ST.cfg()):
+    if not args.now and ST.auto_stop(SID, st["value"], ST.cfg(), args.dry_run):
         why.append("questa strategia si è fermata: ha perso troppo")
     if not args.now:
         clock = J.alpaca_get("/v2/clock")

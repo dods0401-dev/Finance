@@ -260,9 +260,12 @@ def is_paused(sid, ps=None):
     return "all" in ps or sid in ps
 
 
-def auto_stop(sid, value, c):
+def auto_stop(sid, value, c, dry=False):
+    """True if the stream lost too much; pauses it and says so once (a dry run only answers)."""
     budget = c["list"][sid]["budget"]
     if value < budget * (1 - c["stop_loss_pct"]):
+        if dry:
+            return True
         J.pause_add(sid, ALIASES, {k: v["name"] for k, v in c["list"].items()},
                     "⛔ %s %s fermato: ha perso più del %d%% del suo budget (%s su %s)." % (
                         c["list"][sid]["emoji"], c["list"][sid]["name"], round(100 * c["stop_loss_pct"]),
@@ -421,7 +424,7 @@ def cmd_short(args):
     ps = paused()
     if is_paused(sid, ps):
         out.append("⏸ In pausa: nessun nuovo short.")
-    elif auto_stop(sid, me["value"], c):
+    elif auto_stop(sid, me["value"], c, dry):
         out.append("⛔ Fermato per perdite: nessun nuovo short.")
     else:
         open_n = sum(1 for q in me["qty"].values() if q < 0) - len(lines)
@@ -566,7 +569,7 @@ def cmd_options(args):
         ps = paused()
         if is_paused(sid, ps):
             out.append("⏸ In pausa: nessuna nuova opzione.")
-        elif auto_stop(sid, me["value"], c):
+        elif auto_stop(sid, me["value"], c, dry):
             out.append("⛔ Fermato per perdite: nessuna nuova opzione.")
         else:
             open_n = sum(1 for s_ in me["qty"] if occ_parse(s_))
@@ -766,7 +769,7 @@ def cmd_streams(args):
     for sid, x in c["list"].items():
         v = b[sid]["value"]
         rows.append((v / x["budget"] - 1, sid, v))
-        auto_stop(sid, v, c)
+        auto_stop(sid, v, c, args.dry_run)
     rows.sort(reverse=True)
     medals = ["🥇", "🥈", "🥉", "4.", "5.", "6.", "7.", "8."]
     tot_b = sum(x["budget"] for x in c["list"].values())
